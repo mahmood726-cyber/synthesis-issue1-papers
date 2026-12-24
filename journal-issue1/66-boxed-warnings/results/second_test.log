@@ -1,0 +1,89 @@
+1 ('AMBRISENTAN',) concordant
+2 ('BACLOFEN',) concordant
+3 ('BISMUTH SUBCITRATE POTASSIUM', 'METRONIDAZOLE', 'TETRACYCLINE HYDROCHLORIDE') concordant
+5 ('CHLORDIAZEPOXIDE HYDROCHLORIDE', 'CLIDINIUM BROMIDE') concordant
+6 ('DROXIDOPA',) concordant
+7 ('FENTANYL CITRATE',) concordant
+9 ('HYDROXYUREA',) concordant
+10 ('IBUTILIDE FUMARATE',) generic lacks
+11 ('LAMOTRIGINE',) concordant
+12 ('LAMOTRIGINE',) concordant
+13 ('LAMOTRIGINE',) concordant
+14 ('LAMOTRIGINE',) concordant
+15 ('LEFLUNOMIDE',) concordant
+16 ('LISDEXAMFETAMINE DIMESYLATE',) concordant
+17 ('LISDEXAMFETAMINE DIMESYLATE',) concordant
+18 ('LITHIUM CARBONATE',) concordant
+19 ('LURASIDONE HYDROCHLORIDE',) concordant
+20 ('MACITENTAN',) concordant
+21 ('METHYLPHENIDATE',) concordant
+22 ('METHYLPHENIDATE HYDROCHLORIDE',) concordant
+23 ('METHYLPHENIDATE HYDROCHLORIDE',) generic lacks
+24 ('METHYLPHENIDATE HYDROCHLORIDE',) concordant
+25 ('METHYLPHENIDATE HYDROCHLORIDE',) concordant
+27 ('PAROXETINE HYDROCHLORIDE',) concordant
+28 ('PAROXETINE HYDROCHLORIDE',) concordant
+29 ('PAROXETINE MESYLATE',) concordant
+30 ('PAZOPANIB HYDROCHLORIDE',) concordant
+31 ('PIMAVANSERIN TARTRATE',) concordant
+33 ('TESTOSTERONE',) concordant
+34 ('TESTOSTERONE',) concordant
+35 ('VALGANCICLOVIR HYDROCHLORIDE',) concordant
+36 ('VALGANCICLOVIR HYDROCHLORIDE',) concordant
+37 ('VILAZODONE HYDROCHLORIDE',) concordant
+{
+ "n": 33,
+ "direction_B_candidates": 3,
+ "stable_0": {
+  "k": 2,
+  "n": 33,
+  "wilson": [
+   0.016780883087191875,
+   0.1960624480864781
+  ],
+  "bootstrap_numpy": [
+   0.0,
+   0.14634146341463414
+  ]
+ },
+ "stable_182": {
+  "k": 2,
+  "n": 33,
+  "wilson": [
+   0.016780883087191875,
+   0.1960624480864781
+  ],
+  "bootstrap_numpy": [
+   0.0,
+   0.14285714285714285
+  ]
+ },
+ "stable_365": {
+  "k": 2,
+  "n": 33,
+  "wilson": [
+   0.016780883087191875,
+   0.1960624480864781
+  ],
+  "bootstrap_numpy": [
+   0.0,
+   0.14285714285714285
+  ]
+ },
+ "stable_730": {
+  "k": 2,
+  "n": 33,
+  "wilson": [
+   0.016780883087191875,
+   0.1960624480864781
+  ],
+  "bootstrap_numpy": [
+   0.0,
+   0.14285714285714285
+  ]
+ },
+ "label_level": {
+  "lacking": 3,
+  "generic_labels": 276
+ }
+}

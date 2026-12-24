@@ -1,0 +1,51 @@
+{
+ "root_type_retraction_n": 15,
+ "root_type_retraction_k_no_statement": 0,
+ "excluding_root_type_retraction": {
+  "k": 16910,
+  "n": 19094,
+  "U": 0.8856185189064628,
+  "lo": 0.8810263325813033,
+  "hi": 0.8900555738086215
+ },
+ "root_type_correction_n": 46,
+ "root_type_expression_of_concern_n": 13,
+ "rw_matched": {
+  "k": 14389,
+  "n": 15787,
+  "U": 0.9114461265598277,
+  "lo": 0.9069137706725309,
+  "hi": 0.9157782963637883
+ },
+ "rw_unmatched": {
+  "k": 2521,
+  "n": 3322,
+  "U": 0.758880192655027,
+  "lo": 0.7440402462418321,
+  "hi": 0.773122108397253
+ },
+ "mention_definition_U": {
+  "k": 16746,
+  "n": 19109,
+  "U": 0.8763409911559998
+ },
+ "txt_marker_present_n": 18952,
+ "txt_marker_n": 19109,
+ "txt_marker_present_share": 0.9917839761368988,
+ "txt_marker_absent_and_no_statement": 40,
+ "metadata_only_share": 0.8829870741535402,
+ "armA_minus_armB": {
+  "rd": 0.006585055622647662,
+  "lo": -0.024458893280611384,
+  "hi": 0.04606541743603942
+ },
+ "arm_B_status": {
+  "ok": 337,
+  "not_in_cloud": 108,
+  "not_open_access": 27,
+  "error:URLError": 2
+ },
+ "arm_B_listed": 474,
+ "hindawi_n": 6471,
+ "second_parser_disagree_back_matter": 26
+}

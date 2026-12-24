@@ -1,0 +1,132 @@
+[
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "The ClinicalTrials.gov Results Database — Update and Key Issues",
+  "crossref_volume": "364",
+  "crossref_year": 2011,
+  "doi": "10.1056/NEJMsa1012065",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "10-Year Update on Study Results Submitted to ClinicalTrials.gov",
+  "crossref_volume": "381",
+  "crossref_year": 2019,
+  "doi": "10.1056/NEJMsr1907644",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Timing and Completeness of Trial Results Posted at ClinicalTrials.gov and Published in Journals",
+  "crossref_volume": "10",
+  "crossref_year": 2013,
+  "doi": "10.1371/journal.pmed.1001566",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Reporting Discrepancies Between the ClinicalTrials.gov Results Database and Peer-Reviewed Publications",
+  "crossref_volume": "160",
+  "crossref_year": 2014,
+  "doi": "10.7326/M13-0480",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "How to avoid common problems when using ClinicalTrials.gov in research: 10 issues to consider",
+  "crossref_volume": null,
+  "crossref_year": 2018,
+  "doi": "10.1136/bmj.k1452",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Automatic extraction of quantitative data from ClinicalTrials.gov to conduct meta-analyses",
+  "crossref_volume": "105",
+  "crossref_year": 2019,
+  "doi": "10.1016/j.jclinepi.2018.08.023",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Accelerating evidence synthesis for safety assessment through ClinicalTrials.gov platform: a feasibility study",
+  "crossref_volume": "24",
+  "crossref_year": 2024,
+  "doi": "10.1186/s12874-024-02225-2",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Reporting of statistically significant results at ClinicalTrials.gov for completed superiority randomized controlled trials",
+  "crossref_volume": "14",
+  "crossref_year": 2016,
+  "doi": "10.1186/s12916-016-0740-1",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS ILLUSTRATED IN THE CASE OF THE BINOMIAL",
+  "crossref_volume": "26",
+  "crossref_year": 1934,
+  "doi": "10.1093/biomet/26.4.404",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies",
+  "crossref_volume": "370",
+  "crossref_year": 2007,
+  "doi": "10.1016/S0140-6736(07)61602-X",
+  "ok": true
+ }
+]

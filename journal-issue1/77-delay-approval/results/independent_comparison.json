@@ -1,0 +1,154 @@
+{
+ "records": 3253,
+ "same_category": 2918,
+ "eligible_both": 1216,
+ "in_window_orig": 231,
+ "in_window_impl2": 157,
+ "in_window_both": 154,
+ "ambiguous_orig_only": 37,
+ "ambiguous_impl2_only": 186,
+ "ambig_to_inwindow_orig": 56,
+ "impl2_aggregates": {
+  "category_counts": {
+   "NOT_ELIGIBLE": 1982,
+   "AMBIGUOUS_PRODUCT": 322,
+   "CBER_OUT_OF_SCOPE": 51,
+   "NO_NAME_MATCH": 582,
+   "APPROVED_IN_WINDOW": 157,
+   "NO_SPONSOR_MATCH": 77,
+   "APPROVED_OUTSIDE_WINDOW": 82
+  },
+  "eligible_n": 1220,
+  "L": {
+   "x": 157,
+   "n": 1220,
+   "p": 0.12868852459016394,
+   "ci_lo": 0.11105744662564762,
+   "ci_hi": 0.14865058706604425
+  },
+  "U": {
+   "x": 1138,
+   "n": 1220,
+   "p": 0.9327868852459016,
+   "ci_lo": 0.9173345520836956,
+   "ci_hi": 0.9455223093087693
+  },
+  "unlinked": 981,
+  "linked": 239,
+  "results_posted_any": {
+   "x": 1114,
+   "n": 1220,
+   "p": 0.9131147540983606,
+   "ci_lo": 0.8959843447481185,
+   "ci_hi": 0.9276517502174163
+  },
+  "results_within_2y30d": {
+   "x": 933,
+   "n": 1220,
+   "p": 0.7647540983606558,
+   "ci_lo": 0.7401452094501062,
+   "ci_hi": 0.7877009387123299
+  },
+  "paired_2x2_linked": {
+   "approved_results": 157,
+   "approved_noresults": 0,
+   "notapproved_results": 80,
+   "notapproved_noresults": 2
+  },
+  "strict_orig_only": {
+   "L": {
+    "x": 90,
+    "n": 1220,
+    "p": 0.07377049180327869,
+    "ci_lo": 0.060402489166892115,
+    "ci_hi": 0.08981423824961948
+   },
+   "U": {
+    "x": 1071,
+    "n": 1220,
+    "p": 0.8778688524590164,
+    "ci_lo": 0.858299651028714,
+    "ci_hi": 0.8950659040885709
+   }
+  },
+  "strata_prior_orig_among_linked": {
+   "first_approval_pending": {
+    "x": 61,
+    "n": 116,
+    "p": 0.5258620689655172,
+    "ci_lo": 0.4356301966943292,
+    "ci_hi": 0.6144359495212066
+   },
+   "already_approved_ingredient": {
+    "x": 96,
+    "n": 123,
+    "p": 0.7804878048780488,
+    "ci_lo": 0.6994612036688601,
+    "ci_hi": 0.8445249712106004
+   }
+  },
+  "strata_sponsor": {
+   "top10_sponsors": {
+    "L": {
+     "x": 58,
+     "n": 299,
+     "p": 0.1939799331103679,
+     "ci_lo": 0.15315885015681174,
+     "ci_hi": 0.2425645732059375
+    }
+   },
+   "other_sponsors": {
+    "L": {
+     "x": 99,
+     "n": 921,
+     "p": 0.10749185667752444,
+     "ci_lo": 0.08909353283818555,
+     "ci_hi": 0.1291508558574413
+    }
+   }
+  },
+  "sens_ambiguous_dropped": {
+   "L": {
+    "x": 157,
+    "n": 898,
+    "p": 0.17483296213808464,
+    "ci_lo": 0.15138999474097511,
+    "ci_hi": 0.20104607449487935
+   },
+   "U": {
+    "x": 816,
+    "n": 898,
+    "p": 0.9086859688195991,
+    "ci_lo": 0.888064680560565,
+    "ci_hi": 0.9258256022834124
+   }
+  },
+  "n_records": 3253,
+  "sens_flag_missing_added": {
+   "eligible_n": 2189,
+   "L": {
+    "x": 245,
+    "n": 2189,
+    "p": 0.11192325262677022,
+    "ci_lo": 0.09938996872926179,
+    "ci_hi": 0.12581621607457766
+   },
+   "U": {
+    "x": 2061,
+    "n": 2189,
+    "p": 0.9415258108725445,
+    "ci_lo": 0.9309012204119592,
+    "ci_hi": 0.950603455735291
+   },
+   "category_counts": {
+    "AMBIGUOUS_PRODUCT": 539,
+    "NOT_ELIGIBLE": 985,
+    "CBER_OUT_OF_SCOPE": 79,
+    "NO_NAME_MATCH": 1118,
+    "APPROVED_IN_WINDOW": 245,
+    "NO_SPONSOR_MATCH": 159,
+    "APPROVED_OUTSIDE_WINDOW": 128
+   }
+  }
+ }
+}

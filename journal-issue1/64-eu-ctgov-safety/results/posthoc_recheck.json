@@ -1,0 +1,190 @@
+{
+ "excluded_with_both_tables": {
+  "04": {
+   "trials": 12,
+   "totals_differ": 1,
+   "participants_also_differ": 1
+  },
+  "05": {
+   "trials": 1,
+   "totals_differ": 0,
+   "participants_also_differ": 0
+  },
+  "06": {
+   "trials": 9,
+   "totals_differ": 3,
+   "participants_also_differ": 1
+  },
+  "07": {
+   "trials": 20,
+   "totals_differ": 4,
+   "participants_also_differ": 1
+  },
+  "08": {
+   "trials": 17,
+   "totals_differ": 12,
+   "participants_also_differ": 11
+  },
+  "09": {
+   "trials": 2,
+   "totals_differ": 0,
+   "participants_also_differ": 0
+  }
+ },
+ "all_excluded_with_both_tables": {
+  "trials": 61,
+  "totals_differ": 20,
+  "participants_also_differ": 14
+ },
+ "structure_exclusions": {
+  "trials": 19,
+  "totals_differ": 12,
+  "participants_also_differ": 11
+ },
+ "with_structure_exclusions": {
+  "k": 17,
+  "n": 319,
+  "p": 0.05329153605015674,
+  "lo": 0.03353556072368849,
+  "hi": 0.08367819168260095,
+  "verdict": "intermediate or uncertain"
+ },
+ "second_program_structure_exclusions": {
+  "trials": 16,
+  "totals_differ": 11,
+  "with_them": {
+   "k": 16,
+   "n": 316,
+   "p": 0.05063291139240506,
+   "lo": 0.031403533010023466,
+   "hi": 0.08065654498251457,
+   "verdict": "intermediate or uncertain"
+  }
+ },
+ "second_program_column_rules": {
+  "denom_sae": {
+   "k": 5,
+   "n": 300
+  },
+  "title": {
+   "k": 5,
+   "n": 300
+  }
+ },
+ "sae_table": [
+  {
+   "groups": 3,
+   "participants": 29,
+   "eu": 4,
+   "ct": 3,
+   "same_timeframe_text": true,
+   "completion_year": 2023
+  },
+  {
+   "groups": 4,
+   "participants": 1132,
+   "eu": 166,
+   "ct": 165,
+   "same_timeframe_text": false,
+   "completion_year": 2018
+  },
+  {
+   "groups": 5,
+   "participants": 99,
+   "eu": 25,
+   "ct": 27,
+   "same_timeframe_text": false,
+   "completion_year": 2018
+  },
+  {
+   "groups": 2,
+   "participants": 482,
+   "eu": 23,
+   "ct": 25,
+   "same_timeframe_text": true,
+   "completion_year": 2020
+  },
+  {
+   "groups": 3,
+   "participants": 588,
+   "eu": 175,
+   "ct": 127,
+   "same_timeframe_text": false,
+   "completion_year": 2021
+  }
+ ],
+ "deaths_table": [
+  {
+   "groups": 5,
+   "participants": 1644,
+   "eu": 4,
+   "ct": 5,
+   "same_timeframe_text": false,
+   "completion_year": 2020
+  },
+  {
+   "groups": 2,
+   "participants": 1600,
+   "eu": 13,
+   "ct": 16,
+   "same_timeframe_text": false,
+   "completion_year": 2019
+  },
+  {
+   "groups": 7,
+   "participants": 40,
+   "eu": 7,
+   "ct": 15,
+   "same_timeframe_text": false,
+   "completion_year": 2021
+  },
+  {
+   "groups": 2,
+   "participants": 11016,
+   "eu": 63,
+   "ct": 72,
+   "same_timeframe_text": false,
+   "completion_year": 2019
+  },
+  {
+   "groups": 13,
+   "participants": 71,
+   "eu": 7,
+   "ct": 20,
+   "same_timeframe_text": false,
+   "completion_year": 2023
+  },
+  {
+   "groups": 6,
+   "participants": 41,
+   "eu": 1,
+   "ct": 28,
+   "same_timeframe_text": false,
+   "completion_year": 2020
+  },
+  {
+   "groups": 3,
+   "participants": 45,
+   "eu": 0,
+   "ct": 38,
+   "same_timeframe_text": true,
+   "completion_year": 2018
+  },
+  {
+   "groups": 1,
+   "participants": 127,
+   "eu": 45,
+   "ct": 111,
+   "same_timeframe_text": true,
+   "completion_year": 2023
+  },
+  {
+   "groups": 2,
+   "participants": 192,
+   "eu": 5,
+   "ct": 130,
+   "same_timeframe_text": false,
+   "completion_year": 2019
+  }
+ ]
+}

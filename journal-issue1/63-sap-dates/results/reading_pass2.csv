@@ -1,0 +1,151 @@
+nct,code,cover_date_matches,earliest_stated_date,states_before_lock,basis,unsure
+NCT01265849,A,yes,2014-02-14,yes,"SAP final 14Feb2014, amendment 1 27Nov2020",no
+NCT01812252,A,yes,2019-01-18,no,"footer previous version 01/18/2019, current version 05/28/2019; cover date precedes completion",yes
+NCT01896856,B,yes,2020-02-05,no,protocol version 1.3 21 April 2014 and version 1.8 10 June 2016,no
+NCT01988493,A,yes,2016-12-02,yes,SAP versions Dec 2016 and 08May2017,no
+NCT02178436,B,yes,2022-08-18,no,"amendment list 2013-2020, no statement about analysis",no
+NCT02185417,A,yes,2016-12-14,no,earlier SAP version dated 14 Dec 2016,no
+NCT02242942,C,yes,2018-11-08,yes,SAP v1 undated,no
+NCT02260934,C,yes,2018-05-07,no,SAP final 1.0 07 May 2018 only,no
+NCT02279719,A,yes,2018-09-14,no,version history v1.0 14SEP2018,no
+NCT02340975,A,yes,2016-03-23,no,earlier SAP version 23 Mar 2016,no
+NCT02365584,B,yes,2018-10-10,no,protocol v1.0 13/05/2014,no
+NCT02369900,C,yes,2020-12-03,no,only posted version dated,no
+NCT02463799,C,yes,2020-08-21,no,only v4.0 dated,no
+NCT02519348,A,yes,2015-12-08,no,SAP v1.0 8-Dec-2015,no
+NCT02522871,C,yes,2020-01-30,yes,only posted version dated,no
+NCT02531594,C,yes,2021-12-10,no,version 10Dec2021; protocol version 11 mentioned without date,no
+NCT02542865,A,yes,2018-06-27,no,original analysis plan 27-June-2018,no
+NCT02566993,A,yes,2016-10-03,no,SAP v1.0 03 October 2016,no
+NCT02652611,C,yes,2022-08-19,no,only posted version dated,no
+NCT02688764,A,yes,2018-12-27,yes,document history: final v1.0 27-DEC-2018,no
+NCT02697422,C,yes,2023-11-24,no,only posted version dated,no
+NCT02737475,A,yes,2017-08-08,no,image revision history v1.0 08/08/2017,no
+NCT02775162,A,yes,2017-03-10,no,SAP v1.0 10MAR2017,no
+NCT02778074,C,yes,2019-01-28,no,only posted version dated,no
+NCT02785952,B,yes,2021-06-16,no,sub-study protocol header Appended 11/18/15; nothing about analysis in that version,yes
+NCT02795104,C,yes,2021-03-11,no,version 9 3.11.21 only,no
+NCT02815579,B,yes,2020-06-10,no,"protocol version 9.0 March 27, 2019; SAP V1 June 2020",no
+NCT02905032,A,yes,2018-10-30,no,body pages Version 1.8 last updated 10/30/2018 incl. statistical analysis; cover v2 10/12/2021,yes
+NCT02907359,B,yes,2020-08-31,no,protocol v5.0 02 Oct 2018,no
+NCT02929498,A,yes,2016-07-15,no,earlier SAP version 15 Jul 2016,no
+NCT02951455,A,yes,2020-01-15,no,IRB-1 revised 1/15/2020 in posted file; cover date precedes completion,yes
+NCT02957331,C,yes,2019-09-19,no,only posted version dated,no
+NCT02996110,A,yes,2016-08-23,yes,document history: amendment 28Sep2016 updates statistical considerations,no
+NCT03025308,B,yes,2025-06-13,no,protocol amendment 7 dated 21 January 2022; SAP revision section redacted,no
+NCT03032406,C,yes,2023-09-08,no,only posted version dated,no
+NCT03051659,C,yes,2018-10-18,no,protocol v10 10.18.18 posted version only,no
+NCT03075644,A,yes,2016-08-16,yes,embedded protocol v1.0 16 Aug 2016 with statistical considerations,yes
+NCT03089983,C,yes,2024-07-15,no,only posted version dated,no
+NCT03092375,A,no,2018-11-04,no,SAP v2.0 header 4 November 2018; title page 8 Mar 2019; cover date precedes completion,yes
+NCT03107793,C,yes,2020-06-30,no,SAP final 30 June 2020; amendment history not applicable,no
+NCT03115567,A,no,2019-02-26,no,statistical section pages stamped Version Date 02-26-2019; cover version 25 Jan 2021,no
+NCT03224598,C,yes,2019-02-19,no,SAP v1.0 19Feb2019 only,no
+NCT03317899,C,yes,2022-06-17,no,study version 5.1 17 June 2022 only,no
+NCT03377699,B,yes,2021-01-27,no,protocol v4.0 17DEC2020; SAP v1 approval date not given (image pages),no
+NCT03423147,C,yes,2022-03-11,no,only posted version dated,no
+NCT03437031,C,yes,2021-06-25,no,only posted version dated,no
+NCT03445065,A,yes,2019-04-30,no,SAP draft 0.1 dated,no
+NCT03451292,A,yes,2023-07-21,no,image revision history v1.0 21Jul2023,no
+NCT03453515,C,yes,2019-10-16,no,only posted version dated,no
+NCT03478956,B,yes,2021-05-28,no,protocol v1 9 Aug 2018 and later; no statistics change described,no
+NCT03479905,C,yes,2020-10-12,no,document date only,no
+NCT03491592,C,yes,2025-06-16,no,only posted version dated,no
+NCT03509857,C,yes,2022-02-16,no,document last updated date only,no
+NCT03532100,C,yes,2025-09-23,no,only posted version dated,no
+NCT03543137,C,yes,2018-12-10,no,all earlier versions dated after completion,no
+NCT03584009,A,yes,2018-01-26,no,protocol v1-3 of 2018; v4 summary amends statistical considerations,no
+NCT03663205,B,yes,2020-02-18,no,protocol amendment v2.0 24 January 2019,no
+NCT03670316,C,yes,2025-09-10,no,only posted version dated,no
+NCT03689972,A,yes,2019-06-06,no,SAP Part 1 final v1.0 06Jun2019,no
+NCT03697993,C,yes,2020-07-16,no,SAP v1.0 16JUL2020; protocol v4.0 undated,no
+NCT03777020,A,yes,2022-10-10,no,protocol pages with data analysis plan dated 10-10-22; cover 05-30-2023,yes
+NCT03799627,A,yes,2018-07-09,no,"revision history: drafts from July 2018, final 1.0 13 January 2019",no
+NCT03811535,B,yes,2023-04-19,yes,protocol versions from 29 June 2018; only latest non-substantial changes summarised,yes
+NCT03831048,C,yes,2021-06-28,no,"SAP v1.0 June 28, 2021 only",no
+NCT03837938,A,yes,2016-09-14,no,"version control table on image page 1: final v1.0 01 June 2017, draft 0.4 14 September 2016",no
+NCT03838198,C,yes,2021-03-21,no,only posted version dated,no
+NCT03873987,C,yes,2019-10-07,no,SAP v2.0 7 Oct 2019; no date for an earlier version,no
+NCT03901963,A,yes,2019-05-08,no,SAP v1.0 5/8/2019,no
+NCT03906136,A,yes,2019-04-10,no,image document history,no
+NCT03907280,C,yes,2019-12-13,no,history table shows final only,no
+NCT03979495,C,yes,2023-01-06,no,footer date 2014 is a form template,no
+NCT03983941,B,yes,2021-03-15,no,"protocol revisions Aug-Sep 2019, none about statistics",no
+NCT04011540,C,yes,2022-01-06,yes,SAP dated 6 Jan 2022; original SAP sent to IRB undated; amendments made before unblinding,no
+NCT04035447,C,yes,2025-04-30,no,only posted version dated,no
+NCT04045912,B,yes,2022-11-23,no,protocol version 2.0 9 May 2019,no
+NCT04075604,B,yes,2021-12-16,no,protocol revisions dated 2019-2020; SAP v1.0 original,no
+NCT04075994,C,yes,2023-04-30,no,"""added June 2021"" notes only, no stated earlier version",yes
+NCT04093492,B,yes,2023-10-09,no,"original 12/14/2018, updated 10/9/2023; no statement about analysis",no
+NCT04102956,C,yes,2019-07-15,no,only posted version dated,no
+NCT04140266,C,yes,2022-11-04,no,v1.0 undated,no
+NCT04154787,B,yes,2023-02-22,no,protocol v01 04 March 2021; SAP history redacted,no
+NCT04186000,A,yes,2020-02-03,no,revision history p2: v1.0 final 03Feb2020,no
+NCT04190186,A,yes,2021-04-21,no,statistical pages stamped Version Date 21 April 2021; cover March 2025,no
+NCT04213846,C,yes,2024-05-24,no,only posted version dated,no
+NCT04214249,B,yes,2025-04-10,no,"protocol revision list from 16 April 2019, no statement about analysis",no
+NCT04268316,C,yes,2021-04-13,no,only posted version dated,no
+NCT04291001,C,yes,2024-01-12,no,only posted version dated,no
+NCT04303000,C,yes,2022-04-11,no,only posted version dated,no
+NCT04311463,A,yes,2020-11-26,no,change history: superseded version 00 26Nov2020,no
+NCT04344301,C,yes,2022-06-29,no,V4.6 29 June 2022 only; appendix version dates not SAP,yes
+NCT04351087,C,yes,2023-03-30,no,only posted version dated,no
+NCT04363736,A,yes,2020-06-19,no,SAP version 1 19 June 2020,no
+NCT04405765,A,yes,2021-07-19,no,combined file issue date 19 July 2021; cover date precedes completion,yes
+NCT04429932,B,yes,2020-02-26,no,"protocol 4 November 2019, amendment 1 4 December 2019",no
+NCT04448886,C,yes,2024-10-11,no,protocol version 10/11/2024 only; amendments undated,no
+NCT04449055,C,yes,2023-05-24,no,only posted version dated,no
+NCT04470518,C,yes,2024-03-28,no,SAP 28 Mar 2024; protocol v2.0 undated,no
+NCT04560335,C,yes,2026-02-11,no,IRB approval 2/11/2026; attachment timestamps are not SAP versions,no
+NCT04635839,C,yes,2022-06-27,no,only posted version dated,no
+NCT04685408,C,yes,2024-03-20,no,only posted version dated,no
+NCT04725682,A,yes,2020-08-07,no,"protocol v1.0 07 Aug 2020, v2.0 23 Dec 2020; v3.0 revises sample size and analysis sections",no
+NCT04749368,B,yes,2023-07-27,yes,protocol v2.1 17 November 2021; SAP v1.0 undated,no
+NCT04781647,B,yes,2023-01-05,yes,"SAP v1.0 05JAN2023 after completion; protocol amendments 2018-2021, no statistics statement",no
+NCT04807400,B,yes,2023-03-31,yes,SAP v1.0 31Mar2023 after completion; cites protocol v02 12Sep2022,no
+NCT04810091,C,yes,2025-12-11,no,only posted version dated,no
+NCT04862416,B,yes,2022-07-05,no,protocol v3.0 14JUN2021,no
+NCT04932655,B,yes,2021-06-08,no,protocol v1.0 5 Mar 2021; no previous SAP versions,no
+NCT04938453,C,yes,2021-09-29,no,final TSAP 29-SEP-21 only,no
+NCT04949542,C,yes,2025-09-26,no,only posted version dated,no
+NCT04967222,A,yes,2021-05-31,no,research protocol version May 2021 with data analysis plan inside posted file,yes
+NCT04969978,B,yes,2026-07-29,no,final protocol date 06/03/2021,no
+NCT04977583,C,no,2023-11-06,no,"appendix footer Version 5/4/2021 (resource list, not SAP); cover 11/06/2023",yes
+NCT04986501,B,yes,2023-02-15,no,protocol v1.1 8 Nov 2021,no
+NCT05005507,B,yes,2022-01-06,no,image page: clinical protocol amendment 1 finalized 6 October 2021,no
+NCT05013008,A,yes,2021-12-08,no,SAP v0.1 dated 08DEC2021,no
+NCT05026710,B,yes,2025-05-23,no,combined file initial version 8/19/2021; no statement about analysis,no
+NCT05030467,C,yes,2024-12-04,no,only posted version dated,no
+NCT05048394,C,yes,2024-11-27,no,only posted version dated,no
+NCT05082285,A,yes,2021-09-24,no,original SAP 24 Sep 2021,no
+NCT05131204,B,no,2023-07-18,no,SAP v1.0 18JUL2023 after completion; cites protocol amendment 1 dated 21JUN2022,no
+NCT05205460,C,yes,2023-11-25,no,only posted version dated,no
+NCT05249465,A,yes,2021-07-06,no,original creation date 07/06/2021,no
+NCT05280717,A,yes,2022-03-15,no,earlier SAP version 15 Mar 2022,no
+NCT05281666,A,yes,2022-11-30,no,"form version date November 30, 2022, IRB approval 9/6/2024; cover date precedes completion",yes
+NCT05309109,C,yes,2025-07-24,no,SAP v1 dated after completion,no
+NCT05315947,A,yes,2022-03-02,no,original SAP 02 Mar 2022,no
+NCT05328375,C,yes,2025-07-10,no,only posted version dated,no
+NCT05439941,A,yes,2023-01-16,no,final SAP v1.0 16Jan2023,no
+NCT05452486,C,yes,2023-10-23,no,only posted version dated,no
+NCT05489081,B,yes,2025-02-21,no,"protocol amendments 2022-2023, no statement about analysis",no
+NCT05508061,A,yes,2022-08-29,no,revision history D01 29-08-2022,no
+NCT05577702,C,yes,2025-01-25,no,only posted version dated,no
+NCT05585502,C,yes,2025-09-04,no,only posted version dated,no
+NCT05625399,A,yes,2022-04-28,yes,original protocol 28Apr2022; amendment 03 05Mar2024 clarifies CMH method,no
+NCT05628233,A,yes,2024-07-29,no,change history v1.0 29Jul2024,no
+NCT05709873,C,yes,2024-10-29,no,only posted version dated,no
+NCT05834725,B,yes,2026-05-29,no,"protocol 6/9/2023 and amendments listed, no statement about analysis",no
+NCT05856149,C,yes,2026-01-16,no,only posted version dated,no
+NCT05914311,C,yes,2025-08-05,no,only posted version dated,no
+NCT06039384,B,yes,2025-06-26,no,protocol amendment 4 21 Feb 2024,no
+NCT06074159,C,yes,2026-01-30,no,only posted version dated,no
+NCT06099223,C,yes,2023-06-02,no,11/28/2022 is consent IRB approval stamp,no
+NCT06132763,C,yes,2025-05-07,no,only posted version dated,no
+NCT06171399,C,yes,2025-02-19,no,version 4 02.19.2025 only,no
+NCT06227247,B,yes,2026-02-12,no,SAP cites study protocol dated 1/31/24 (feasibility outcome table),yes
+NCT06238726,C,yes,2025-07-09,no,only posted version dated,no
+NCT06372496,A,yes,2024-03-05,no,"revision history: v0.2 05-Mar-2024, v1.0 12-Apr-2024",no
+NCT06473662,C,yes,2024-06-19,no,only posted version dated,no
+NCT06873867,C,yes,2025-11-09,no,only posted version dated,no
+NCT07069764,C,yes,2025-05-01,yes,only posted version dated,no

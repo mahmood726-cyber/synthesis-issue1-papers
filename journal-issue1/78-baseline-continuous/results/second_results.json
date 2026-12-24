@@ -1,0 +1,696 @@
+{
+ "validation": [
+  {
+   "check": "t df=10, t=2.228139 two-sided p (table: 0.05)",
+   "got": 0.04999998745288043,
+   "expected": 0.05,
+   "abs_diff": 1.2547119572492438e-8,
+   "pass": true
+  },
+  {
+   "check": "t df=30, t=2.042272 two-sided p (table: 0.05)",
+   "got": 0.05000004800463864,
+   "expected": 0.05,
+   "abs_diff": 4.800463863918747e-8,
+   "pass": true
+  },
+  {
+   "check": "t df=1e6, t=1.959964 two-sided p (normal 0.05)",
+   "got": 0.0500002754133973,
+   "expected": 0.05,
+   "abs_diff": 2.7541339729653114e-7,
+   "pass": true
+  },
+  {
+   "check": "t df=1 (Cauchy) P(|T|>1) = 0.5",
+   "got": 0.500000000000043,
+   "expected": 0.5,
+   "abs_diff": 4.296563105299356e-14,
+   "pass": true
+  },
+  {
+   "check": "t df=2 closed form P(|T|>2)=1-2/sqrt(6)",
+   "got": 0.18350341907226517,
+   "expected": 0.18350341907227385,
+   "abs_diff": 8.68749516769185e-15,
+   "pass": true
+  },
+  {
+   "check": "t df=5 P(T>2.015048)=0.05 (table)",
+   "got": 0.05000002381745564,
+   "expected": 0.05,
+   "abs_diff": 2.381745563967419e-8,
+   "pass": true
+  },
+  {
+   "check": "tCrit(0.05, df=10) = 2.228139",
+   "got": 2.228138851986216,
+   "expected": 2.228139,
+   "abs_diff": 1.4801378389606157e-7,
+   "pass": true
+  },
+  {
+   "check": "null P(p<0.05), no rounding, equals edge",
+   "got": 0.05,
+   "expected": 0.05,
+   "abs_diff": 0,
+   "pass": true
+  },
+  {
+   "check": "null P(p<0.05), negligible rounding (u/SE ~ 7e-4) ~ 0.05",
+   "got": 0.05000000201224699,
+   "expected": 0.05,
+   "abs_diff": 2.0122469870931248e-9,
+   "pass": true
+  },
+  {
+   "check": "null P(p<0.05) with strong rounding vs Monte Carlo (400k draws, tol 4 sd)",
+   "got": 0.06584268389977527,
+   "expected": 0.066195,
+   "abs_diff": 0.0003523161002247366,
+   "pass": true
+  },
+  {
+   "check": "null P(p<1e-4) with strong rounding vs Monte Carlo (tol 4 sd of MC)",
+   "got": 0.00016039628909488558,
+   "expected": 0.000125,
+   "abs_diff": 0.000035396289094885574,
+   "pass": true
+  },
+  {
+   "check": "strong rounding inflates P(p<0.05) above nominal",
+   "got": 0.06584268389977527,
+   "expected": ">0.05",
+   "pass": true
+  }
+ ],
+ "strata": {
+  "main": {
+   "tail": {
+    "measures": 20341,
+    "trials": 11487,
+    "O": 71,
+    "E": 2.051402911757999,
+    "dispersion": 1.704225352112676,
+    "delta_tail": 0.0033896365512139028,
+    "ci_lo": 0.0023917590714145217,
+    "ci_hi": 0.0045805911707015165,
+    "verdict": "excess"
+   },
+   "body": {
+    "measures": 20341,
+    "trials": 11487,
+    "O": 948,
+    "E": 1017.8354012835999,
+    "ratio": 0.9313883156397096,
+    "se_cluster": 0.03232542229967577,
+    "se_poisson": 0.030250086210257862,
+    "ci_lo": 0.868030487932345,
+    "ci_hi": 0.9947461433470741,
+    "verdict": "consistent with chance"
+   }
+  },
+  "positive_control": {
+   "tail": {
+    "measures": 521,
+    "trials": 384,
+    "O": 35,
+    "E": 0.05253536277766035,
+    "dispersion": 1.4,
+    "delta_tail": 0.0670776672499469,
+    "ci_lo": 0.04295637331506984,
+    "ci_hi": 0.09813771602969387,
+    "verdict": "excess"
+   },
+   "body": {
+    "measures": 521,
+    "trials": 384,
+    "O": 71,
+    "E": 26.070871251578087,
+    "ratio": 2.723345887249638,
+    "se_cluster": 0.29261249643910703,
+    "se_poisson": 0.3232016947905536,
+    "ci_lo": 2.089870565460153,
+    "ci_hi": 3.356821209039123,
+    "verdict": "excess"
+   }
+  },
+  "negative_control": {
+   "tail": {
+    "measures": 2570,
+    "trials": 1553,
+    "O": 1,
+    "E": 0.26001240618425797,
+    "dispersion": 1,
+    "delta_tail": 0.00028793291588161173,
+    "ci_lo": -0.0000913208553307269,
+    "ci_hi": 0.002066782484340327,
+    "verdict": "inconclusive"
+   },
+   "body": {
+    "measures": 2570,
+    "trials": 1553,
+    "O": 108,
+    "E": 128.68735526932736,
+    "ratio": 0.8392432945254709,
+    "se_cluster": 0.08370847319394098,
+    "se_poisson": 0.08075622366831149,
+    "ci_lo": 0.6751746870653466,
+    "ci_hi": 1.0033119019855952,
+    "verdict": "consistent with chance"
+   }
+  }
+ },
+ "main_deciles": [
+  {
+   "bin": "[0,0.1)",
+   "observed": 1982,
+   "expected": 2038.3669840730468,
+   "ratio": 0.9723469892745149
+  },
+  {
+   "bin": "[0.1,0.2)",
+   "observed": 1869,
+   "expected": 2035.5748691779665,
+   "ratio": 0.9181681441934705
+  },
+  {
+   "bin": "[0.2,0.3)",
+   "observed": 1977,
+   "expected": 2034.5774794625418,
+   "ratio": 0.9717005225685721
+  },
+  {
+   "bin": "[0.3,0.4)",
+   "observed": 1897,
+   "expected": 2033.976682483105,
+   "ratio": 0.9326557262613837
+  },
+  {
+   "bin": "[0.4,0.5)",
+   "observed": 1983,
+   "expected": 2033.5696401272346,
+   "ratio": 0.9751325751873092
+  },
+  {
+   "bin": "[0.5,0.6)",
+   "observed": 1966,
+   "expected": 2033.2812516118913,
+   "ratio": 0.9669100122973376
+  },
+  {
+   "bin": "[0.6,0.7)",
+   "observed": 2100,
+   "expected": 2033.075665738972,
+   "ratio": 1.0329177784126902
+  },
+  {
+   "bin": "[0.7,0.8)",
+   "observed": 2062,
+   "expected": 2032.93350037679,
+   "ratio": 1.014297811324287
+  },
+  {
+   "bin": "[0.8,0.9)",
+   "observed": 2235,
+   "expected": 2032.84372046559,
+   "ratio": 1.0994450667797078
+  },
+  {
+   "bin": "[0.9,1]",
+   "observed": 2270,
+   "expected": 2032.8002064828675,
+   "ratio": 1.1166862305310041
+  }
+ ],
+ "main_thresholds": {
+  "p<0.000001": {
+   "observed": 37,
+   "expected": 0.02058625525130134,
+   "ratio": 1797.315711300193
+  },
+  "p<0.0001": {
+   "observed": 71,
+   "expected": 2.051402911757999,
+   "ratio": 34.61046076957883
+  },
+  "p<0.001": {
+   "observed": 116,
+   "expected": 20.473560535841088,
+   "ratio": 5.665843994107912
+  },
+  "p<0.01": {
+   "observed": 308,
+   "expected": 204.2990604778251,
+   "ratio": 1.5075938150651982
+  },
+  "p<0.05": {
+   "observed": 1019,
+   "expected": 1019.8868041953538,
+   "ratio": 0.9991304876269544
+  }
+ },
+ "main_body_by_n_equals_started": {
+  "equal": {
+   "measures": 15470,
+   "trials": 8755,
+   "O": 741,
+   "E": 774.0526238749227,
+   "ratio": 0.95729925478521,
+   "se_cluster": 0.037896625368302385,
+   "se_poisson": 0.03516726684726157,
+   "ci_lo": 0.8830218690633374,
+   "ci_hi": 1.0315766405070828,
+   "verdict": "consistent with chance"
+  },
+  "differs": {
+   "measures": 4871,
+   "trials": 2732,
+   "O": 207,
+   "E": 243.78277740867685,
+   "ratio": 0.8491165873173465,
+   "se_cluster": 0.06108796111294507,
+   "se_poisson": 0.059017682556873154,
+   "ci_lo": 0.7293841835359742,
+   "ci_hi": 0.9688489910987188,
+   "verdict": "consistent with chance"
+  },
+  "ratio_of_ratios_differs_over_equal": 0.8869917980954278
+ },
+ "main_tail_by_n_equals_started": {
+  "equal": {
+   "measures": 15470,
+   "trials": 8755,
+   "O": 56,
+   "E": 1.5598327759629507,
+   "dispersion": 1.8928571428571428,
+   "delta_tail": 0.003519079975697288,
+   "ci_lo": 0.002300841909159101,
+   "ci_hi": 0.005006117643413426,
+   "verdict": "excess"
+  },
+  "differs": {
+   "measures": 4871,
+   "trials": 2732,
+   "O": 15,
+   "E": 0.49157013579504827,
+   "dispersion": 1,
+   "delta_tail": 0.0029785321010480296,
+   "ci_lo": 0.0016226269753619941,
+   "ci_hi": 0.004978166441324327,
+   "verdict": "excess"
+  }
+ },
+ "main_by_family": {
+  "age": {
+   "tail": {
+    "measures": 10742,
+    "trials": 10572,
+    "O": 26,
+    "E": 1.0838479658355271,
+    "dispersion": 1,
+    "delta_tail": 0.0023195077298607775,
+    "ci_lo": 0.001480191328408193,
+    "ci_hi": 0.0034455572628271742,
+    "verdict": "excess"
+   },
+   "body": {
+    "measures": 10742,
+    "trials": 10572,
+    "O": 508,
+    "E": 537.5741916831814,
+    "ratio": 0.9449858416926925,
+    "se_cluster": 0.04108990227357497,
+    "se_poisson": 0.04192696689660379,
+    "ci_lo": 0.8628089865753491,
+    "ci_hi": 1.027162696810036,
+    "verdict": "consistent with chance"
+   }
+  },
+  "score": {
+   "tail": {
+    "measures": 2120,
+    "trials": 992,
+    "O": 9,
+    "E": 0.21371924878476295,
+    "dispersion": 1,
+    "delta_tail": 0.004144472052460018,
+    "ci_lo": 0.0018404027587705495,
+    "ci_hi": 0.007958058586148306,
+    "verdict": "excess"
+   },
+   "body": {
+    "measures": 2120,
+    "trials": 992,
+    "O": 101,
+    "E": 106.07064396268281,
+    "ratio": 0.9521955955649073,
+    "se_cluster": 0.09672516765045015,
+    "se_poisson": 0.09474700299412325,
+    "ci_lo": 0.762614266970025,
+    "ci_hi": 1.1417769241597897,
+    "verdict": "consistent with chance"
+   }
+  },
+  "other": {
+   "tail": {
+    "measures": 3768,
+    "trials": 1813,
+    "O": 19,
+    "E": 0.37978901215177163,
+    "dispersion": 1.4210526315789473,
+    "delta_tail": 0.004941669582762268,
+    "ci_lo": 0.0025496784071822425,
+    "ci_hi": 0.008317598921870919,
+    "verdict": "excess"
+   },
+   "body": {
+    "measures": 3768,
+    "trials": 1813,
+    "O": 186,
+    "E": 188.53019332253066,
+    "ratio": 0.9865793734258677,
+    "se_cluster": 0.08333130463064525,
+    "se_poisson": 0.07233950942623893,
+    "ci_lo": 0.823250016349803,
+    "ci_hi": 1.1499087305019324,
+    "verdict": "consistent with chance"
+   }
+  },
+  "anthro": {
+   "tail": {
+    "measures": 2452,
+    "trials": 1611,
+    "O": 7,
+    "E": 0.24711774385834434,
+    "dispersion": 1.5714285714285714,
+    "delta_tail": 0.00275403028390769,
+    "ci_lo": 0.0006141552453697145,
+    "ci_hi": 0.006548816578367683,
+    "verdict": "inconclusive"
+   },
+   "body": {
+    "measures": 2452,
+    "trials": 1611,
+    "O": 105,
+    "E": 122.6642072553424,
+    "ratio": 0.8559954231916085,
+    "se_cluster": 0.09459378276424825,
+    "se_poisson": 0.08353659959363012,
+    "ci_lo": 0.6705916089736819,
+    "ci_hi": 1.041399237409535,
+    "verdict": "consistent with chance"
+   }
+  },
+  "lab": {
+   "tail": {
+    "measures": 976,
+    "trials": 545,
+    "O": 6,
+    "E": 0.0984131702335664,
+    "dispersion": 2,
+    "delta_tail": 0.006046707817383641,
+    "ci_lo": 0.0005432932087356604,
+    "ci_hi": 0.01627581017995175,
+    "verdict": "inconclusive"
+   },
+   "body": {
+    "measures": 976,
+    "trials": 545,
+    "O": 35,
+    "E": 48.835899917620296,
+    "ratio": 0.7166858818828028,
+    "se_cluster": 0.14280808053118277,
+    "se_poisson": 0.12114202447542198,
+    "ci_lo": 0.4367820440416846,
+    "ci_hi": 0.9965897197239211,
+    "verdict": "consistent with chance"
+   }
+  },
+  "bp": {
+   "tail": {
+    "measures": 283,
+    "trials": 170,
+    "O": 4,
+    "E": 0.0285157708940322,
+    "dispersion": 1.5,
+    "delta_tail": 0.014033513177052889,
+    "ci_lo": 0.0014392642063453353,
+    "ci_hi": 0.0410453637761218,
+    "verdict": "excess"
+   },
+   "body": {
+    "measures": 283,
+    "trials": 170,
+    "O": 13,
+    "E": 14.160265142242972,
+    "ratio": 0.9180619055796022,
+    "se_cluster": 0.26567221426494597,
+    "se_poisson": 0.25462455958595653,
+    "ci_lo": 0.39734436562030817,
+    "ci_hi": 1.4387794455388963,
+    "verdict": "inconclusive"
+   }
+  }
+ },
+ "main_by_total_row_verification": {
+  "verified": {
+   "tail": {
+    "measures": 20324,
+    "trials": 11480,
+    "O": 71,
+    "E": 2.0496738236808802,
+    "dispersion": 1.704225352112676,
+    "delta_tail": 0.0033925568872426254,
+    "ci_lo": 0.002393844733306431,
+    "ci_hi": 0.004584507680147445,
+    "verdict": "excess"
+   },
+   "body": {
+    "measures": 20324,
+    "trials": 11480,
+    "O": 948,
+    "E": 1016.9826513460836,
+    "ratio": 0.9321692938864024,
+    "se_cluster": 0.032350464610434046,
+    "se_poisson": 0.030275451204529416,
+    "ci_lo": 0.8687623832499516,
+    "ci_hi": 0.9955762045228531,
+    "verdict": "consistent with chance"
+   }
+  },
+  "not_verifiable": {
+   "tail": {
+    "measures": 17,
+    "trials": 7,
+    "O": 0,
+    "E": 0.001729088077118555,
+    "dispersion": 1,
+    "delta_tail": -0.000101711063359915,
+    "ci_lo": -0.000101711063359915,
+    "ci_hi": 0.21689119800216572,
+    "verdict": "inconclusive"
+   },
+   "body": {
+    "measures": 17,
+    "trials": 7,
+    "O": 0,
+    "E": 0.8527499375166145,
+    "ratio": 0,
+    "se_cluster": 0,
+    "se_poisson": 1.1726767203433732,
+    "ci_lo": -2.2984463718730113,
+    "ci_hi": 2.2984463718730113,
+    "verdict": "inconclusive"
+   }
+  }
+ },
+ "synthetic_null_first_run_deciles": [
+  {
+   "bin": "[0,0.1)",
+   "observed": 2012,
+   "expected": 2007.5154518564702,
+   "ratio": 1.0022338797638557
+  },
+  {
+   "bin": "[0.1,0.2)",
+   "observed": 1975,
+   "expected": 2004.8182103954484,
+   "ratio": 0.9851267260837745
+  },
+  {
+   "bin": "[0.2,0.3)",
+   "observed": 2003,
+   "expected": 2003.8576346736245,
+   "ratio": 0.9995720081812278
+  },
+  {
+   "bin": "[0.3,0.4)",
+   "observed": 2004,
+   "expected": 2003.2795866025942,
+   "ratio": 1.0003596170011533
+  },
+  {
+   "bin": "[0.4,0.5)",
+   "observed": 2010,
+   "expected": 2002.8881960722329,
+   "ratio": 1.0035507742976937
+  },
+  {
+   "bin": "[0.5,0.6)",
+   "observed": 2069,
+   "expected": 2002.611012708528,
+   "ratio": 1.0331512145245227
+  },
+  {
+   "bin": "[0.6,0.7)",
+   "observed": 2016,
+   "expected": 2002.4134730946116,
+   "ratio": 1.0067850756539263
+  },
+  {
+   "bin": "[0.7,0.8)",
+   "observed": 1923,
+   "expected": 2002.2769001357324,
+   "ratio": 0.9604066250125753
+  },
+  {
+   "bin": "[0.8,0.9)",
+   "observed": 2075,
+   "expected": 2002.1906638222033,
+   "ratio": 1.0363648365230127
+  },
+  {
+   "bin": "[0.9,1]",
+   "observed": 1947,
+   "expected": 2002.1488706385785,
+   "ratio": 0.9724551598298538
+  }
+ ],
+ "synthetic_null": {
+  "runs": [
+   {
+    "tail": {
+     "measures": 20034,
+     "trials": 11397,
+     "O": 4,
+     "E": 2.0202137615637845,
+     "dispersion": 1,
+     "delta_tail": 0.00009882131568514603,
+     "ci_lo": -0.00004643847399108819,
+     "ci_hi": 0.000410371114796841,
+     "verdict": "consistent with chance"
+    },
+    "body": {
+     "measures": 20034,
+     "trials": 11397,
+     "O": 974,
+     "E": 1002.4180427313437,
+     "ratio": 0.9716505075528056,
+     "se_cluster": 0.029820123892104273,
+     "se_poisson": 0.03113369047470221,
+     "ci_lo": 0.9106284742223892,
+     "ci_hi": 1.0326725408832218,
+     "verdict": "consistent with chance"
+    },
+    "dropped_by_pipeline_filters": 307,
+    "seed": 7000
+   },
+   {
+    "tail": {
+     "measures": 20043,
+     "trials": 11414,
+     "O": 1,
+     "E": 2.0210624955806114,
+     "dispersion": 1,
+     "delta_tail": -0.00005094359604752838,
+     "ci_lo": -0.00009957315210279506,
+     "ci_hi": 0.0001771481761891078,
+     "verdict": "consistent with chance"
+    },
+    "body": {
+     "measures": 20043,
+     "trials": 11414,
+     "O": 912,
+     "E": 1002.8638267362168,
+     "ratio": 0.9093956484282321,
+     "se_cluster": 0.02944191407028471,
+     "se_poisson": 0.0301130990429335,
+     "ci_lo": 0.8503739743040823,
+     "ci_hi": 0.9684173225523818,
+     "verdict": "consistent with chance"
+    },
+    "dropped_by_pipeline_filters": 298,
+    "seed": 7001
+   },
+   {
+    "tail": {
+     "measures": 20020,
+     "trials": 11406,
+     "O": 3,
+     "E": 2.018692728667857,
+     "dispersion": 1,
+     "delta_tail": 0.00004901634721938777,
+     "ci_lo": -0.00006993109918942339,
+     "ci_hi": 0.0003370919251285949,
+     "verdict": "consistent with chance"
+    },
+    "body": {
+     "measures": 20020,
+     "trials": 11406,
+     "O": 1014,
+     "E": 1001.6990909209254,
+     "ratio": 1.012280044167521,
+     "se_cluster": 0.03085325445467718,
+     "se_poisson": 0.03178935365400571,
+     "ci_lo": 0.9499729110056698,
+     "ci_hi": 1.0745871773293723,
+     "verdict": "consistent with chance"
+    },
+    "dropped_by_pipeline_filters": 321,
+    "seed": 7002
+   },
+   {
+    "tail": {
+     "measures": 20008,
+     "trials": 11392,
+     "O": 4,
+     "E": 2.0174067602348287,
+     "dispersion": 1,
+     "delta_tail": 0.00009909002597786741,
+     "ci_lo": -0.000046358525920057225,
+     "ci_hi": 0.0004110446778872885,
+     "verdict": "consistent with chance"
+    },
+    "body": {
+     "measures": 20008,
+     "trials": 11392,
+     "O": 982,
+     "E": 1001.0848289494368,
+     "ratio": 0.9809358523897871,
+     "se_cluster": 0.030342172390644104,
+     "se_poisson": 0.03130292091717192,
+     "ci_lo": 0.9195821273921301,
+     "ci_hi": 1.042289577387444,
+     "verdict": "consistent with chance"
+    },
+    "dropped_by_pipeline_filters": 333,
+    "seed": 7003
+   }
+  ],
+  "pooled": {
+   "body_O": 3882,
+   "body_E": 4008.065789337923,
+   "body_ratio": 0.9685469760318611,
+   "body_ratio_poisson_ci": [
+    0.9380786218562719,
+    0.9990153302074504
+   ],
+   "tail_O": 12,
+   "tail_E": 8.077375746047082,
+   "measures": 80105
+  },
+  "consistent_with_chance_body": false
+ },
+ "runtime_s": 526.943
+}

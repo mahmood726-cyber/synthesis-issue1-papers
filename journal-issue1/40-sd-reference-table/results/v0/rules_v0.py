@@ -1,0 +1,128 @@
+"""Matching and conversion rules (PROTOCOL.md). Pure functions."""
+import math, re
+
+I = re.I
+OUTCOMES = {
+    "SBP": re.compile(r"systolic blood pressure|systolic bp\b|\bsbp\b|blood pressure[^.]{0,25}\bsystolic|systolic and diastolic blood pressure", I),
+    "DBP": re.compile(r"diastolic blood pressure|diastolic bp\b|\bdbp\b|blood pressure[^.]{0,25}\bdiastolic|systolic and diastolic blood pressure", I),
+    "LDL": re.compile(r"\bldl[- ]?c\b|\bldl[- ]cholesterol|low[- ]density lipoprotein|\bldl\b(?=[^.]{0,20}\b(level|concentration|change))", I),
+    "HBA1C": re.compile(r"\bhb ?a1c\b|\ba1c\b|\bgly(?:cated|cosylated) ha?emoglobin|ha?emoglobin a1c", I),
+    "WALK": re.compile(r"\b6[- ]?(?:m|min|minutes?)[- ]?walk|\bsix[- ]minutes?[- ]walk|\b6mw[dt]\b", I),
+}
+NOT_CONTINUOUS = re.compile(r"proportion|percentage of (?:participants|patients|subjects)|percent of (?:participants|patients|subjects)|number of|"
+                            r"responder|achiev|reach(?:ed|ing)\b|time to|incidence|\bratio\b|area under|\bauc\b|variability|\bload\b|dipping|correlat|[<>≤≥]", I)
+NOT_BP = re.compile(r"pulmonary|ventric|ankle|\btoe\b|portal|intraocular", I)
+NOT_LDL = re.compile(r"particle|oxidi[sz]|receptor|subfraction|\bsize\b", I)
+POPULATIONS = {
+    "Hypertension": (r"hypertens", r"pulmonary|ocular|intracranial|portal|pregnan|gestation|pre-?hypertens"),
+    "Diabetes": (r"diabet|\bt[12]dm\b", r"insipidus|pre-?diabet"),
+    "Dyslipidaemia": (r"dyslipid|hyperlipid|hypercholester|hypertriglycerid|hyperlipoprotein", None),
+    "Coronary or cerebrovascular disease": (r"coronary|myocardial infarction|angina|isch[a]?emic heart|stroke|cerebrovascular|atherosclero", r"heat stroke"),
+    "Heart failure": (r"heart failure|cardiac failure", None),
+    "Pulmonary hypertension": (r"pulmonary (?:arterial )?hypertension|hypertension, pulmonary", None),
+    "Peripheral artery disease": (r"peripheral (?:arter|vascular)|claudication", None),
+    "Chronic kidney disease": (r"chronic kidney|chronic renal|end[- ]stage (?:renal|kidney)|dialysis", None),
+    "Obesity": (r"obes|overweight", None),
+}
+RANGE = {("SBP", "mmHg"): (3, 45), ("DBP", "mmHg"): (2, 30), ("LDL", "mg/dL"): (5, 90), ("LDL", "percent"): (5, 60),
+         ("HBA1C", "%-points"): (0.1, 4), ("WALK", "m"): (15, 250)}
+
+
+def populations(conditions):
+    return [p for p, (yes, no) in POPULATIONS.items()
+            if any(re.search(yes, c, I) and not (no and re.search(no, c, I)) for c in conditions)]
+
+
+def outcomes_in(title, row_title):
+    """Outcomes an (outcome measure title, row title) pair refers to; a title naming several needs a row that picks one."""
+    found = [k for k, p in OUTCOMES.items() if p.search(title)]
+    if NOT_CONTINUOUS.search(title + " " + row_title):
+        return []
+    if len(found) > 1:
+        words = {"SBP": r"systolic|\bsbp\b", "DBP": r"diastolic|\bdbp\b"}
+        found = [k for k in found if re.search(words.get(k, OUTCOMES[k].pattern), row_title, I)]
+    if len(found) != 1:
+        return []
+    k = found[0]
+    if k in ("SBP", "DBP"):
+        if NOT_BP.search(title + " " + row_title):
+            return []
+        other = r"diastolic|\bdbp\b" if k == "SBP" else r"systolic|\bsbp\b"
+        if re.search(other, row_title, I):
+            return []
+    if k == "LDL" and NOT_LDL.search(title):
+        return []
+    return [k]
+
+
+def value_type(title, row_title, unit):
+    """'change', 'percent change', 'baseline' or 'value'; the row title decides when it says."""
+    for text in (row_title, title + " " + unit):
+        if re.search(r"percent(?:age)?[- ]change|%\s*change|change[^.]{0,15}\(\s*%\s*\)|percent(?:age)? (?:reduction|decrease)", text, I):
+            return "percent change"
+        if re.search(r"change|reduction|decrease|increase|difference from baseline|\bcfb\b", text, I):
+            return "change"
+        if re.search(r"baseline", text, I) and not re.search(r"(?:week|month|day|year)\s*\d|\d+\s*(?:week|month|day|year)", text, I):
+            return "baseline"
+    return "value"
+
+
+def convert(outcome, vtype, unit):
+    """Factor to the table unit, or None when the unit is not recognised."""
+    u = unit.lower().strip()
+    pct = bool(re.search(r"%|percent", u))
+    if outcome in ("SBP", "DBP"):
+        return ("mmHg", 1.0) if re.search(r"mm ?\(?hg|millimet(?:er|re)s?(?:\(s\))? of mercury", u) and vtype != "percent change" else None
+    if outcome == "LDL":
+        if pct:
+            return ("percent", 1.0) if vtype in ("percent change", "change") else None
+        if vtype == "percent change":
+            return None
+        if re.search(r"mg ?/ ?d[l]|milligrams? (?:per|/) ?decilit", u):
+            return ("mg/dL", 1.0)
+        if re.search(r"mmol ?/ ?l|millimol(?:es?)? (?:per|/) ?lit", u):
+            return ("mg/dL", 38.67)
+        return None
+    if outcome == "HBA1C":
+        if vtype == "percent change":
+            return None
+        if re.search(r"mmol ?/ ?mol", u):
+            return ("%-points", 1 / 10.929)
+        return ("%-points", 1.0) if pct or re.search(r"hba1c|a1c|glyc", u) else None
+    if vtype == "percent change" or pct:
+        return None
+    if re.fullmatch(r"(?:m|meters?|metres?|meters? walked|distance in meters|meter \(m\)|meters \(m\)|m \(meters\))", u):
+        return ("m", 1.0)
+    return ("m", 0.3048) if re.fullmatch(r"feet|ft", u) else None
+
+
+def weeks(text):
+    """Longest time mentioned, in weeks."""
+    per = {"day": 1 / 7, "week": 1.0, "wk": 1.0, "month": 4.345, "year": 52.18}
+    found = [float(n) * per[u.lower()] for n, u in re.findall(r"(\d+(?:\.\d+)?)\s*-?\s*(day|week|wk|month|year)s?\b", text, I)]
+    found += [float(n) * per[u.lower()] for u, n in re.findall(r"\b(day|week|wk|month|year)s?\s*(\d+(?:\.\d+)?)", text, I)]
+    return max(found) if found else None
+
+
+def follow_up(row_title, time_frame):
+    w = weeks(row_title) or weeks(time_frame)
+    if w is None:
+        return "unclear"
+    return "up to 12 weeks" if w <= 12.5 else "13 to 26 weeks" if w <= 26.5 else "27 to 52 weeks" if w <= 53 else "over 52 weeks"
+
+
+def setting(outcome, title):
+    if outcome not in ("SBP", "DBP"):
+        return ""
+    if re.search(r"ambulatory|\babpm\b|24[- ]?h", title, I):
+        return "ambulatory"
+    if re.search(r"\bhome\b", title, I):
+        return "home"
+    if re.search(r"central|aortic", title, I):
+        return "central"
+    return "other or unstated"
+
+
+def pooled_sd(arms):
+    """arms: [(n, sd)]."""
+    return math.sqrt(sum((n - 1) * s * s for n, s in arms) / sum(n - 1 for n, _ in arms))

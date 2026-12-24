@@ -1,0 +1,45 @@
+{
+ "measures": 20414,
+ "n_cap_raw_simulation": 300,
+ "note": "POST HOC (22 Dec 2026). Skew/normality sensitivity. Gamma null assumes a non-negative variable with the pooled CV; it is an upper bound on skewness for variables with a floor at zero.",
+ "reps": 100,
+ "strata": {
+  "CV 0.5 to < 1": {
+   "excess_per_1000_vs_gamma": 1.9265143992055611,
+   "gross_expected_frozen_normal": 0.20287709591243314,
+   "gross_expected_gamma_null_simulated": 0.12,
+   "gross_observed_pooled_t": 4,
+   "gross_observed_welch": 3,
+   "mc_se_gamma": 0.03446737587922817,
+   "measures": 2014
+  },
+  "CV < 0.5": {
+   "excess_per_1000_vs_gamma": 3.5582154515778024,
+   "gross_expected_frozen_normal": 1.8539096214573918,
+   "gross_expected_gamma_null_simulated": 1.6,
+   "gross_observed_pooled_t": 67,
+   "gross_observed_welch": 64,
+   "mc_se_gamma": 0.1258570617804182,
+   "measures": 18380
+  },
+  "CV >= 1": {
+   "excess_per_1000_vs_gamma": 0.0,
+   "gross_expected_frozen_normal": 0.0020038698714658775,
+   "gross_expected_gamma_null_simulated": 0.0,
+   "gross_observed_pooled_t": 0,
+   "gross_observed_welch": 0,
+   "mc_se_gamma": 0.0,
+   "measures": 20
+  },
+  "all": {
+   "excess_per_1000_vs_gamma": 3.393749387675125,
+   "gross_expected_frozen_normal": 2.058790587241291,
+   "gross_expected_gamma_null_simulated": 1.72,
+   "gross_observed_pooled_t": 71,
+   "gross_observed_welch": 67,
+   "mc_se_gamma": 0.13049137902558927,
+   "measures": 20414
+  }
+ },
+ "welch_vs_pooled_both_gross": 67
+}

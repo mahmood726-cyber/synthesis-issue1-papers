@@ -1,0 +1,292 @@
+1 ('ABACAVIR SULFATE',) concordant
+2 ('ACETAMINOPHEN',) generic lacks
+4 ('ALISKIREN HEMIFUMARATE',) concordant
+5 ('ALOSETRON HYDROCHLORIDE',) concordant
+6 ('ALPRAZOLAM',) concordant
+7 ('ALPRAZOLAM',) concordant
+9 ('AMLODIPINE BESYLATE', 'HYDROCHLOROTHIAZIDE', 'OLMESARTAN MEDOXOMIL') concordant
+10 ('AMLODIPINE BESYLATE', 'OLMESARTAN MEDOXOMIL') concordant
+11 ('AMPHETAMINE',) concordant
+12 ('AMPHETAMINE ASPARTATE', 'AMPHETAMINE SULFATE', 'DEXTROAMPHETAMINE SACCHARATE', 'DEXTROAMPHETAMINE SULFATE') concordant
+14 ('APIXABAN',) concordant
+15 ('ARIPIPRAZOLE',) concordant
+16 ('ARIPIPRAZOLE',) concordant
+17 ('ARSENIC TRIOXIDE',) concordant
+18 ('ASENAPINE MALEATE',) concordant
+20 ('ATOMOXETINE HYDROCHLORIDE',) concordant
+21 ('AZATHIOPRINE',) concordant
+22 ('AZILSARTAN KAMEDOXOMIL',) concordant
+23 ('BEXAROTENE',) concordant
+24 ('BREXPIPRAZOLE',) concordant
+25 ('BUMETANIDE',) concordant
+26 ('BUPIVACAINE HYDROCHLORIDE',) generic lacks
+27 ('BUPIVACAINE HYDROCHLORIDE', 'EPINEPHRINE BITARTRATE') concordant
+28 ('BUPRENORPHINE',) concordant
+29 ('BUPROPION HYDROCHLORIDE',) concordant
+30 ('CANDESARTAN CILEXETIL',) concordant
+31 ('CANDESARTAN CILEXETIL', 'HYDROCHLOROTHIAZIDE') concordant
+32 ('CAPECITABINE',) concordant
+33 ('CARBOPROST TROMETHAMINE',) generic lacks
+36 ('CELECOXIB',) concordant
+37 ('CIPROFLOXACIN',) concordant
+38 ('CIPROFLOXACIN HYDROCHLORIDE',) concordant
+39 ('CITALOPRAM HYDROBROMIDE',) concordant
+40 ('CITALOPRAM HYDROBROMIDE',) concordant
+41 ('CLADRIBINE',) concordant
+42 ('CLINDAMYCIN HYDROCHLORIDE',) concordant
+43 ('CLINDAMYCIN PHOSPHATE',) concordant
+44 ('CLOMIPRAMINE HYDROCHLORIDE',) concordant
+45 ('CLONAZEPAM',) concordant
+46 ('CLONIDINE HYDROCHLORIDE',) generic lacks
+47 ('CLOPIDOGREL BISULFATE',) concordant
+48 ('CLOZAPINE',) concordant
+49 ('CODEINE SULFATE',) concordant
+50 ('CYCLOSPORINE',) concordant
+51 ('CYCLOSPORINE',) concordant
+52 ('DABIGATRAN ETEXILATE MESYLATE',) concordant
+53 ('DANTROLENE SODIUM',) concordant
+54 ('DAPAGLIFLOZIN', 'METFORMIN HYDROCHLORIDE') concordant
+56 ('DAUNORUBICIN HYDROCHLORIDE',) concordant
+57 ('DEFERASIROX',) concordant
+58 ('DEFERASIROX',) concordant
+59 ('DEFERASIROX',) concordant
+60 ('DEFERIPRONE',) concordant
+61 ('DESIPRAMINE HYDROCHLORIDE',) concordant
+62 ('DESMOPRESSIN ACETATE',) generic lacks
+63 ('DEXMETHYLPHENIDATE HYDROCHLORIDE',) concordant
+64 ('DEXMETHYLPHENIDATE HYDROCHLORIDE',) concordant
+65 ('DEXTROAMPHETAMINE SULFATE',) concordant
+66 ('DIAZEPAM',) concordant
+67 ('DICLOFENAC POTASSIUM',) concordant
+68 ('DICLOFENAC POTASSIUM',) concordant
+70 ('DICLOFENAC SODIUM', 'MISOPROSTOL') concordant
+71 ('DIHYDROERGOTAMINE MESYLATE',) concordant
+72 ('DISOPYRAMIDE PHOSPHATE',) generic lacks
+73 ('DIVALPROEX SODIUM',) concordant
+74 ('DIVALPROEX SODIUM',) concordant
+75 ('DIVALPROEX SODIUM',) concordant
+76 ('DOCETAXEL',) concordant
+77 ('DOFETILIDE',) generic lacks
+78 ('DOXORUBICIN HYDROCHLORIDE',) concordant
+79 ('DOXORUBICIN HYDROCHLORIDE',) concordant
+80 ('DROSPIRENONE', 'ETHINYL ESTRADIOL') concordant
+81 ('DROSPIRENONE', 'ETHINYL ESTRADIOL') concordant
+82 ('DROSPIRENONE', 'ETHINYL ESTRADIOL', 'LEVOMEFOLATE CALCIUM') concordant
+83 ('DULOXETINE HYDROCHLORIDE',) concordant
+84 ('ELTROMBOPAG OLAMINE',) concordant
+85 ('ELTROMBOPAG OLAMINE',) concordant
+86 ('EMTRICITABINE', 'TENOFOVIR DISOPROXIL FUMARATE') concordant
+87 ('ENALAPRIL MALEATE',) concordant
+88 ('ENALAPRIL MALEATE',) generic lacks
+89 ('ENALAPRIL MALEATE', 'HYDROCHLOROTHIAZIDE') concordant
+90 ('ENOXAPARIN SODIUM',) concordant
+91 ('ENOXAPARIN SODIUM',) concordant
+92 ('ENTECAVIR',) concordant
+93 ('ESTRADIOL',) concordant
+94 ('ESTRADIOL',) concordant
+95 ('ESTRADIOL',) concordant
+96 ('ESTRADIOL', 'LEVONORGESTREL') concordant
+97 ('ESTRADIOL', 'NORETHINDRONE ACETATE') concordant
+98 ('ESTRADIOL VALERATE',) concordant
+99 ('ESTROGENS, CONJUGATED',) concordant
+100 ('ESZOPICLONE',) generic lacks
+101 ('ETHINYL ESTRADIOL', 'LEVONORGESTREL') generic lacks
+102 ('ETHINYL ESTRADIOL', 'NORETHINDRONE ACETATE') concordant
+103 ('ETHINYL ESTRADIOL', 'NORETHINDRONE ACETATE') concordant
+104 ('FEBUXOSTAT',) concordant
+105 ('FELBAMATE',) concordant
+106 ('FELBAMATE',) concordant
+107 ('FERRIC CARBOXYMALTOSE',) concordant
+108 ('FERUMOXYTOL',) concordant
+109 ('FLUCYTOSINE',) concordant
+110 ('FLUOXETINE HYDROCHLORIDE',) concordant
+111 ('FOSCARNET SODIUM',) concordant
+112 ('FOSPHENYTOIN SODIUM',) concordant
+113 ('GADOBUTROL',) concordant
+114 ('GADOTERATE MEGLUMINE',) concordant
+115 ('GADOTERIDOL',) concordant
+116 ('GLATIRAMER ACETATE',) concordant
+117 ('HYDROCHLOROTHIAZIDE', 'IRBESARTAN') concordant
+118 ('HYDROCHLOROTHIAZIDE', 'LISINOPRIL') concordant
+119 ('HYDROCHLOROTHIAZIDE', 'LOSARTAN POTASSIUM') concordant
+120 ('HYDROCHLOROTHIAZIDE', 'OLMESARTAN MEDOXOMIL') concordant
+121 ('HYDROCHLOROTHIAZIDE', 'TELMISARTAN') concordant
+122 ('HYDROMORPHONE HYDROCHLORIDE',) concordant
+123 ('HYDROMORPHONE HYDROCHLORIDE',) concordant
+124 ('HYDROMORPHONE HYDROCHLORIDE',) concordant
+127 ('IDARUBICIN HYDROCHLORIDE',) concordant
+128 ('IFOSFAMIDE',) concordant
+129 ('ILOPERIDONE',) concordant
+131 ('INDOMETHACIN',) concordant
+132 ('IODIXANOL',) concordant
+133 ('IOHEXOL',) concordant
+134 ('IOHEXOL',) concordant
+136 ('IRBESARTAN',) concordant
+137 ('IRINOTECAN HYDROCHLORIDE',) concordant
+138 ('ISOTRETINOIN',) concordant
+139 ('ITRACONAZOLE',) concordant
+140 ('LAMIVUDINE',) concordant
+141 ('LAMIVUDINE',) concordant
+142 ('LAMIVUDINE', 'ZIDOVUDINE') concordant
+143 ('LAPATINIB DITOSYLATE',) concordant
+144 ('LENALIDOMIDE',) concordant
+145 ('LEVOTHYROXINE SODIUM',) concordant
+146 ('LEVOTHYROXINE SODIUM',) concordant
+147 ('LINAGLIPTIN', 'METFORMIN HYDROCHLORIDE') concordant
+148 ('LIOTHYRONINE SODIUM',) concordant
+149 ('LIRAGLUTIDE',) generic lacks
+150 ('LISINOPRIL',) concordant
+151 ('LOMUSTINE',) concordant
+153 ('LORAZEPAM',) concordant
+154 ('LORAZEPAM',) concordant
+155 ('LOSARTAN POTASSIUM',) concordant
+156 ('MARAVIROC',) concordant
+157 ('MEDROXYPROGESTERONE ACETATE',) concordant
+158 ('MEDROXYPROGESTERONE ACETATE',) concordant
+159 ('MEPERIDINE HYDROCHLORIDE',) concordant
+160 ('METFORMIN HYDROCHLORIDE',) concordant
+161 ('METFORMIN HYDROCHLORIDE', 'SITAGLIPTIN PHOSPHATE') concordant
+162 ('METFORMIN HYDROCHLORIDE', 'SITAGLIPTIN PHOSPHATE') concordant
+163 ('METHADONE HYDROCHLORIDE',) concordant
+164 ('METHADONE HYDROCHLORIDE',) concordant
+165 ('METHADONE HYDROCHLORIDE',) concordant
+166 ('METHOHEXITAL SODIUM',) concordant
+167 ('METHOTREXATE SODIUM',) concordant
+168 ('METHYLENE BLUE',) concordant
+169 ('METOCLOPRAMIDE HYDROCHLORIDE',) concordant
+171 ('METRONIDAZOLE',) concordant
+173 ('MIDAZOLAM',) concordant
+174 ('MIFEPRISTONE',) concordant
+175 ('MILNACIPRAN HYDROCHLORIDE',) concordant
+176 ('MISOPROSTOL',) concordant
+177 ('MONTELUKAST SODIUM',) concordant
+178 ('MONTELUKAST SODIUM',) concordant
+179 ('MONTELUKAST SODIUM',) concordant
+180 ('MORPHINE SULFATE',) concordant
+181 ('MORPHINE SULFATE',) concordant
+182 ('MORPHINE SULFATE',) concordant
+183 ('MORPHINE SULFATE',) concordant
+184 ('MOXIFLOXACIN HYDROCHLORIDE',) concordant
+185 ('MYCOPHENOLATE SODIUM',) concordant
+187 ('NAPROXEN SODIUM',) concordant
+188 ('NAPROXEN SODIUM', 'SUMATRIPTAN SUCCINATE') concordant
+189 ('NELARABINE',) concordant
+190 ('NILOTINIB HYDROCHLORIDE',) concordant
+191 ('NITROGLYCERIN',) generic lacks
+192 ('OLANZAPINE',) concordant
+193 ('OLANZAPINE',) concordant
+194 ('OLANZAPINE',) concordant
+195 ('OLMESARTAN MEDOXOMIL',) concordant
+196 ('OXYCODONE HYDROCHLORIDE',) concordant
+197 ('OXYCODONE HYDROCHLORIDE',) concordant
+199 ('PACLITAXEL',) concordant
+200 ('PALIPERIDONE',) concordant
+201 ('PENICILLAMINE',) generic lacks
+202 ('PENICILLAMINE',) generic lacks
+203 ('PERAMPANEL',) concordant
+204 ('PERAMPANEL',) concordant
+205 ('PHENELZINE SULFATE',) concordant
+206 ('POMALIDOMIDE',) concordant
+208 ('PRASUGREL HYDROCHLORIDE',) concordant
+210 ('PROPYLTHIOURACIL',) concordant
+211 ('QUETIAPINE FUMARATE',) concordant
+212 ('QUETIAPINE FUMARATE',) concordant
+213 ('RALOXIFENE HYDROCHLORIDE',) concordant
+214 ('REMIFENTANIL HYDROCHLORIDE',) concordant
+215 ('RIOCIGUAT',) concordant
+216 ('RISPERIDONE',) concordant
+217 ('RISPERIDONE',) concordant
+218 ('RISPERIDONE',) concordant
+219 ('RISPERIDONE',) concordant
+220 ('RITONAVIR',) concordant
+222 ('SERTRALINE HYDROCHLORIDE',) concordant
+223 ('SERTRALINE HYDROCHLORIDE',) concordant
+224 ('SERTRALINE HYDROCHLORIDE',) concordant
+227 ('SODIUM NITROPRUSSIDE',) concordant
+228 ('SODIUM OXYBATE',) concordant
+229 ('SUCCINYLCHOLINE CHLORIDE',) concordant
+230 ('SUNITINIB MALATE',) concordant
+231 ('TACROLIMUS',) concordant
+232 ('TACROLIMUS',) concordant
+233 ('TACROLIMUS',) concordant
+236 ('TAPENTADOL HYDROCHLORIDE',) concordant
+237 ('TEMAZEPAM',) concordant
+239 ('TERIFLUNOMIDE',) concordant
+240 ('TICAGRELOR',) concordant
+241 ('TIGECYCLINE',) concordant
+242 ('TINIDAZOLE',) concordant
+243 ('TOFACITINIB CITRATE',) concordant
+244 ('TOFACITINIB CITRATE',) concordant
+245 ('TOFACITINIB CITRATE',) concordant
+246 ('TOLVAPTAN',) concordant
+247 ('TOPOTECAN HYDROCHLORIDE',) concordant
+248 ('TOPOTECAN HYDROCHLORIDE',) concordant
+249 ('TOREMIFENE CITRATE',) concordant
+250 ('TRANYLCYPROMINE SULFATE',) concordant
+251 ('TRIAMTERENE',) generic lacks
+253 ('VENLAFAXINE HYDROCHLORIDE',) concordant
+254 ('VIGABATRIN',) concordant
+255 ('VIGABATRIN',) concordant
+256 ('ZIDOVUDINE',) concordant
+257 ('ZIDOVUDINE',) concordant
+258 ('ZIPRASIDONE HYDROCHLORIDE',) concordant
+259 ('ZIPRASIDONE MESYLATE',) concordant
+260 ('ZOLPIDEM TARTRATE',) concordant
+261 ('ZOLPIDEM TARTRATE',) concordant
+262 ('ZOLPIDEM TARTRATE',) concordant
+{
+ "n": 236,
+ "direction_B_candidates": 19,
+ "stable_0": {
+  "k": 15,
+  "n": 236,
+  "wilson": [
+   0.038892595699133,
+   0.10220669125106047
+  ],
+  "bootstrap_numpy": [
+   0.032520325203252036,
+   0.09921487825899578
+  ]
+ },
+ "stable_182": {
+  "k": 15,
+  "n": 236,
+  "wilson": [
+   0.038892595699133,
+   0.10220669125106047
+  ],
+  "bootstrap_numpy": [
+   0.03278688524590164,
+   0.1
+  ]
+ },
+ "stable_365": {
+  "k": 15,
+  "n": 236,
+  "wilson": [
+   0.038892595699133,
+   0.10220669125106047
+  ],
+  "bootstrap_numpy": [
+   0.032520325203252036,
+   0.1
+  ]
+ },
+ "stable_730": {
+  "k": 15,
+  "n": 236,
+  "wilson": [
+   0.038892595699133,
+   0.10220669125106047
+  ],
+  "bootstrap_numpy": [
+   0.032520325203252036,
+   0.09829059829059829
+  ]
+ },
+ "label_level": {
+  "lacking": 36,
+  "generic_labels": 1832
+ }
+}

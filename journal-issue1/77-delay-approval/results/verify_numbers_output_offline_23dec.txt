@@ -1,0 +1,3 @@
+SKIPPED (needs Drugs@FDA export): fda hash, fda records, aggregates_main/extra/flow re-run
+SKIPPED (needs Drugs@FDA export): trial-level csv equals fresh categories
+25 checks, 0 mismatches

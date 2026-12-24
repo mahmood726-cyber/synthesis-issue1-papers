@@ -1,0 +1,588 @@
+{
+  "n_rows": 204,
+  "n_derived_old_or_new": 165,
+  "k_old_among_derived": 138,
+  "state2_counts": {
+    "old": 138,
+    "new": 27,
+    "no_pair": 26,
+    "both": 10,
+    "none": 3
+  },
+  "records_state_counts": {
+    "old": 168,
+    "new": 36
+  },
+  "records_n_old_or_new": 204,
+  "records_k_old": 168,
+  "agreement_pair": 156,
+  "agreement_state": 165,
+  "table_records_by_second": {
+    "new": {
+      "both": 1,
+      "new": 27,
+      "no_pair": 8,
+      "none": 0,
+      "old": 0
+    },
+    "old": {
+      "both": 9,
+      "new": 0,
+      "no_pair": 18,
+      "none": 3,
+      "old": 138
+    }
+  },
+  "disagreeing_notice_pmcids": [
+    "4724792",
+    "4969791",
+    "5016875",
+    "5040540",
+    "5603446",
+    "6206002",
+    "6280408",
+    "6327860",
+    "6485317",
+    "6630297",
+    "6861411",
+    "7024795",
+    "7048807",
+    "7139297",
+    "7298717",
+    "7397472",
+    "7404319",
+    "7498428",
+    "7998014",
+    "8139536",
+    "8483944",
+    "8899710",
+    "9148682",
+    "9186161",
+    "9264635",
+    "9595122",
+    "9802109",
+    "10034531",
+    "10040334",
+    "10193444",
+    "10964901",
+    "11009164",
+    "11036417",
+    "11060148",
+    "11282024",
+    "11291510",
+    "11410554",
+    "11421476",
+    "11647462",
+    "11672235",
+    "11967272",
+    "12022675",
+    "12025821",
+    "12042353",
+    "12078491",
+    "12086650",
+    "12117112",
+    "12191185",
+    "12304498",
+    "12399481",
+    "12403023",
+    "12420914",
+    "12468913",
+    "12636038"
+  ],
+  "disagreements": [
+    {
+      "notice_pmcid": "4724792",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "second",
+      "why": "79\u219263 comes first in notice; both are real abstract changes."
+    },
+    {
+      "notice_pmcid": "4969791",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "both",
+      "why": "Same change; only the minus or dash sign differs."
+    },
+    {
+      "notice_pmcid": "5016875",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "5040540",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "both",
+      "right_side": "mixed",
+      "why": "6\u21924 months comes first (second right); state is old (records right)."
+    },
+    {
+      "notice_pmcid": "5603446",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "new",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Identifier digits changed; abstract shows new; second ignores letter-attached numbers."
+    },
+    {
+      "notice_pmcid": "6206002",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "6280408",
+      "pair_agrees": true,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "both",
+      "right_side": "records",
+      "why": "Old value remains; new number matched an unrelated abstract phrase."
+    },
+    {
+      "notice_pmcid": "6327860",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "both",
+      "right_side": "records",
+      "why": "Second misaligned numbers between old and new passages."
+    },
+    {
+      "notice_pmcid": "6485317",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "both",
+      "why": "Same change; only the minus or dash sign differs."
+    },
+    {
+      "notice_pmcid": "6630297",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "none",
+      "right_side": "records",
+      "why": "50\u219240 years is the correction; second paired unrelated numbers."
+    },
+    {
+      "notice_pmcid": "6861411",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "new",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "7024795",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "records",
+      "why": "Second misaligned numbers between old and new passages."
+    },
+    {
+      "notice_pmcid": "7048807",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "7139297",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "new",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "7298717",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "new",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Identifier digits changed; abstract shows new; second ignores letter-attached numbers."
+    },
+    {
+      "notice_pmcid": "7397472",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "7404319",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Chemical position 6\u21922 changed in abstract; second missed the rewritten sentence."
+    },
+    {
+      "notice_pmcid": "7498428",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "new",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Identifier digits changed; abstract shows new; second ignores letter-attached numbers."
+    },
+    {
+      "notice_pmcid": "7998014",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "second",
+      "why": "0.2 A/W\u219251 mA/W comes first (unit change); both show old."
+    },
+    {
+      "notice_pmcid": "8139536",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "mixed",
+      "why": "Records' pair real but notice's first is 48.1\u219245.2%; second missed both."
+    },
+    {
+      "notice_pmcid": "8483944",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "new",
+      "state2": "new",
+      "right_side": "records",
+      "why": "2.35\u21927.67 comes first; second took the following CI limit."
+    },
+    {
+      "notice_pmcid": "8899710",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "9148682",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "second",
+      "why": "Specificity 57\u219251% comes first; both real; states agree."
+    },
+    {
+      "notice_pmcid": "9186161",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "9264635",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "both",
+      "right_side": "mixed",
+      "why": "28\u219227 comes first (second right); state is old (records right)."
+    },
+    {
+      "notice_pmcid": "9595122",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "9802109",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "GEO accession changed (identifier, not quantity); second skipped link text."
+    },
+    {
+      "notice_pmcid": "10034531",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "new",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "10040334",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "new",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "10193444",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "records",
+      "why": "Second misaligned numbers between old and new passages."
+    },
+    {
+      "notice_pmcid": "10964901",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "both",
+      "why": "Same change; only the minus or dash sign differs."
+    },
+    {
+      "notice_pmcid": "11009164",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "11036417",
+      "pair_agrees": true,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "both",
+      "right_side": "records",
+      "why": "Old value remains; new number matched an unrelated abstract phrase."
+    },
+    {
+      "notice_pmcid": "11060148",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "none",
+      "right_side": "records",
+      "why": "GEO accession changed (identifier, not quantity); second skipped link text."
+    },
+    {
+      "notice_pmcid": "11282024",
+      "pair_agrees": true,
+      "state_agrees": false,
+      "state_records": "new",
+      "state2": "both",
+      "right_side": "records",
+      "why": "LO2 percentage is corrected; second matched another, unchanged 38%."
+    },
+    {
+      "notice_pmcid": "11291510",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "second",
+      "why": "68\u219268.7 is real; 6.2\u219224.7 mispairs pinch with grip strength."
+    },
+    {
+      "notice_pmcid": "11410554",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "11421476",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "both",
+      "why": "Same change; only the minus or dash sign differs."
+    },
+    {
+      "notice_pmcid": "11647462",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "new",
+      "state2": "new",
+      "right_side": "both",
+      "why": "Same change; only the minus or dash sign differs."
+    },
+    {
+      "notice_pmcid": "11672235",
+      "pair_agrees": true,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "both",
+      "right_side": "records",
+      "why": "Old value remains; new number matched an unrelated abstract phrase."
+    },
+    {
+      "notice_pmcid": "11967272",
+      "pair_agrees": true,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "both",
+      "right_side": "records",
+      "why": "Old value remains; new number matched an unrelated abstract phrase."
+    },
+    {
+      "notice_pmcid": "12022675",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "both",
+      "why": "Same change; only the minus or dash sign differs."
+    },
+    {
+      "notice_pmcid": "12025821",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "new",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "12042353",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "12078491",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "old",
+      "state2": "old",
+      "right_side": "both",
+      "why": "Same change; only the minus or dash sign differs."
+    },
+    {
+      "notice_pmcid": "12086650",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "12117112",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "both",
+      "right_side": "mixed",
+      "why": "44\u219236% comes first (second right); state is old (records right)."
+    },
+    {
+      "notice_pmcid": "12191185",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "none",
+      "right_side": "records",
+      "why": "350\u2192355 is the abstract change; second paired an age bound."
+    },
+    {
+      "notice_pmcid": "12304498",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "12399481",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "12403023",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "second",
+      "why": "1\u219215 is a study date, which the rules exclude."
+    },
+    {
+      "notice_pmcid": "12420914",
+      "pair_agrees": true,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "both",
+      "right_side": "records",
+      "why": "Old value remains; new number matched an unrelated abstract phrase."
+    },
+    {
+      "notice_pmcid": "12468913",
+      "pair_agrees": false,
+      "state_agrees": false,
+      "state_records": "old",
+      "state2": "no_pair",
+      "right_side": "records",
+      "why": "Change is in the notice; second's patterns missed it."
+    },
+    {
+      "notice_pmcid": "12636038",
+      "pair_agrees": false,
+      "state_agrees": true,
+      "state_records": "new",
+      "state2": "new",
+      "right_side": "records",
+      "why": "Second misaligned numbers between old and new passages."
+    }
+  ],
+  "fetch_or_parse_errors": {},
+  "adjudication_counts": {
+    "second": 5,
+    "both": 7,
+    "records": 38,
+    "mixed": 4
+  },
+  "adjudication_note": "Judged by the author of the second program after comparison (not blind). No code changes after comparison."
+}

@@ -1,0 +1,6 @@
+{
+ "source": "REVIEW_17dec.md: post hoc reading by a separate AI reviewer, not a person",
+ "drawn": 50, "machine_old": 41, "machine_new": 9,
+ "judged_labels_about": 3, "borderline_more": "1 or 2",
+ "old_without_labels": 39, "n_without_labels": 47
+}

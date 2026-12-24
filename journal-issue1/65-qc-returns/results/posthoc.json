@@ -1,0 +1,259 @@
+{
+ "flow_by_year": {
+  "2019": {
+   "posted_met": 1244,
+   "posted_not_met": 3847,
+   "unposted_returned": 426,
+   "unposted_cancelled": 19,
+   "posted_unknown": 1,
+   "total": 5537
+  },
+  "2020": {
+   "posted_not_met": 4318,
+   "posted_met": 1556,
+   "unposted_returned": 461,
+   "unposted_cancelled": 18,
+   "posted_unknown": 2,
+   "total": 6355
+  },
+  "2021": {
+   "posted_not_met": 4267,
+   "posted_met": 1454,
+   "unposted_returned": 591,
+   "posted_unknown": 1,
+   "unposted_cancelled": 18,
+   "total": 6331
+  },
+  "2022": {
+   "posted_not_met": 4231,
+   "posted_met": 922,
+   "unposted_returned": 929,
+   "unposted_cancelled": 37,
+   "posted_unknown": 1,
+   "unposted_pending": 1,
+   "total": 6121
+  },
+  "2023": {
+   "posted_not_met": 4852,
+   "unposted_returned": 1129,
+   "posted_met": 988,
+   "unposted_cancelled": 43,
+   "total": 7012
+  },
+  "2024": {
+   "posted_not_met": 4797,
+   "unposted_cancelled": 36,
+   "unposted_returned": 1107,
+   "posted_met": 959,
+   "posted_unknown": 1,
+   "total": 6900
+  },
+  "2025": {
+   "posted_not_met": 5168,
+   "unposted_returned": 1317,
+   "posted_met": 926,
+   "unposted_cancelled": 32,
+   "total": 7443
+  }
+ },
+ "contrasts": {
+  "primary": {
+   "fall_points": -10.029878327698983,
+   "ci95": [
+    -12.159508647120054,
+    -7.75092327801159
+   ],
+   "label": "worsened substantially"
+  },
+  "unknown_as_met": {
+   "fall_points": -10.043880296587215,
+   "ci95": [
+    -12.181820679076772,
+    -7.756952927263394
+   ],
+   "label": "worsened substantially"
+  },
+  "unknown_as_not_met": {
+   "fall_points": -10.025819975113492,
+   "ci95": [
+    -12.159508647120054,
+    -7.746989078948663
+   ],
+   "label": "worsened substantially"
+  },
+  "posted_only": {
+   "fall_points": -9.240003901425942,
+   "ci95": [
+    -11.656722614345439,
+    -6.777496088035429
+   ],
+   "label": "worsened modestly"
+  },
+  "without_unposted_cancelled": {
+   "fall_points": -10.053546542161962,
+   "ci95": [
+    -12.201179482878954,
+    -7.813491192219946
+   ],
+   "label": "worsened substantially"
+  },
+  "industry": {
+   "fall_points": -11.377939561283723,
+   "ci95": [
+    -16.00401833966737,
+    -6.956227758577327
+   ],
+   "label": "worsened substantially"
+  },
+  "not_industry": {
+   "fall_points": -7.868390721621732,
+   "ci95": [
+    -9.740886677996919,
+    -5.972808082820935
+   ],
+   "label": "worsened modestly"
+  }
+ },
+ "by_quarter": {
+  "2019Q1": {
+   "proportion": 0.7897853441894893,
+   "events": 1067,
+   "n": 1351
+  },
+  "2019Q2": {
+   "proportion": 0.7627464309993202,
+   "events": 1122,
+   "n": 1471
+  },
+  "2019Q3": {
+   "proportion": 0.7939308398023994,
+   "events": 1125,
+   "n": 1417
+  },
+  "2019Q4": {
+   "proportion": 0.7540478026214341,
+   "events": 978,
+   "n": 1297
+  },
+  "2020Q1": {
+   "proportion": 0.7329545454545454,
+   "events": 1032,
+   "n": 1408
+  },
+  "2020Q2": {
+   "proportion": 0.7331499312242091,
+   "events": 1066,
+   "n": 1454
+  },
+  "2020Q3": {
+   "proportion": 0.771836950767602,
+   "events": 1458,
+   "n": 1889
+  },
+  "2020Q4": {
+   "proportion": 0.7746566791510612,
+   "events": 1241,
+   "n": 1602
+  },
+  "2021Q1": {
+   "proportion": 0.7608286252354048,
+   "events": 1212,
+   "n": 1593
+  },
+  "2021Q2": {
+   "proportion": 0.7680652680652681,
+   "events": 1318,
+   "n": 1716
+  },
+  "2021Q3": {
+   "proportion": 0.7684542586750789,
+   "events": 1218,
+   "n": 1585
+  },
+  "2021Q4": {
+   "proportion": 0.7855153203342619,
+   "events": 1128,
+   "n": 1436
+  },
+  "2022Q1": {
+   "proportion": 0.8329853862212944,
+   "events": 1197,
+   "n": 1437
+  },
+  "2022Q2": {
+   "proportion": 0.8540856031128404,
+   "events": 1317,
+   "n": 1542
+  },
+  "2022Q3": {
+   "proportion": 0.8456026058631921,
+   "events": 1298,
+   "n": 1535
+  },
+  "2022Q4": {
+   "proportion": 0.8629283489096573,
+   "events": 1385,
+   "n": 1605
+  },
+  "2023Q1": {
+   "proportion": 0.8541790160047421,
+   "events": 1441,
+   "n": 1687
+  },
+  "2023Q2": {
+   "proportion": 0.8641304347826086,
+   "events": 1590,
+   "n": 1840
+  },
+  "2023Q3": {
+   "proportion": 0.8536866359447005,
+   "events": 1482,
+   "n": 1736
+  },
+  "2023Q4": {
+   "proportion": 0.8639222412807318,
+   "events": 1511,
+   "n": 1749
+  },
+  "2024Q1": {
+   "proportion": 0.8808724832214765,
+   "events": 1575,
+   "n": 1788
+  },
+  "2024Q2": {
+   "proportion": 0.8674094707520892,
+   "events": 1557,
+   "n": 1795
+  },
+  "2024Q3": {
+   "proportion": 0.8555347091932458,
+   "events": 1368,
+   "n": 1599
+  },
+  "2024Q4": {
+   "proportion": 0.8386721025043681,
+   "events": 1440,
+   "n": 1717
+  },
+  "2025Q1": {
+   "proportion": 0.8618995633187773,
+   "events": 1579,
+   "n": 1832
+  },
+  "2025Q2": {
+   "proportion": 0.8827377956718672,
+   "events": 1754,
+   "n": 1987
+  },
+  "2025Q3": {
+   "proportion": 0.8867147270854789,
+   "events": 1722,
+   "n": 1942
+  },
+  "2025Q4": {
+   "proportion": 0.8692033293697978,
+   "events": 1462,
+   "n": 1682
+  }
+ }
+}

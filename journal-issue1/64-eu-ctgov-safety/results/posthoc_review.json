@@ -1,0 +1,75 @@
+{
+ "deaths": {
+  "comparable": 207,
+  "both_zero": 103,
+  "any_death": 104,
+  "differ": 9,
+  "ct_larger": 9,
+  "eu_larger": 0,
+  "abs_min": 1,
+  "abs_median": 13,
+  "abs_max": 125,
+  "sum_eu_differing": 145,
+  "sum_ct_differing": 435,
+  "not_comparable": 93,
+  "why_not_comparable": {
+   "not posted on ClinicalTrials.gov only": 72,
+   "death denominators differ": 21
+  }
+ },
+ "second_program": {
+  "shared": 297,
+  "sae_totals_differ_between_programs": 3,
+  "death_totals_differ_between_programs": 2,
+  "sae_differs_flag_differs": 0,
+  "largest": {
+   "study_eu_sae": 45,
+   "study_ct_sae": 45,
+   "second_eu_sae": 222,
+   "second_ct_sae": 222,
+   "study_eu_deaths": 5,
+   "study_ct_deaths": 130,
+   "second_eu_deaths": 37,
+   "second_ct_deaths": 210
+  }
+ },
+ "placeholder": {
+  "excluded": 12,
+  "otherwise_comparable": 10,
+  "differing": 0,
+  "differing_totals": [],
+  "with_them": {
+   "k": 5,
+   "n": 310
+  }
+ },
+ "table": {
+  "comparable": {
+   "trials": 300,
+   "with_year": 300,
+   "year_median": 2019.0,
+   "terminated": 36,
+   "with_groups": 300,
+   "groups_median": 2.5,
+   "participants_median": 217.5
+  },
+  "not_usable": {
+   "trials": 229,
+   "with_year": 220,
+   "year_median": 2018.0,
+   "terminated": 48,
+   "with_groups": 228,
+   "groups_median": 3.0,
+   "participants_median": 140.5
+  },
+  "not_comparable": {
+   "trials": 49,
+   "with_year": 48,
+   "year_median": 2018.5,
+   "terminated": 6,
+   "with_groups": 49,
+   "groups_median": 3,
+   "participants_median": 295
+  }
+ }
+}

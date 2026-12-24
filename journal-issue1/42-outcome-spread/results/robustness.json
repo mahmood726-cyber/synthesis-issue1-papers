@@ -1,0 +1,714 @@
+{
+ "audit": {
+  "rows": 80,
+  "wrong": 9,
+  "doubtful": 12,
+  "ok": 59,
+  "wrong_excluding_arguable": 6,
+  "arguable_rows": [
+   11,
+   40,
+   45
+  ],
+  "limit_wrong_rows": 4,
+  "limit_rate": 0.05,
+  "rate_wrong": {
+   "x": 9,
+   "n": 80,
+   "rate": 0.1125,
+   "ci_low": 0.05275151314568753,
+   "ci_high": 0.20284659191699012
+  },
+  "rate_wrong_excluding_arguable": {
+   "x": 6,
+   "n": 80,
+   "rate": 0.075,
+   "ci_low": 0.028020546176841233,
+   "ci_high": 0.15612793173607212
+  },
+  "rate_wrong_or_doubtful": {
+   "x": 21,
+   "n": 80,
+   "rate": 0.2625,
+   "ci_low": 0.17040925110040822,
+   "ci_high": 0.3728508302124319
+  },
+  "p_value_rate_above_5pct_wrong": 0.018403094505885755,
+  "p_value_rate_above_5pct_wrong_excluding_arguable": 0.2107753214989628,
+  "flagged": [
+   {
+    "row": 3,
+    "nct": "NCT02037061",
+    "role": "treatment",
+    "n": 24,
+    "type": "final",
+    "verdict": "doubtful",
+    "reason": "Row is 'immediate post op' while the time frame is 6 weeks and later rows exist; taken as first row because this label has no number.",
+    "arguable": false
+   },
+   {
+    "row": 4,
+    "nct": "NCT02226367",
+    "role": "treatment",
+    "n": 46,
+    "type": "change",
+    "verdict": "wrong",
+    "reason": "SE is really an SD: posted 'SE' 4.1 (placebo 6.4) on a 0-30 craving scale gives SD 27.8 (47.9), not believable for the change score.",
+    "arguable": false
+   },
+   {
+    "row": 10,
+    "nct": "NCT00876343",
+    "role": "treatment",
+    "n": 197,
+    "type": "change",
+    "verdict": "doubtful",
+    "reason": "Values may be ANCOVA-adjusted (description: 'by covariance analysis'); SE 0.6 in all arms, and one-figure SE makes the SD imprecise.",
+    "arguable": false
+   },
+   {
+    "row": 11,
+    "nct": "NCT00613938",
+    "role": "treatment",
+    "n": 278,
+    "type": "final",
+    "verdict": "wrong",
+    "reason": "Value type: SPID48 is a sum of pain intensity differences from baseline, so it is a change score, not a final value.",
+    "arguable": true
+   },
+   {
+    "row": 13,
+    "nct": "NCT01802151",
+    "role": "treatment",
+    "n": 21,
+    "type": "final",
+    "verdict": "doubtful",
+    "reason": "SE posted to one figure (0.1), so SD 0.46 is very imprecise; Week 6 is after the 4 weeks of dosing; placebo Week 1 'SE' 0.8 suggests mixed dispersions.",
+    "arguable": false
+   },
+   {
+    "row": 15,
+    "nct": "NCT05868577",
+    "role": "placebo",
+    "n": 20,
+    "type": "final",
+    "verdict": "wrong",
+    "reason": "Baseline value: the outcome time frame is 'Baseline' (arms 46.7 v 47.5 before the injection).",
+    "arguable": false
+   },
+   {
+    "row": 21,
+    "nct": "NCT00717769",
+    "role": "treatment",
+    "n": 119,
+    "type": "change",
+    "verdict": "doubtful",
+    "reason": "Day 29 chosen although 'Follow-up Week 4' is later; the parser read it as 4 weeks. Day 29 is the end of treatment, but the stated row rule is not met.",
+    "arguable": false
+   },
+   {
+    "row": 28,
+    "nct": "NCT01689779",
+    "role": "placebo",
+    "n": 32,
+    "type": "change",
+    "verdict": "doubtful",
+    "reason": "Percent change in 25(OH)D with SD 4 (other arm 6) is implausibly small for between-person variation; may be an SE.",
+    "arguable": false
+   },
+   {
+    "row": 30,
+    "nct": "NCT01227265",
+    "role": "placebo",
+    "n": 158,
+    "type": "change",
+    "verdict": "wrong",
+    "reason": "Model-adjusted: the description says the mean change comes from a constrained longitudinal data analysis (cLDA); the SE is a model SE.",
+    "arguable": false
+   },
+   {
+    "row": 32,
+    "nct": "NCT01393457",
+    "role": "treatment",
+    "n": 31,
+    "type": "final",
+    "verdict": "wrong",
+    "reason": "Not a raw continuous mean: means of predicted probabilities from a generalised linear mixed model (unit mislabelled as number of screens).",
+    "arguable": false
+   },
+   {
+    "row": 37,
+    "nct": "NCT02739542",
+    "role": "placebo",
+    "n": 43,
+    "type": "final",
+    "verdict": "doubtful",
+    "reason": "Censored time to first event posted as mean and SD; not clearly an eligible continuous outcome.",
+    "arguable": false
+   },
+   {
+    "row": 40,
+    "nct": "NCT00708201",
+    "role": "placebo",
+    "n": 134,
+    "type": "final",
+    "verdict": "wrong",
+    "reason": "Kaplan-Meier estimate of mean time with censoring (39 placebo, 17 drug censored); KM SE x sqrt(n) is not an SD.",
+    "arguable": true
+   },
+   {
+    "row": 42,
+    "nct": "NCT01154985",
+    "role": "placebo",
+    "n": 55,
+    "type": "change",
+    "verdict": "wrong",
+    "reason": "Model means labelled SD: analyses give least-squares means; the SDs 4.79/4.80/4.45 match the SEs of the sibling LS-mean ALT outcome (month 3: 4.61/4.61/4.27).",
+    "arguable": false
+   },
+   {
+    "row": 45,
+    "nct": "NCT00761930",
+    "role": "placebo",
+    "n": 34,
+    "type": "final",
+    "verdict": "wrong",
+    "reason": "Arm role: the 'placebo comparator' is a marketed fluoride toothpaste (active control); it passed only because the group title repeats 'Placebo Comparator'.",
+    "arguable": true
+   },
+   {
+    "row": 48,
+    "nct": "NCT00826202",
+    "role": "placebo",
+    "n": 20,
+    "type": "final",
+    "verdict": "doubtful",
+    "reason": "SD 1.2 (other arm 1.4) on a 0-36 scale with 15-20 people, analysed by mixed model: very probably SE or model SE.",
+    "arguable": false
+   },
+   {
+    "row": 53,
+    "nct": "NCT01190085",
+    "role": "treatment",
+    "n": 14,
+    "type": "final",
+    "verdict": "doubtful",
+    "reason": "Description says the change in A-VAS (delta) was used; posted values may be changes, not final values.",
+    "arguable": false
+   },
+   {
+    "row": 60,
+    "nct": "NCT04267926",
+    "role": "treatment",
+    "n": 15,
+    "type": "final",
+    "verdict": "doubtful",
+    "reason": "SEs 2.8/2.8/3.0 almost equal at every week despite n 16/15/14, with a mixed-model analysis: likely model estimates.",
+    "arguable": false
+   },
+   {
+    "row": 62,
+    "nct": "NCT04244253",
+    "role": "placebo",
+    "n": 109,
+    "type": "change",
+    "verdict": "doubtful",
+    "reason": "MMRM trial posting mean (SE); the values may be least-squares means (not stated).",
+    "arguable": false
+   },
+   {
+    "row": 68,
+    "nct": "NCT04310423",
+    "role": "treatment",
+    "n": 10,
+    "type": "final",
+    "verdict": "doubtful",
+    "reason": "Row is One Hour; the latest is Four Hours. Times written in words are not parsed, so the first row was taken.",
+    "arguable": false
+   },
+   {
+    "row": 72,
+    "nct": "NCT01698320",
+    "role": "placebo",
+    "n": 170,
+    "type": "change",
+    "verdict": "wrong",
+    "reason": "Week 52 is in the open-label period (all on albuterol; change from Week 12), so there is no placebo contrast; n=170 used, row label says 159.",
+    "arguable": false
+   },
+   {
+    "row": 80,
+    "nct": "NCT01890746",
+    "role": "treatment",
+    "n": 58,
+    "type": "change",
+    "verdict": "doubtful",
+    "reason": "'Worst post-baseline' row taken; the end-of-study row (listed first) was dropped because it is typed 'chnge' and not seen as a change row.",
+    "arguable": false
+   }
+  ]
+ },
+ "software": {
+  "numpy": "2.4.6",
+  "seed": "n4-2026-12-robust-23dec"
+ },
+ "contamination_v3": {
+  "CV ratio, final values": {
+   "all": {
+    "trials": 1333,
+    "sponsors": 592,
+    "ratio": 1.0177308376223702,
+    "low": 0.9934626888359723,
+    "high": 1.0425918048931833,
+    "df": 440.11953606725456,
+    "verdict": "no material change"
+   },
+   "removed: 9 rows judged wrong": {
+    "trials": 1328,
+    "sponsors": 592,
+    "ratio": 1.0177708683249687,
+    "low": 0.9933597929357765,
+    "high": 1.0427818276694956,
+    "df": 445.64392023412324,
+    "verdict": "no material change",
+    "removed": 5
+   },
+   "removed: 9 wrong and 12 doubtful": {
+    "trials": 1321,
+    "sponsors": 592,
+    "ratio": 1.0173919766935693,
+    "low": 0.9930271246417325,
+    "high": 1.0423546432469204,
+    "df": 444.8312163339837,
+    "verdict": "no material change",
+    "removed": 12
+   },
+   "random removal of 11.2%": {
+    "draws": 100,
+    "ratio_2.5": 1.0107596829046985,
+    "ratio_97.5": 1.0242945556216585,
+    "lowest_ci_low": 0.98363153818835,
+    "highest_ci_high": 1.0502246644869047,
+    "share_same_verdict": 1.0
+   },
+   "worst case, 11.2%, highest effects removed": {
+    "trials": 1183,
+    "sponsors": 545,
+    "ratio": 0.959508830733198,
+    "low": 0.9399541447187142,
+    "high": 0.9794703299388078,
+    "df": 377.7377978378273,
+    "verdict": "no material change"
+   },
+   "worst case, 11.2%, lowest effects removed": {
+    "trials": 1183,
+    "sponsors": 541,
+    "ratio": 1.0845774384179343,
+    "low": 1.0650142088697585,
+    "high": 1.1045000246274272,
+    "df": 346.5899446750229,
+    "verdict": "inconclusive"
+   },
+   "random removal of 20.3%": {
+    "draws": 100,
+    "ratio_2.5": 1.0080811280792097,
+    "ratio_97.5": 1.0301762280284315,
+    "lowest_ci_low": 0.9764946578882188,
+    "highest_ci_high": 1.0583877890620892,
+    "share_same_verdict": 1.0
+   },
+   "worst case, 20.3%, highest effects removed": {
+    "trials": 1062,
+    "sponsors": 514,
+    "ratio": 0.9265580932440248,
+    "low": 0.9077192727633191,
+    "high": 0.945787894909942,
+    "df": 358.66588170822087,
+    "verdict": "no material change"
+   },
+   "worst case, 20.3%, lowest effects removed": {
+    "trials": 1062,
+    "sponsors": 502,
+    "ratio": 1.1214453496315968,
+    "low": 1.1017844185924248,
+    "high": 1.1414571226347718,
+    "df": 315.780110343285,
+    "verdict": "material"
+   }
+  },
+  "SD ratio, changes": {
+   "all": {
+    "trials": 1877,
+    "sponsors": 730,
+    "ratio": 1.0574992232618983,
+    "low": 1.0239724542765036,
+    "high": 1.0921237212280928,
+    "df": 637.4839383619005,
+    "verdict": "no material change"
+   },
+   "removed: 9 rows judged wrong": {
+    "trials": 1873,
+    "sponsors": 729,
+    "ratio": 1.0580554537441325,
+    "low": 1.0245098787606772,
+    "high": 1.0926994130616965,
+    "df": 635.8211548758864,
+    "verdict": "no material change",
+    "removed": 4
+   },
+   "removed: 9 wrong and 12 doubtful": {
+    "trials": 1868,
+    "sponsors": 729,
+    "ratio": 1.0580587918958722,
+    "low": 1.0246162364103322,
+    "high": 1.0925928824143936,
+    "df": 633.2753198464917,
+    "verdict": "no material change",
+    "removed": 9
+   },
+   "random removal of 11.2%": {
+    "draws": 100,
+    "ratio_2.5": 1.0466949061817141,
+    "ratio_97.5": 1.067180187051743,
+    "lowest_ci_low": 1.0103320436147365,
+    "highest_ci_high": 1.1079339775825867,
+    "share_same_verdict": 0.84
+   },
+   "worst case, 11.2%, highest effects removed": {
+    "trials": 1666,
+    "sponsors": 672,
+    "ratio": 0.9636624412127349,
+    "low": 0.9464722159099788,
+    "high": 0.9811648825964199,
+    "df": 423.3287017357671,
+    "verdict": "no material change"
+   },
+   "worst case, 11.2%, lowest effects removed": {
+    "trials": 1666,
+    "sponsors": 661,
+    "ratio": 1.1496387084314839,
+    "low": 1.1169427513455874,
+    "high": 1.1832917652509833,
+    "df": 600.9219517482989,
+    "verdict": "material"
+   },
+   "random removal of 20.3%": {
+    "draws": 100,
+    "ratio_2.5": 1.0407030606282377,
+    "ratio_97.5": 1.0738027454188923,
+    "lowest_ci_low": 1.004775494952983,
+    "highest_ci_high": 1.1245449997699988,
+    "share_same_verdict": 0.73
+   },
+   "worst case, 20.3%, highest effects removed": {
+    "trials": 1496,
+    "sponsors": 616,
+    "ratio": 0.9191003600165533,
+    "low": 0.8972038542675825,
+    "high": 0.9415312559843514,
+    "df": 555.9776348823044,
+    "verdict": "inconclusive"
+   },
+   "worst case, 20.3%, lowest effects removed": {
+    "trials": 1496,
+    "sponsors": 613,
+    "ratio": 1.1920672428509818,
+    "low": 1.1556295632832334,
+    "high": 1.2296538238785628,
+    "df": 564.8109908313504,
+    "verdict": "material"
+   }
+  }
+ },
+ "null_planned": {
+  "replicates": 200,
+  "label_swap_full_sample": {
+   "CV ratio, final values": {
+    "mean_log_ratio": 2.142444234987658e-05,
+    "sd_log_ratio": 0.009821512785838963,
+    "ratio_2.5": 0.9806349510599662,
+    "ratio_97.5": 1.0190104063402587,
+    "share_ci_excludes_1": 0.04,
+    "share_material": 0.0
+   },
+   "SD ratio, changes": {
+    "mean_log_ratio": 0.000252352179701187,
+    "sd_log_ratio": 0.012359129893360417,
+    "ratio_2.5": 0.9742579596577926,
+    "ratio_97.5": 1.0240080563543932,
+    "share_ci_excludes_1": 0.04,
+    "share_material": 0.0
+   }
+  },
+  "subsets": {
+   "change SD ratio, standardised difference above 0.5": {
+    "observed": {
+     "trials": 612,
+     "sponsors": 326,
+     "ratio": 1.0943597886029839,
+     "low": 1.036924911482976,
+     "high": 1.154975961758278,
+     "df": 281.25319007914544,
+     "verdict": "inconclusive"
+    },
+    "label_swap_null": {
+     "ratio_2.5": 0.9614357246873471,
+     "median": 0.9984605831472875,
+     "ratio_97.5": 1.0520693509127685,
+     "share_at_or_above_observed": 0.0
+    },
+    "equal_true_sd_null": {
+     "ratio_2.5": 0.990399144662204,
+     "median": 1.000235740840031,
+     "ratio_97.5": 1.010197949638178,
+     "share_at_or_above_observed": 0.0,
+     "mean_trials_selected": 621.125
+    },
+    "predicted_from_mean_sd_link": {
+     "ratio": 1.1315841241697218,
+     "same_sign_trials_in_subset": 437
+    }
+   },
+   "change SD ratio, standardised difference above 0.8": {
+    "observed": {
+     "trials": 347,
+     "sponsors": 211,
+     "ratio": 1.1408193572061502,
+     "low": 1.0664567433483068,
+     "high": 1.2203671774722809,
+     "df": 177.60817387244086,
+     "verdict": "inconclusive"
+    },
+    "label_swap_null": {
+     "ratio_2.5": 0.9337304620844209,
+     "median": 1.0003464465837246,
+     "ratio_97.5": 1.0641173118418967,
+     "share_at_or_above_observed": 0.0
+    },
+    "equal_true_sd_null": {
+     "ratio_2.5": 0.984800604668135,
+     "median": 0.9993012210704677,
+     "ratio_97.5": 1.012402536404368,
+     "share_at_or_above_observed": 0.0,
+     "mean_trials_selected": 356.32
+    },
+    "predicted_from_mean_sd_link": {
+     "ratio": 1.1844338397420302,
+     "same_sign_trials_in_subset": 240
+    }
+   }
+  }
+ },
+ "margins_planned": {
+  "primary: CV ratio, final values": {
+   "ratio": 1.0123556875918638,
+   "low": 0.9886596677469934,
+   "high": 1.0366196494442887,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "primary: variability ratio, change from baseline": {
+   "ratio": 1.0505924177281125,
+   "low": 1.0196392466154978,
+   "high": 1.0824852337250401,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "inconclusive"
+  },
+  "sensitivity, CV ratio, final values: bounded scales excluded": {
+   "ratio": 0.9919929009567771,
+   "low": 0.9557624472899572,
+   "high": 1.029596756326735,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, CV ratio, final values: standard errors excluded": {
+   "ratio": 1.0179635830539138,
+   "low": 0.9923350950069157,
+   "high": 1.0442539638454897,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, CV ratio, final values: groups matched by exact arm label only": {
+   "ratio": 0.9983902425491992,
+   "low": 0.9723671405954232,
+   "high": 1.0251097911505676,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, CV ratio, final values: placebo or vehicle wording only": {
+   "ratio": 1.0162936422252742,
+   "low": 0.9936535523478168,
+   "high": 1.039449579571347,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, CV ratio, final values: ratios beyond 3-fold excluded": {
+   "ratio": 1.0184786460616428,
+   "low": 0.9981221403852483,
+   "high": 1.0392503186866369,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, CV ratio, final values: skewed outcomes excluded": {
+   "ratio": 0.9899991515425287,
+   "low": 0.96193376912968,
+   "high": 1.0188833696333184,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, variability ratio, change from baseline: bounded scales excluded": {
+   "ratio": 1.1281668712046835,
+   "low": 1.074430586744468,
+   "high": 1.1845907078466908,
+   "verdict_0.90_1.10": "inconclusive",
+   "verdict_0.95_1.05": "material"
+  },
+  "sensitivity, variability ratio, change from baseline: standard errors excluded": {
+   "ratio": 1.0496775835158214,
+   "low": 1.022644425802159,
+   "high": 1.0774253509193557,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "inconclusive"
+  },
+  "sensitivity, variability ratio, change from baseline: groups matched by exact arm label only": {
+   "ratio": 1.0573421609434857,
+   "low": 1.022149644771592,
+   "high": 1.0937463521385462,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "inconclusive"
+  },
+  "sensitivity, variability ratio, change from baseline: placebo or vehicle wording only": {
+   "ratio": 1.0519156929374187,
+   "low": 1.0201075872181027,
+   "high": 1.0847156112872143,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "inconclusive"
+  },
+  "sensitivity, variability ratio, change from baseline: ratios beyond 3-fold excluded": {
+   "ratio": 1.029965652316044,
+   "low": 1.017978406312033,
+   "high": 1.0420940546214754,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  }
+ },
+ "margins_revised": {
+  "primary: CV ratio, final values": {
+   "ratio": 1.0177308376223702,
+   "low": 0.9934626888359723,
+   "high": 1.0425918048931833,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "primary: variability ratio, change from baseline": {
+   "ratio": 1.0574992232618983,
+   "low": 1.0239724542765036,
+   "high": 1.0921237212280928,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "inconclusive"
+  },
+  "sensitivity, CV ratio, final values: bounded scales excluded": {
+   "ratio": 0.9939773293845579,
+   "low": 0.958099524460609,
+   "high": 1.0311986449285393,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, CV ratio, final values: standard errors excluded": {
+   "ratio": 1.0210054799861101,
+   "low": 0.9947868966393429,
+   "high": 1.0479150797857815,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, CV ratio, final values: groups matched by exact arm label only": {
+   "ratio": 1.0041663521560489,
+   "low": 0.9775602118104063,
+   "high": 1.0314966286679752,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, CV ratio, final values: placebo or vehicle wording only": {
+   "ratio": 1.022768491873789,
+   "low": 0.9997045901399352,
+   "high": 1.0463644943586399,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, CV ratio, final values: ratios beyond 3-fold excluded": {
+   "ratio": 1.0248639443926686,
+   "low": 1.0042758750845417,
+   "high": 1.045874077606095,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, CV ratio, final values: skewed outcomes excluded": {
+   "ratio": 0.999158319760976,
+   "low": 0.9713771243664391,
+   "high": 1.0277340518994709,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  },
+  "sensitivity, variability ratio, change from baseline: bounded scales excluded": {
+   "ratio": 1.1313407100239863,
+   "low": 1.0776672678887198,
+   "high": 1.187687369094097,
+   "verdict_0.90_1.10": "inconclusive",
+   "verdict_0.95_1.05": "material"
+  },
+  "sensitivity, variability ratio, change from baseline: standard errors excluded": {
+   "ratio": 1.055160810487018,
+   "low": 1.0243367302345228,
+   "high": 1.0869124411195479,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "inconclusive"
+  },
+  "sensitivity, variability ratio, change from baseline: groups matched by exact arm label only": {
+   "ratio": 1.0599304268310605,
+   "low": 1.0274419524500131,
+   "high": 1.0934462107988843,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "inconclusive"
+  },
+  "sensitivity, variability ratio, change from baseline: placebo or vehicle wording only": {
+   "ratio": 1.0585349658292365,
+   "low": 1.024263445691697,
+   "high": 1.093953199829775,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "inconclusive"
+  },
+  "sensitivity, variability ratio, change from baseline: ratios beyond 3-fold excluded": {
+   "ratio": 1.031854002203804,
+   "low": 1.0197862830923239,
+   "high": 1.0440645255939534,
+   "verdict_0.90_1.10": "no material change",
+   "verdict_0.95_1.05": "no material change"
+  }
+ },
+ "near_zero_planned": {
+  "change_trials": 1883,
+  "same_direction": 1585,
+  "same_direction_both_above_half_sd": 963,
+  "share_of_same_direction_not_above_half_sd": 0.3924290220820189,
+  "share_of_all_change_trials_not_in_that_subset": 0.48858204992033993
+ },
+ "near_zero_revised": {
+  "change_trials": 1877,
+  "same_direction": 1568,
+  "same_direction_both_above_half_sd": 890,
+  "share_of_same_direction_not_above_half_sd": 0.4323979591836735,
+  "share_of_all_change_trials_not_in_that_subset": 0.525839104954715
+ },
+ "cortes_sd_ratio": {
+  "variance_ratio": [
+   0.89,
+   0.81,
+   0.97
+  ],
+  "sd_ratio": [
+   0.9433981132056604,
+   0.9,
+   0.9848857801796105
+  ]
+ }
+}

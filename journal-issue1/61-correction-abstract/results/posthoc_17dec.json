@@ -1,0 +1,25 @@
+{
+ "run_date": "2026-12-17",
+ "size_old_shown": {
+  "articles": 168,
+  "with_nonzero_old": 167,
+  "median_percent": 21.052631578947366,
+  "under_5_percent": 40,
+  "at_least_20_percent": 89
+ },
+ "size_all": {
+  "articles": 204,
+  "with_nonzero_old": 203,
+  "median_percent": 22.90076335877863,
+  "under_5_percent": 48,
+  "at_least_20_percent": 110
+ },
+ "corrected_mark": {
+  "old": 0,
+  "new": 8
+ },
+ "old_shown_notices_saying_corrected": [
+  77,
+  168
+ ]
+}

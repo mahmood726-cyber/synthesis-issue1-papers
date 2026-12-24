@@ -1,0 +1,121 @@
+{
+ "cluster_bootstrap_and_weighting": {
+  "seed": 20261223,
+  "replicates": 2000,
+  "trials_resampled": 822,
+  "median_p90_p10_ratio": 1.7097171994037013,
+  "median_p90_p10_ratio_ci": [
+   1.6193695221675972,
+   1.908789921279928
+  ],
+  "all_rows": {
+   "rows": 58,
+   "median_p10_ci_upper_over_lower": 1.483375801263855,
+   "median_p90_ci_upper_over_lower": 1.3533674084321095,
+   "median_weighted_over_unweighted_p10": 1.0531468350423747,
+   "median_weighted_over_unweighted_p90": 1.0011765343205232,
+   "max_abs_change_p10_percent": 72.3544550584931,
+   "max_abs_change_p90_percent": 55.71013084035161,
+   "rows_weighted_change_over_10_percent": 29.0,
+   "median_ratio_p90_p10_weighted": 1.655517460576943
+  },
+  "rows_under_20_trials": {
+   "rows": 28,
+   "median_p10_ci_upper_over_lower": 1.483375801263855,
+   "median_p90_ci_upper_over_lower": 1.3863907197644987,
+   "median_weighted_over_unweighted_p10": 1.0376622361656942,
+   "median_weighted_over_unweighted_p90": 1.0007182716394873,
+   "max_abs_change_p10_percent": 32.51151590370003,
+   "max_abs_change_p90_percent": 37.533620353946176,
+   "rows_weighted_change_over_10_percent": 13.0,
+   "median_ratio_p90_p10_weighted": 1.5357339481475334
+  },
+  "rows_20_or_more_trials": {
+   "rows": 30,
+   "median_p10_ci_upper_over_lower": 1.4874302852356505,
+   "median_p90_ci_upper_over_lower": 1.276007482318983,
+   "median_weighted_over_unweighted_p10": 1.0679610020546098,
+   "median_weighted_over_unweighted_p90": 1.0011765343205232,
+   "max_abs_change_p10_percent": 72.3544550584931,
+   "max_abs_change_p90_percent": 55.71013084035161,
+   "rows_weighted_change_over_10_percent": 16.0,
+   "median_ratio_p90_p10_weighted": 1.8442746997879347
+  }
+ },
+ "sampling_share": {
+  "by_outcome": {
+   "DBP": {
+    "rows": 16,
+    "median_share": 0.11733719551981699,
+    "min_share": 0.05238668192525679,
+    "max_share": 0.2733225108825594,
+    "median_share_if_sampling_variance_doubled": 0.23467439103963397
+   },
+   "HBA1C": {
+    "rows": 12,
+    "median_share": 0.024982980806029186,
+    "min_share": 0.0035935391840044703,
+    "max_share": 0.05379528350704515,
+    "median_share_if_sampling_variance_doubled": 0.04996596161205837
+   },
+   "LDL": {
+    "rows": 9,
+    "median_share": 0.06419135474262405,
+    "min_share": 0.030166162410282173,
+    "max_share": 0.21662198340198963,
+    "median_share_if_sampling_variance_doubled": 0.1283827094852481
+   },
+   "SBP": {
+    "rows": 17,
+    "median_share": 0.07903290290164902,
+    "min_share": 0.031260079489991564,
+    "max_share": 0.17737551642683422,
+    "median_share_if_sampling_variance_doubled": 0.15806580580329804
+   },
+   "WALK": {
+    "rows": 4,
+    "median_share": 0.07920068336610402,
+    "min_share": 0.014559034687406124,
+    "max_share": 0.3042430556101851,
+    "median_share_if_sampling_variance_doubled": 0.15840136673220803
+   }
+  },
+  "all_median_share": 0.06678690799010056,
+  "all_median_share_if_doubled": 0.13357381598020113
+ },
+ "within_trial_change_vs_value": {
+  "pairs": 142,
+  "trials": 72,
+  "median_ratio": 0.9270450501057464,
+  "median_ratio_ci_trial_bootstrap": [
+   0.8959594856737026,
+   0.9591730249666205
+  ],
+  "q1": 0.8385736329516362,
+  "q3": 1.0124103768080541,
+  "pairs_with_change_lower": 103,
+  "by_outcome": {
+   "SBP": {
+    "pairs": 44,
+    "median_ratio": 0.9591690505223404
+   },
+   "DBP": {
+    "pairs": 46,
+    "median_ratio": 0.9404421265623895
+   },
+   "LDL": {
+    "pairs": 6,
+    "median_ratio": 1.0561483372284841
+   },
+   "HBA1C": {
+    "pairs": 33,
+    "median_ratio": 0.889350084353137
+   },
+   "WALK": {
+    "pairs": 13,
+    "median_ratio": 0.6688873814328854
+   }
+  },
+  "bootstrap_seed": 20261224
+ }
+}

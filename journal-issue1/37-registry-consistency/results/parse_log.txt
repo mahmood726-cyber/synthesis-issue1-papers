@@ -1,0 +1,35 @@
+records 48769
+adverseEvents.deathsNumAffected 91197 0
+adverseEvents.deathsNumAtRisk 91197 0
+adverseEvents.otherNumAffected 143083 0
+adverseEvents.otherNumAtRisk 142395 0
+adverseEvents.seriousNumAffected 143083 0
+adverseEvents.seriousNumAtRisk 142427 0
+analysis.ciLowerLimit 41291 8
+analysis.ciPctValue 44902 0
+analysis.ciUpperLimit 41325 5
+analysis.pValue 50198 7
+analysis.paramValue 46113 2
+baseline.categoryValue 1605670 1164
+baseline.classDenom 131325 0
+baseline.denom 174446 67
+baseline.measureDenom 3162 125
+flow.numSubjects 612074 318
+outcome.categoryValue 284633 216
+outcome.classDenom 88580 0
+outcome.denom 302392 132
+distinct paramType 3235 {'excluded': 523, 'ratio': 9396, 'unknown': 10563, 'difference': 25648}
+outcome.categoryValue [('NA', 216)]
+baseline.categoryValue [('NA', 1164)]
+outcome.denom [('NA', 132)]
+baseline.denom [('NA', 67)]
+flow.numSubjects [('NA', 318)]
+analysis.pValue [('< 0 .0125', 2), ('p<0.20', 1), ('p=0.001', 1), ('p<0.001', 1), ('0. 9818', 1), ('0. 1071', 1)]
+baseline.measureDenom [('NA', 125)]
+analysis.ciUpperLimit [('- 0.0112', 1), ('- 0.0180', 1), ('- 0.0160', 1), ('- 0.0278', 1), ('- 0.43', 1)]
+analysis.paramValue [('- 0.34', 1), ('- 1.18', 1)]
+analysis.ciLowerLimit [('- 0.8077', 1), ('- 0.6', 1), ('- 4.84', 1), ('- 2.10', 1), ('- 0.74', 1), ('- 0.36', 1), ('- 1.92', 1), ('-0. 54', 1)]
+== excluded [('Odds Ratio, log', 77), ('Vaccine Efficacy', 38), ('Hazard Ratio, log', 38), ('Difference in log-transformed GM', 38), ('Vaccine efficacy', 36), ('Risk Ratio, log', 21), ('Difference of Log10 GMT', 12), ('Relative Risk Reduction', 11), ('Log-Scale mean difference', 10), ('Percent reduction', 9), ('Relative Risk Reduction (%)', 9), ('Percent reduction over Placebo', 8), ('Vaccine efficacy rate', 7), ('Prevention Efficacy (PE)', 6), ('Rate reduction', 6), ('Protective Efficacy (%)', 6), ('% Relative Reduction', 5), ('% Reduction', 5), ('LS Mean Reduction', 5), ('Percent reduction in risk of death', 5), ('mean difference, log transformed values', 4), ('Percent Reduction', 4), ('Relative reduction in lesions', 4), ('Difference-Seroprotective concentration', 4), ('Vaccine efficacy (VE)', 4), ('Ratio Difference', 4), ('Relative Risk Reduction (RRR)', 4), ('least square mean difference ratio', 4), ('Efficacy', 3), ('Relative risk reduction', 3)]
+== ratio [('Hazard Ratio (HR)', 2974), ('Odds Ratio (OR)', 2630), ('Risk Ratio (RR)', 683), ('Geometric Mean Ratio', 483), ('Geometric mean ratio', 425), ('GMR', 160), ('Rate Ratio', 102), ('Rate ratio', 80), ('Ratio of geometric least squares means', 67), ('Cumulative Odds Ratio', 66), ('Geometric mean ratio (GMR)', 63), ('Ratio of Geometric Means', 62), ('Ratio of geometric LS means', 60), ('Ratio of geometric least square mean', 48), ('Ratio of geometric means', 48), ('Adjusted geometric mean ratio (%)', 46), ('Geometric mean ratio (%)', 45), ('Geometric Mean Ratio (GMR)', 38), ('Incidence Rate Ratio', 37), ('ratio of geometric mean titer', 36), ('Ratio of Geometric Least Square Means', 36), ('Geometric Mean Ratio (%)', 33), ('Ratio of Geometric Least Squares Means', 29), ('Ratio of geometric least squares mean', 28), ('Ratio of geometric least square means', 28), ('Count/Rate Ratio', 28), ('Ratio of Geometric LS Means', 26), ('Relative risk', 24), ('Ratio of Geometric LS Mean', 23), ('Ratio of geometric mean', 22)]
+== difference [('Mean Difference (Final Values)', 7599), ('Mean Difference (Net)', 3548), ('LS Mean Difference', 1490), ('Risk Difference (RD)', 960), ('Least squares mean difference', 749), ('Median Difference (Final Values)', 445), ('Difference in percentage', 445), ('Least Squares Mean Difference', 443), ('Least Square Mean Difference', 406), ('LS mean difference', 400), ('Difference', 359), ('Treatment difference', 279), ('Percentage Difference', 269), ('Difference in Percentage', 216), ('Adjusted Mean Difference', 194), ('Median Difference (Net)', 179), ('Adjusted mean difference', 177), ('Least square mean difference', 162), ('Difference in Percentages', 150), ('Difference in Percent', 138), ('Difference in percentages', 127), ('Percent difference', 124), ('Difference in LS Means', 121), ('Difference in percentage of participants', 117), ('Percent Difference', 111), ('Difference in proportions', 107), ('LS Mean difference', 106), ('Treatment Difference', 101), ('Least Squares (LS) Mean Difference', 99), ('Difference in Least Squares Means', 97)]
+== unknown [('Slope', 1055), ('GMT Ratio', 537), ('Ratio', 535), ('Cox Proportional Hazard', 281), ('GMT ratio', 229), ('Ratio of the T/R geometric mean x 100', 204), ('GMC Ratio', 200), ('GMC ratio', 157), ('LS Mean', 150), ('beta coefficient', 115), ('Geometric Test/Ref Ratio x 100', 107), ('Posterior Median Ratio', 100), ('Adjusted GMC ratio', 99), ('Ratio of Adjusted Geometric Means', 93), ('Test/Ref Ratio of LS Means x 100', 87), ('Geometric Least Squares Mean Ratio', 81), ('Ratio of adjusted geometric means', 74), ('Least Squares Mean', 67), ('Geometric LS Mean Ratio', 61), ('Geometric Least Squares mean Ratio', 61), ('Ratio of GMTs', 54), ("Standardized contrast (Cohen's d)", 49), ('Effect size', 45), ('Proportion', 44), ('Least Squares (LS) Means', 43), ('Treatment ratio', 41), ("Cohen's d", 38), ('Percentage of participants', 38), ('Beta', 37), ('Adjusted GMT ratio', 36)]

@@ -1,0 +1,26 @@
+{
+ "open": {
+  "separate_protocol_dated_by_pcd": {
+   "k": 2025,
+   "n": 6837,
+   "p": 0.2961825362000878
+  },
+  "separate_protocol_dated_by_pcd_among_flagged": {
+   "k": 942,
+   "n": 2115,
+   "p": 0.4453900709219858
+  }
+ },
+ "masked": {
+  "separate_protocol_dated_by_pcd": {
+   "k": 5883,
+   "n": 14475,
+   "p": 0.40642487046632125
+  },
+  "separate_protocol_dated_by_pcd_among_flagged": {
+   "k": 3151,
+   "n": 5479,
+   "p": 0.5751049461580581
+  }
+ }
+}

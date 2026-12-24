@@ -1,0 +1,21 @@
+{
+ "test": "seed-1 rows with more than 1.1 times the baseline-table participants, read again",
+ "accepted_but_wrong": [
+  {
+   "row": 26,
+   "nct": "NCT00125853"
+  },
+  {
+   "row": 36,
+   "nct": "NCT01669928"
+  },
+  {
+   "row": 52,
+   "nct": "NCT01194245"
+  },
+  {
+   "row": 69,
+   "nct": "NCT00759967"
+  }
+ ]
+}

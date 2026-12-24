@@ -1,0 +1,324 @@
+{
+ "eligible": 1323,
+ "main": {
+  "L": {
+   "k": 231,
+   "n": 1323,
+   "share": 0.1746,
+   "ci": [
+    0.1551,
+    0.196
+   ]
+  },
+  "U": {
+   "k": 1204,
+   "n": 1323,
+   "share": 0.9101,
+   "ci": [
+    0.8934,
+    0.9243
+   ]
+  },
+  "unlinked": 973,
+  "unlinked_by_kind": {
+   "NO_SPONSOR_MATCH": 92,
+   "NO_NAME_MATCH": 708,
+   "AMBIGUOUS_PRODUCT": 173
+  }
+ },
+ "strict_orig": {
+  "L": {
+   "k": 130,
+   "n": 1323,
+   "share": 0.0983,
+   "ci": [
+    0.0834,
+    0.1155
+   ]
+  },
+  "U": {
+   "k": 1103,
+   "n": 1323,
+   "share": 0.8337,
+   "ci": [
+    0.8127,
+    0.8528
+   ]
+  }
+ },
+ "ambiguous_dropped": {
+  "L": {
+   "k": 231,
+   "n": 1150,
+   "share": 0.2009,
+   "ci": [
+    0.1787,
+    0.225
+   ]
+  },
+  "U": {
+   "k": 1031,
+   "n": 1150,
+   "share": 0.8965,
+   "ci": [
+    0.8776,
+    0.9128
+   ]
+  }
+ },
+ "flag_not_required": {
+  "eligible": 2384,
+  "L": {
+   "k": 347,
+   "n": 2384,
+   "share": 0.1456,
+   "ci": [
+    0.132,
+    0.1603
+   ]
+  },
+  "U": {
+   "k": 2212,
+   "n": 2384,
+   "share": 0.9279,
+   "ci": [
+    0.9168,
+    0.9376
+   ]
+  }
+ },
+ "results_any": {
+  "k": 1203,
+  "n": 1323,
+  "share": 0.9093,
+  "ci": [
+   0.8926,
+   0.9236
+  ]
+ },
+ "results_within_2y30d": {
+  "k": 997,
+  "n": 1323,
+  "share": 0.7536,
+  "ci": [
+   0.7297,
+   0.7761
+  ]
+ },
+ "linked": 350,
+ "linked_results_any": {
+  "k": 349,
+  "n": 350,
+  "share": 0.9971,
+  "ci": [
+   0.984,
+   0.9995
+  ]
+ },
+ "linked_approved_in_window": {
+  "k": 231,
+  "n": 350,
+  "share": 0.66,
+  "ci": [
+   0.6089,
+   0.7077
+  ]
+ },
+ "paired_2x2_any_results": {
+  "approved_results": 231,
+  "approved_no_results": 0,
+  "not_approved_results": 118,
+  "not_approved_no_results": 1
+ },
+ "paired_2x2_results_within_2y30d": {
+  "approved_results2": 219,
+  "approved_no_results2": 12,
+  "not_approved_results2": 97,
+  "not_approved_no_results2": 22
+ },
+ "strata_prior_orig": {
+  "already_approved_ingredient": {
+   "linked": 164,
+   "in_window": {
+    "k": 131,
+    "n": 164,
+    "share": 0.7988,
+    "ci": [
+     0.7309,
+     0.853
+    ]
+   },
+   "strict_orig_in_window": {
+    "k": 30,
+    "n": 164,
+    "share": 0.1829,
+    "ci": [
+     0.1312,
+     0.2491
+    ]
+   }
+  },
+  "first_approval_pending": {
+   "linked": 186,
+   "in_window": {
+    "k": 100,
+    "n": 186,
+    "share": 0.5376,
+    "ci": [
+     0.4659,
+     0.6078
+    ]
+   },
+   "strict_orig_in_window": {
+    "k": 100,
+    "n": 186,
+    "share": 0.5376,
+    "ci": [
+     0.4659,
+     0.6078
+    ]
+   }
+  }
+ },
+ "sponsor_top10": {
+  "names": [
+   "Novartis Pharmaceuticals",
+   "AbbVie",
+   "Janssen Research & Development, LLC",
+   "Gilead Sciences",
+   "Bristol-Myers Squibb",
+   "Novo Nordisk A/S",
+   "UCB Biopharma SRL",
+   "Regeneron Pharmaceuticals",
+   "Hoffmann-La Roche",
+   "Allergan"
+  ],
+  "top10": {
+   "eligible": 316,
+   "L": {
+    "k": 105,
+    "n": 316,
+    "share": 0.3323,
+    "ci": [
+     0.2826,
+     0.386
+    ]
+   },
+   "unlinked_share": 0.5791,
+   "results_any": {
+    "k": 310,
+    "n": 316,
+    "share": 0.981,
+    "ci": [
+     0.9592,
+     0.9913
+    ]
+   }
+  },
+  "other": {
+   "eligible": 1007,
+   "L": {
+    "k": 126,
+    "n": 1007,
+    "share": 0.1251,
+    "ci": [
+     0.1061,
+     0.147
+    ]
+   },
+   "unlinked_share": 0.7845,
+   "results_any": {
+    "k": 893,
+    "n": 1007,
+    "share": 0.8868,
+    "ci": [
+     0.8657,
+     0.9049
+    ]
+   }
+  }
+ },
+ "posthoc_by_year": {
+  "2017": {
+   "eligible": 91,
+   "L": {
+    "k": 16,
+    "n": 91,
+    "share": 0.1758,
+    "ci": [
+     0.1112,
+     0.2667
+    ]
+   }
+  },
+  "2018": {
+   "eligible": 180,
+   "L": {
+    "k": 33,
+    "n": 180,
+    "share": 0.1833,
+    "ci": [
+     0.1336,
+     0.2463
+    ]
+   }
+  },
+  "2019": {
+   "eligible": 251,
+   "L": {
+    "k": 30,
+    "n": 251,
+    "share": 0.1195,
+    "ci": [
+     0.085,
+     0.1655
+    ]
+   }
+  },
+  "2020": {
+   "eligible": 319,
+   "L": {
+    "k": 52,
+    "n": 319,
+    "share": 0.163,
+    "ci": [
+     0.1265,
+     0.2075
+    ]
+   }
+  },
+  "2021": {
+   "eligible": 273,
+   "L": {
+    "k": 52,
+    "n": 273,
+    "share": 0.1905,
+    "ci": [
+     0.1483,
+     0.2412
+    ]
+   }
+  },
+  "2022": {
+   "eligible": 209,
+   "L": {
+    "k": 48,
+    "n": 209,
+    "share": 0.2297,
+    "ci": [
+     0.1778,
+     0.2913
+    ]
+   }
+  }
+ },
+ "categories_all": {
+  "NOT_ELIGIBLE": 1892,
+  "NO_SPONSOR_MATCH": 92,
+  "NO_NAME_MATCH": 708,
+  "AMBIGUOUS_PRODUCT": 173,
+  "APPROVED_IN_WINDOW": 231,
+  "CBER_OUT_OF_SCOPE": 38,
+  "APPROVED_OUTSIDE_WINDOW": 119
+ }
+}

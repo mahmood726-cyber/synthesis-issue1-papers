@@ -1,0 +1,22 @@
+{
+ "added_complete": 71,
+ "added_complete_masked": 69,
+ "added_complete_open": 2,
+ "added_eligible": 108,
+ "oncology_with_added": {
+  "estimate": 2.4246677127075755,
+  "hi": 4.179674510960391,
+  "lo": 1.141029913991367,
+  "n_masked": 83,
+  "n_open": 437,
+  "sponsors": 181
+ },
+ "primary_with_added": {
+  "estimate": 0.3327483464326912,
+  "hi": 0.8290011041517709,
+  "lo": -0.1354001230461324,
+  "n_masked": 865,
+  "n_open": 1247,
+  "sponsors": 645
+ }
+}

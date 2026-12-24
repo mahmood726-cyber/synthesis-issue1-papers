@@ -1,0 +1,10 @@
+{
+ "first_primary_reporting_status": {
+  "NOT_GIVEN": 106,
+  "NOT_POSTED": 45,
+  "POSTED": 48618
+ },
+ "whole_word_ratio_strata_changed": {
+  "B->A": 2
+ }
+}

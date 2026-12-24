@@ -1,0 +1,10 @@
+{"wrong": {
+ "9": ["outcome", "phospholipid content of the small dense LDL fraction taken as LDL cholesterol"],
+ "13": ["n;SD", "row title lists n=14, 30, 32 without brackets; not read, measure denominators (296) used"],
+ "89": ["outcome", "HbA1c goal set in a survey taken as measured HbA1c"],
+ "94": ["SD", "baseline row of a model (least-squares) estimate: one shared standard error repeated in each arm, multiplied by the root of the arm size"],
+ "96": ["n", "column headed All Groups counted as a fourth arm"]},
+ "follow_up": {"20": "early withdrawal visit classed 13 to 26 weeks", "92": "10 minutes after injection classed unclear"},
+ "setting": {},
+ "population": {"57": "non-diabetic nephropathy listed under diabetes", "88": "half the participants had no chronic kidney disease",
+                "92": "half the pooled participants had no diabetes", "96": "diabetes risk listed under diabetes"}}

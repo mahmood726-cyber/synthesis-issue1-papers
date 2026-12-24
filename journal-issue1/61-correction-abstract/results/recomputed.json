@@ -1,0 +1,36 @@
+{
+ "n": 204,
+ "k_old": 168,
+ "k_new": 36,
+ "proportion_old": 0.8235294117647058,
+ "ci_wilson": [
+  0.7653787180448819,
+  0.8697207503142055
+ ],
+ "ci_journal_bootstrap": [
+  0.7328767123287672,
+  0.8845070422535212
+ ],
+ "journals": 115,
+ "frame": 5253,
+ "frame_excluded_as_development": 891,
+ "frame_screened": 4362,
+ "development_ids_listed": 2800,
+ "notices_with_pair_and_pmid": 348,
+ "posthoc_largest_journal_articles": 50,
+ "posthoc_without_largest_journal": [
+  121,
+  154
+ ],
+ "posthoc_median_years_notice_to_access": 4.101300479123887,
+ "posthoc_notice_before_2022": [
+  67,
+  85
+ ],
+ "matches_primary_json": {
+  "k": true,
+  "n": true,
+  "wilson": true,
+  "bootstrap": true
+ }
+}

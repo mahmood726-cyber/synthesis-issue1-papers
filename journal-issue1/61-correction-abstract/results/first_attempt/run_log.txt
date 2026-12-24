@@ -1,0 +1,18 @@
+2026-12-17T20:42:07Z
+Traceback (most recent call last):
+  File "<study>\src\run_main.py", line 127, in <module>
+    main()
+    ~~~~^^
+  File "<study>\src\run_main.py", line 120, in main
+    w.writerow([i, f"https://pmc.ncbi.nlm.nih.gov/articles/PMC{r['notice']}/",
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                f"https://pubmed.ncbi.nlm.nih.gov/{r['article']}/", va, vb,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                " ".join(p["left"]) + " ___ " + " ".join(p["right"]), "", "", ""])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2265' in position 122: character maps to <undefined>
+exit 1
+2026-12-17T20:48:03Z

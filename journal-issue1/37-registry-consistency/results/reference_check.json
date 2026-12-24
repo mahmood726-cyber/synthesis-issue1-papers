@@ -1,0 +1,184 @@
+[
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "The ClinicalTrials.gov Results Database — Update and Key Issues",
+  "crossref_volume": "364",
+  "crossref_year": "2011",
+  "doi": "10.1056/NEJMsa1012065",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "10-Year Update on Study Results Submitted to ClinicalTrials.gov",
+  "crossref_volume": "381",
+  "crossref_year": "2019",
+  "doi": "10.1056/NEJMsr1907644",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "How to avoid common problems when using ClinicalTrials.gov in research: 10 issues to consider",
+  "crossref_volume": null,
+  "crossref_year": "2018",
+  "doi": "10.1136/bmj.k1452",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Reporting Discrepancies Between the ClinicalTrials.gov Results Database and Peer-Reviewed Publications",
+  "crossref_volume": "160",
+  "crossref_year": "2014",
+  "doi": "10.7326/M13-0480",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "ClinicalTrials.gov and Drugs@FDA: A Comparison of Results Reporting for New Drug Approval Trials",
+  "crossref_volume": "165",
+  "crossref_year": "2016",
+  "doi": "10.7326/M15-2658",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Comparison of serious adverse events posted at ClinicalTrials.gov and published in corresponding journal articles",
+  "crossref_volume": "13",
+  "crossref_year": "2015",
+  "doi": "10.1186/s12916-015-0430-4",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Some data quality issues at ClinicalTrials.gov",
+  "crossref_volume": "20",
+  "crossref_year": "2019",
+  "doi": "10.1186/s13063-019-3408-2",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Automatic Detection of Metadata Errors in a Registry of Clinical Studies Using Shapes Constraint Language (SHACL) Graphs",
+  "crossref_volume": null,
+  "crossref_year": "2021",
+  "doi": "10.3233/SHTI210183",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Algorithmic identification of discrepancies between published ratios and their reported confidence intervals and <i>P</i>-values",
+  "crossref_volume": "34",
+  "crossref_year": "2017",
+  "doi": "10.1093/bioinformatics/btx811",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "The prevalence of statistical reporting errors in psychology (1985–2013)",
+  "crossref_volume": "48",
+  "crossref_year": "2015",
+  "doi": "10.3758/s13428-015-0664-2",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Incongruence between test statistics and P values in medical papers",
+  "crossref_volume": "4",
+  "crossref_year": "2004",
+  "doi": "10.1186/1471-2288-4-13",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "P-hacking in clinical trials and how incentives shape the distribution of results across phases",
+  "crossref_volume": "117",
+  "crossref_year": "2020",
+  "doi": "10.1073/pnas.1919906117",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS ILLUSTRATED IN THE CASE OF THE BINOMIAL",
+  "crossref_volume": "26",
+  "crossref_year": "1934",
+  "doi": "10.1093/biomet/26.4.404",
+  "ok": true
+ },
+ {
+  "checks": {
+   "first_author": true,
+   "title_start": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies",
+  "crossref_volume": "370",
+  "crossref_year": "2007",
+  "doi": "10.1016/S0140-6736(07)61602-X",
+  "ok": true
+ }
+]

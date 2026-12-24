@@ -1,0 +1,191 @@
+{
+ "all_parsed_listed_only": {
+  "estimate": 0.24655569960364293,
+  "hi": 0.6967978833076995,
+  "lo": -0.18600697152355022,
+  "n_masked": 960,
+  "n_open": 1455,
+  "sponsors": 775
+ },
+ "all_parsed_proportional_imputation": {
+  "estimate": 0.268825688933165,
+  "hi": 0.7305731931219717,
+  "lo": -0.1719831535633643,
+  "n_masked": 960,
+  "n_open": 1455,
+  "sponsors": 775
+ },
+ "control_share_near_equal": {
+  "estimate": 6.616161766078407e-05,
+  "hi": 0.18367290469408237,
+  "lo": -0.18337205688291514,
+  "mean_masked": 50.022417989093356,
+  "mean_open": 50.03445630275891,
+  "n": 2075
+ },
+ "control_share_near_equal_oncology": {
+  "estimate": -0.16552539176234102,
+  "hi": 0.2372368872215644,
+  "lo": -0.6099399875411371,
+  "mean_masked": 50.070697810829394,
+  "mean_open": 49.97386457119822,
+  "n": 449
+ },
+ "design_snapshot": 13043,
+ "eligible": {
+  "masked": 1410,
+  "open": 2035
+ },
+ "incomplete": {
+  "masked": {
+   "median_unlisted_control_pct": 9.647125085708687,
+   "median_unlisted_experimental_pct": 10.0,
+   "n": 164,
+   "pct_of_parsed": 17.083333333333332,
+   "unlisted_control_pct": 16.049843729831167,
+   "unlisted_experimental_pct": 16.438958604207578
+  },
+  "open": {
+   "median_unlisted_control_pct": 15.341561423650976,
+   "median_unlisted_experimental_pct": 14.256678281068526,
+   "n": 210,
+   "pct_of_parsed": 14.43298969072165,
+   "unlisted_control_pct": 23.557179535626936,
+   "unlisted_experimental_pct": 22.348591219131773
+  }
+ },
+ "interaction_oncology": {
+  "estimate": 1.3888037756512388,
+  "hi": 3.239020234863789,
+  "lo": -0.10980990654438824
+ },
+ "non_oncology_arm_means": {
+  "masked": {
+   "control_pct": 2.7293366966294115,
+   "difference": 0.0638639276045081,
+   "experimental_pct": 2.6654727690249036,
+   "n": 739
+  },
+  "open": {
+   "control_pct": 2.5229654740780307,
+   "difference": 0.14097218279373633,
+   "experimental_pct": 2.3819932912842945,
+   "n": 809
+  }
+ },
+ "oncology_arm_means": {
+  "masked": {
+   "control_pct": 3.5626463136289126,
+   "difference": -0.8964415254794189,
+   "experimental_pct": 4.459087839108332,
+   "n": 57
+  },
+  "open": {
+   "control_pct": 4.9850523436973795,
+   "difference": 0.5945265077621537,
+   "experimental_pct": 4.390525835935225,
+   "n": 436
+  }
+ },
+ "oncology_death": {
+  "estimate": -1.9380103213391962,
+  "hi": -0.2601403004497225,
+  "lo": -4.089714299548048,
+  "n_masked": 57,
+  "n_open": 436,
+  "sponsors": 178
+ },
+ "oncology_same_sponsor": {
+  "estimate": 2.1659399625276365,
+  "hi": 4.0084770035780855,
+  "lo": 0.695996088768666,
+  "n_masked": 35,
+  "n_open": 178,
+  "sponsors": 19
+ },
+ "pooled_withdrawal_share_of_listed_reasons": 18.050418662965118,
+ "table1": {
+  "masked": {
+   "any_death": [
+    182,
+    22.8643216080402
+   ],
+   "any_withdrawal": [
+    483,
+    60.678391959798994
+   ],
+   "industry": [
+    524,
+    65.82914572864321
+   ],
+   "median_months": 21.02496714848883,
+   "median_size": 239.5,
+   "n": 796,
+   "oncology": [
+    57,
+    7.160804020100502
+   ],
+   "phase 2": [
+    115,
+    14.447236180904522
+   ],
+   "phase 3": [
+    447,
+    56.15577889447236
+   ],
+   "phase 4": [
+    170,
+    21.35678391959799
+   ],
+   "similar_mapping": [
+    114,
+    14.321608040201005
+   ],
+   "start_quartiles": [
+    2010.0,
+    2017.0
+   ]
+  },
+  "open": {
+   "any_death": [
+    402,
+    32.28915662650602
+   ],
+   "any_withdrawal": [
+    733,
+    58.87550200803213
+   ],
+   "industry": [
+    801,
+    64.33734939759036
+   ],
+   "median_months": 33.83705650459921,
+   "median_size": 155.0,
+   "n": 1245,
+   "oncology": [
+    436,
+    35.02008032128514
+   ],
+   "phase 2": [
+    282,
+    22.650602409638555
+   ],
+   "phase 3": [
+    594,
+    47.71084337349398
+   ],
+   "phase 4": [
+    306,
+    24.57831325301205
+   ],
+   "similar_mapping": [
+    255,
+    20.481927710843372
+   ],
+   "start_quartiles": [
+    2009.0,
+    2017.0
+   ]
+  }
+ }
+}

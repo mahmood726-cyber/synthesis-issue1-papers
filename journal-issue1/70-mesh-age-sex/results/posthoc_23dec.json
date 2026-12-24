@@ -1,0 +1,130 @@
+{
+ "note": "Post hoc, descriptive. Headings other than check tags among automated reports of male-only trials.",
+ "flagged_male_only_automated": {
+  "n": 32,
+  "top_headings": [
+   [
+    "Double-Blind Method",
+    5
+   ],
+   [
+    "Prospective Studies",
+    4
+   ],
+   [
+    "Treatment Outcome",
+    4
+   ],
+   [
+    "Exercise Therapy",
+    3
+   ],
+   [
+    "Healthy Volunteers",
+    3
+   ],
+   [
+    "Obesity",
+    3
+   ],
+   [
+    "Sleep",
+    3
+   ],
+   [
+    "Cross-Over Studies",
+    2
+   ],
+   [
+    "Exercise",
+    2
+   ],
+   [
+    "Heart Rate",
+    2
+   ],
+   [
+    "Hernia, Inguinal",
+    2
+   ],
+   [
+    "Herniorrhaphy",
+    2
+   ]
+  ],
+  "with_prostate_or_andrology_heading": {
+   "k": 1,
+   "n": 32
+  }
+ },
+ "unflagged_male_only_automated": {
+  "n": 206,
+  "top_headings": [
+   [
+    "Prostatic Neoplasms",
+    31
+   ],
+   [
+    "Cross-Over Studies",
+    30
+   ],
+   [
+    "Double-Blind Method",
+    26
+   ],
+   [
+    "Treatment Outcome",
+    26
+   ],
+   [
+    "HIV Infections",
+    23
+   ],
+   [
+    "Homosexuality, Male",
+    21
+   ],
+   [
+    "Sexual and Gender Minorities",
+    20
+   ],
+   [
+    "Prospective Studies",
+    18
+   ],
+   [
+    "Prostate",
+    17
+   ],
+   [
+    "Quality of Life",
+    16
+   ],
+   [
+    "Area Under Curve",
+    15
+   ],
+   [
+    "Prostate-Specific Antigen",
+    15
+   ]
+  ],
+  "with_prostate_or_andrology_heading": {
+   "k": 55,
+   "n": 206
+  }
+ },
+ "prostate_or_andrology_list": [
+  "Androgen Antagonists",
+  "Erectile Dysfunction",
+  "Hypogonadism",
+  "Infertility, Male",
+  "Prostate",
+  "Prostate-Specific Antigen",
+  "Prostatic Hyperplasia",
+  "Prostatic Neoplasms",
+  "Testicular Neoplasms",
+  "Testosterone",
+  "Urogenital Neoplasms"
+ ]
+}

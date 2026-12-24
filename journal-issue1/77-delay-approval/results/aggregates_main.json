@@ -1,0 +1,35 @@
+{
+ "categories": {
+  "NOT_ELIGIBLE": 1892,
+  "_all": 3253,
+  "NO_SPONSOR_MATCH": 92,
+  "NO_NAME_MATCH": 708,
+  "AMBIGUOUS_PRODUCT": 173,
+  "APPROVED_IN_WINDOW": 231,
+  "CBER_OUT_OF_SCOPE": 38,
+  "APPROVED_OUTSIDE_WINDOW": 119
+ },
+ "eligible": 1323,
+ "approved_in_window_lower": 231,
+ "lower_share": 0.1746,
+ "lower_ci": [
+  0.1551,
+  0.196
+ ],
+ "upper_share": 0.9101,
+ "results_posted": 1203,
+ "results_posted_share": 0.9093,
+ "results_within_2y30d": 997,
+ "results_within_share": 0.7536,
+ "linked": 350,
+ "linked_approved_in_window": 231,
+ "linked_results_posted": 349,
+ "strict_orig_in_window_lower": 130,
+ "linked_prior_orig": 164,
+ "cross_linked": {
+  "approved_and_results": 231,
+  "approved_no_results": 0,
+  "not_approved_results": 118,
+  "not_approved_no_results": 1
+ }
+}

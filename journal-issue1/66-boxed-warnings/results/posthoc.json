@@ -1,0 +1,158 @@
+{
+ "label": "POST HOC (not in the frozen protocol)",
+ "product_type": {
+  "groups_with_non_prescription_reference_label": 0,
+  "groups_with_non_prescription_original_generic_label": 0,
+  "all_prescription_groups": 236,
+  "all_prescription_lacking": 15,
+  "all_prescription_wilson": [
+   0.038893,
+   0.102207
+  ],
+  "all_prescription_verdict": "intermediate"
+ },
+ "codes_first_direction": {
+  "A1": 10,
+  "A2": 3,
+  "A3": 1,
+  "A0": 1
+ },
+ "content_absent": {
+  "k_A3": 1,
+  "n": 235,
+  "p": 0.00425531914893617,
+  "wilson": [
+   0.000752,
+   0.023706
+  ],
+  "verdict": "intermediate"
+ },
+ "text_present_without_box_section": {
+  "k_A1_A2": 13,
+  "n": 235,
+  "p": 0.05531914893617021,
+  "wilson": [
+   0.03261,
+   0.092332
+  ]
+ },
+ "text_elsewhere_only": {
+  "k_A1": 10,
+  "n": 235,
+  "p": 0.0425531914893617,
+  "wilson": [
+   0.023276,
+   0.076546
+  ]
+ },
+ "label_level_all": {
+  "lacking": 36,
+  "labels": 1832,
+  "p": 0.019650655021834062,
+  "wilson": [
+   0.014228,
+   0.027084
+  ]
+ },
+ "label_level_without_largest_group": {
+  "lacking": 20,
+  "labels": 1809,
+  "p": 0.01105583195135434,
+  "wilson": [
+   0.007168,
+   0.017016
+  ],
+  "largest_group_lacking": 16,
+  "largest_group_labels": 23
+ },
+ "group_size_bins": [
+  {
+   "generic_labels_in_group": "1-1",
+   "groups": 32,
+   "lacking": 1,
+   "wilson": [
+    0.005538,
+    0.157443
+   ]
+  },
+  {
+   "generic_labels_in_group": "2-5",
+   "groups": 77,
+   "lacking": 4,
+   "wilson": [
+    0.020385,
+    0.126093
+   ]
+  },
+  {
+   "generic_labels_in_group": "6-10",
+   "groups": 65,
+   "lacking": 3,
+   "wilson": [
+    0.01582,
+    0.127138
+   ]
+  },
+  {
+   "generic_labels_in_group": "11+",
+   "groups": 62,
+   "lacking": 7,
+   "wilson": [
+    0.055779,
+    0.215197
+   ]
+  }
+ ],
+ "fraction_lacking_within_discordant_groups": [
+  0.043,
+  0.056,
+  0.062,
+  0.091,
+  0.091,
+  0.1,
+  0.143,
+  0.214,
+  0.286,
+  0.5,
+  0.5,
+  0.5,
+  0.696,
+  1.0,
+  1.0
+ ],
+ "expected_discordant_groups_if_labels_lacked_independently_at_label_rate": 32.01,
+ "k_for_common_and_max_k_for_rare": {
+  "n236": [
+   19,
+   0
+  ],
+  "n235": [
+   19,
+   0
+  ]
+ },
+ "leave_one_group_out_range": [
+  [
+   0.035815,
+   0.097501
+  ],
+  [
+   0.03906,
+   0.10263
+  ]
+ ],
+ "verdict_14_of_235": "intermediate",
+ "verdict_11_of_235": "intermediate",
+ "wilson_0_of_236": [
+  0.0,
+  0.016017
+ ],
+ "wilson_1_of_236": [
+  0.000748,
+  0.023607
+ ],
+ "wilson_1_of_235": [
+  0.000752,
+  0.023706
+ ]
+}

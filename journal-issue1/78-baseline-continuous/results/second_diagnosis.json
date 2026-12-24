@@ -1,0 +1,212 @@
+{
+ "first_only_by_stratum_and_second_program_reason": {
+  "main|cluster/crossover regex": {
+   "gross_p<1e-4": 0,
+   "measures": 84
+  },
+  "main|duplicate rule": {
+   "gross_p<1e-4": 0,
+   "measures": 3
+  },
+  "main|group-title rule (B: age/years/stage/<,> words)": {
+   "gross_p<1e-4": 1,
+   "measures": 110
+  },
+  "main|stratification wording (B windows/text differ)": {
+   "gross_p<1e-4": 0,
+   "measures": 75
+  },
+  "main|total-row mean tolerance": {
+   "gross_p<1e-4": 0,
+   "measures": 19
+  },
+  "pos|cluster/crossover regex": {
+   "gross_p<1e-4": 0,
+   "measures": 1
+  },
+  "pos|group-title rule (B: age/years/stage/<,> words)": {
+   "gross_p<1e-4": 12,
+   "measures": 45
+  },
+  "pos|stratification wording (B windows/text differ)": {
+   "gross_p<1e-4": 1,
+   "measures": 3
+  }
+ },
+ "first_only_measures": 340,
+ "first_program_measures_main_and_pos": 20975,
+ "measures_in_both": 20635,
+ "note": "Diagnosis of the difference between the first program (code/build.py) and the second program (independent/build_second.py), 22 Dec 2026. Per-measure files are not stored (registry identifiers). Method: second-program stage 1 re-run with the drop reason logged per trial and per measure; first-program stage 1 re-run with the drop reason logged per measure; measure key = (trial, title, classification, category, units).",
+ "second_only_by_stratum_and_first_program_reason": {
+  "main|A:cluster_text": {
+   "gross_p<1e-4": 0,
+   "measures": 162
+  },
+  "main|A:duplicate_measure_in_trial": {
+   "gross_p<1e-4": 0,
+   "measures": 2
+  },
+  "main|A:stratified_on_this_variable": {
+   "gross_p<1e-4": 1,
+   "measures": 54
+  },
+  "pos|A:stratified_on_this_variable": {
+   "gross_p<1e-4": 0,
+   "measures": 9
+  }
+ },
+ "second_only_measures": 227,
+ "second_program_measures_main_and_pos": 20862,
+ "sensitivity_first_program_rows": {
+  "first_program_minus_trials_failing_second_program_group_title_rule": {
+   "main": {
+    "body_E": 1015.9904519943623,
+    "body_O": 940.0,
+    "body_hi": 0.9906652815153121,
+    "body_lo": 0.8640711618141321,
+    "body_ratio": 0.9252055451454342,
+    "body_verdict": "consistent with chance",
+    "excess_hi_per_1000": 4.535507979981483,
+    "excess_lo_per_1000": 2.351967009907995,
+    "excess_per_1000": 3.346744510089345,
+    "gross_E": 2.0476994671459314,
+    "gross_O": 70.0,
+    "measures": 20304,
+    "tail_verdict": "excess",
+    "trials": 11454
+   },
+   "neg": {
+    "body_E": 128.93657236045453,
+    "body_O": 108.0,
+    "body_hi": 1.0185236819696422,
+    "body_lo": 0.6888491677891827,
+    "body_ratio": 0.837621149863327,
+    "body_verdict": "consistent with chance",
+    "excess_hi_per_1000": 2.062576158508122,
+    "excess_lo_per_1000": -0.09133668924124043,
+    "excess_per_1000": 0.2871806668813655,
+    "gross_E": 0.2605097827804839,
+    "gross_O": 1.0,
+    "measures": 2575,
+    "tail_verdict": "inconclusive",
+    "trials": 1551
+   },
+   "pos": {
+    "body_E": 25.820160558490727,
+    "body_O": 69.0,
+    "body_hi": 3.383473481207004,
+    "body_lo": 2.110656344082254,
+    "body_ratio": 2.6723304002581028,
+    "body_verdict": "excess",
+    "excess_hi_per_1000": 101.26921020763065,
+    "excess_lo_per_1000": 45.03601826895756,
+    "excess_per_1000": 69.66660735328354,
+    "gross_E": 0.052030605705694684,
+    "gross_O": 36.0,
+    "measures": 516,
+    "tail_verdict": "excess",
+    "trials": 385
+   }
+  },
+  "frozen_first_program_all_rows": {
+   "main": {
+    "body_E": 1021.4942212860151,
+    "body_O": 945.0,
+    "body_hi": 0.9903351864423505,
+    "body_lo": 0.8641906815145682,
+    "body_ratio": 0.9251153656163494,
+    "body_verdict": "consistent with chance",
+    "excess_hi_per_1000": 4.563457955885096,
+    "excess_lo_per_1000": 2.3831721086057667,
+    "excess_per_1000": 3.3771533953541053,
+    "gross_E": 2.0587905872412913,
+    "gross_O": 71.0,
+    "measures": 20414,
+    "tail_verdict": "excess",
+    "trials": 11522
+   },
+   "neg": {
+    "body_E": 129.23827326172528,
+    "body_O": 108.0,
+    "body_hi": 1.0161467630255376,
+    "body_lo": 0.6872405540555657,
+    "body_ratio": 0.8356657611889099,
+    "body_verdict": "consistent with chance",
+    "excess_hi_per_1000": 2.0575427049206754,
+    "excess_lo_per_1000": -0.09136298394201678,
+    "excess_per_1000": 0.2862744403182351,
+    "gross_E": 0.26112566953863514,
+    "gross_O": 1.0,
+    "measures": 2581,
+    "tail_verdict": "inconclusive",
+    "trials": 1557
+   },
+   "pos": {
+    "body_E": 28.069160469485517,
+    "body_O": 74.0,
+    "body_hi": 3.310948812987719,
+    "body_lo": 2.099191823524084,
+    "body_ratio": 2.63634532569817,
+    "body_verdict": "excess",
+    "excess_hi_per_1000": 117.14258958864559,
+    "excess_lo_per_1000": 59.9212095581223,
+    "excess_per_1000": 85.46069419760423,
+    "gross_E": 0.056550555144026085,
+    "gross_O": 48.0,
+    "measures": 561,
+    "tail_verdict": "excess",
+    "trials": 425
+   }
+  },
+  "measures_in_both_programs": {
+   "main": {
+    "body_E": 1006.9312196517559,
+    "body_O": 935.0,
+    "body_hi": 0.994231926021265,
+    "body_lo": 0.8672332179797638,
+    "body_ratio": 0.9285639195131589,
+    "body_verdict": "consistent with chance",
+    "excess_hi_per_1000": 4.5772105925788855,
+    "excess_lo_per_1000": 2.37402946270975,
+    "excess_per_1000": 3.3777546260366282,
+    "gross_E": 2.0294436602649264,
+    "gross_O": 70.0,
+    "measures": 20123,
+    "tail_verdict": "excess",
+    "trials": 11392
+   },
+   "neg": {
+    "body_E": 128.2857437425659,
+    "body_O": 108.0,
+    "body_hi": 1.0236373119062236,
+    "body_lo": 0.6923801532685874,
+    "body_ratio": 0.8418706307438667,
+    "body_verdict": "consistent with chance",
+    "excess_hi_per_1000": 2.0735549085335463,
+    "excess_lo_per_1000": -0.09128723938004046,
+    "excess_per_1000": 0.2891507746776138,
+    "gross_E": 0.25919571527595353,
+    "gross_O": 1.0,
+    "measures": 2562,
+    "tail_verdict": "inconclusive",
+    "trials": 1545
+   },
+   "pos": {
+    "body_E": 25.619698488919415,
+    "body_O": 69.0,
+    "body_hi": 3.409947567023266,
+    "body_lo": 2.127171235507363,
+    "body_ratio": 2.693240126531648,
+    "body_verdict": "excess",
+    "excess_hi_per_1000": 99.85933551031262,
+    "excess_lo_per_1000": 43.71731043939565,
+    "excess_per_1000": 68.258545252008,
+    "gross_E": 0.05162483097189997,
+    "gross_O": 35.0,
+    "measures": 512,
+    "tail_verdict": "excess",
+    "trials": 381
+   }
+  }
+ }
+}

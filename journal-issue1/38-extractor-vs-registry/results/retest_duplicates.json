@@ -1,0 +1,56 @@
+{
+ "old": {
+  "returned": 974,
+  "distinct": 970,
+  "extra_copies": 4,
+  "distinct_with_two_types": 3,
+  "two_types_in_reference": 3,
+  "distinct_in_reference": 569,
+  "matched": 569,
+  "type_right_any_copy": 533,
+  "type_right_all_copies": 530,
+  "md_recovered": 76,
+  "md_labelled_rd": 2,
+  "md_labelled_rd_only": 2,
+  "types_seen": [
+   "ARD",
+   "GMR",
+   "HR",
+   "IRR",
+   "MD",
+   "OR",
+   "RR",
+   "RRR"
+  ]
+ },
+ "new": {
+  "returned": 1240,
+  "distinct": 1167,
+  "extra_copies": 73,
+  "distinct_with_two_types": 64,
+  "two_types_in_reference": 46,
+  "distinct_in_reference": 682,
+  "matched": 682,
+  "type_right_any_copy": 660,
+  "type_right_all_copies": 614,
+  "md_recovered": 150,
+  "md_labelled_rd": 30,
+  "md_labelled_rd_only": 17,
+  "types_seen": [
+   "ARD",
+   "GMR",
+   "HR",
+   "IRR",
+   "MD",
+   "OR",
+   "RR",
+   "RRR"
+  ]
+ },
+ "no_trial_in_development_records": {
+  "trials_removed": 185,
+  "values": 768,
+  "old": 397,
+  "new": 495
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "checked_references": 8,
+ "failed": 0,
+ "log": [
+  {
+   "ref": 1,
+   "pmid": "30257185",
+   "doi": "10.1016/j.jclinepi.2018.08.023",
+   "problems": [],
+   "pubmed": {
+    "title": "Automatic extraction of quantitative data from ClinicalTrials.gov to conduct meta-analyses.",
+    "journal": "J Clin Epidemiol",
+    "pubdate": "2019 Jan",
+    "volume": "105",
+    "pages": "92-100",
+    "doi": "10.1016/j.jclinepi.2018.08.023",
+    "first_author": "Pradhan R"
+   },
+   "doi_org_response_code": 1
+  },
+  {
+   "ref": 2,
+   "pmid": "34136886",
+   "doi": "10.18653/v1/2020.acl-demos.9",
+   "problems": [],
+   "pubmed": {
+    "title": "Trialstreamer: Mapping and Browsing Medical Evidence in Real-Time.",
+    "journal": "Proc Conf",
+    "pubdate": "2020 Jul",
+    "volume": "2020",
+    "pages": "63-69",
+    "doi": "10.18653/v1/2020.acl-demos.9",
+    "first_author": "Nye BE"
+   },
+   "doi_org_response_code": 1
+  },
+  {
+   "ref": 3,
+   "pmid": "43069828",
+   "doi": "10.1177/18911803261500439",
+   "problems": [],
+   "pubmed": {
+    "title": "Automated Approaches to Extracting Arm-Level Numerical Results From Published Studies for Meta-Analysis.",
+    "journal": "Campbell Syst Rev",
+    "pubdate": "2026 Dec",
+    "volume": "22",
+    "pages": "18911803261500439",
+    "doi": "10.1177/18911803261500439",
+    "first_author": "Lu Y"
+   },
+   "doi_org_response_code": 1
+  },
+  {
+   "ref": 4,
+   "pmid": "26073888",
+   "doi": "10.1186/s13643-015-0066-7",
+   "problems": [],
+   "pubmed": {
+    "title": "Automating data extraction in systematic reviews: a systematic review.",
+    "journal": "Syst Rev",
+    "pubdate": "2015 Jun 15",
+    "volume": "4",
+    "pages": "78",
+    "doi": "10.1186/s13643-015-0066-7",
+    "first_author": "Jonnalagadda SR"
+   },
+   "doi_org_response_code": 1
+  },
+  {
+   "ref": 5,
+   "pmid": "38432227",
+   "doi": "10.1002/jrsm.1710",
+   "problems": [],
+   "pubmed": {
+    "title": "Data extraction for evidence synthesis using a large language model: A proof-of-concept study.",
+    "journal": "Res Synth Methods",
+    "pubdate": "2024 Jul",
+    "volume": "15",
+    "pages": "576-589",
+    "doi": "10.1002/jrsm.1710",
+    "first_author": "Gartlehner G"
+   },
+   "doi_org_response_code": 1
+  },
+  {
+   "ref": 6,
+   "pmid": "29309530",
+   "doi": "10.1093/bioinformatics/btx811",
+   "problems": [],
+   "pubmed": {
+    "title": "Algorithmic identification of discrepancies between published ratios and their reported confidence intervals and P-values.",
+    "journal": "Bioinformatics",
+    "pubdate": "2018 May 15",
+    "volume": "34",
+    "pages": "1758-1766",
+    "doi": "10.1093/bioinformatics/btx811",
+    "first_author": "Georgescu C"
+   },
+   "doi_org_response_code": 1
+  },
+  {
+   "ref": 7,
+   "pmid": "31753893",
+   "doi": "10.1136/bmjopen-2019-032506",
+   "problems": [],
+   "pubmed": {
+    "title": "Examination of CIs in health and medical journals from 1976 to 2019: an observational study.",
+    "journal": "BMJ Open",
+    "pubdate": "2019 Nov 21",
+    "volume": "9",
+    "pages": "e032506",
+    "doi": "10.1136/bmjopen-2019-032506",
+    "first_author": "Barnett AG"
+   },
+   "doi_org_response_code": 1
+  },
+  {
+   "ref": 8,
+   "pmid": "26511519",
+   "doi": "10.1136/bmj.h5527",
+   "problems": [],
+   "pubmed": {
+    "title": "STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies.",
+    "journal": "BMJ",
+    "pubdate": "2015 Oct 28",
+    "volume": "351",
+    "pages": "h5527",
+    "doi": "10.1136/bmj.h5527",
+    "first_author": "Bossuyt PM"
+   },
+   "doi_org_response_code": 1
+  }
+ ]
+}

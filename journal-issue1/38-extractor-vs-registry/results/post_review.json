@@ -1,0 +1,360 @@
+{
+ "first_totals": {
+  "n": 855,
+  "extractor": 449,
+  "expression": 618,
+  "expression_unaltered": 488,
+  "extractor_cluster95": [
+   0.48372093023255813,
+   0.5676004872107187
+  ],
+  "expression_cluster95": [
+   0.6843783209351754,
+   0.7600979192166463
+  ],
+  "expression_unaltered_cluster95": [
+   0.528235294117647,
+   0.6147342995169082
+  ]
+ },
+ "table1_by_class": {
+  "HR": {
+   "n": 285,
+   "extractor": {
+    "k": 240,
+    "cluster95": [
+     0.7918088737201365,
+     0.8936170212765957
+    ]
+   },
+   "expression": {
+    "k": 261,
+    "cluster95": [
+     0.8793103448275862,
+     0.948339483394834
+    ]
+   }
+  },
+  "MD": {
+   "n": 336,
+   "extractor": {
+    "k": 56,
+    "cluster95": [
+     0.12462006079027356,
+     0.21296296296296297
+    ]
+   },
+   "expression": {
+    "k": 166,
+    "cluster95": [
+     0.4319526627218935,
+     0.5619335347432024
+    ]
+   }
+  },
+  "OR": {
+   "n": 76,
+   "extractor": {
+    "k": 58,
+    "cluster95": [
+     0.6086956521739131,
+     0.9041095890410958
+    ]
+   },
+   "expression": {
+    "k": 72,
+    "cluster95": [
+     0.8933333333333333,
+     0.9885057471264368
+    ]
+   }
+  },
+  "RATE": {
+   "n": 29,
+   "extractor": {
+    "k": 21,
+    "cluster95": [
+     0.5,
+     0.925
+    ]
+   },
+   "expression": {
+    "k": 26,
+    "cluster95": [
+     0.76,
+     1.0
+    ]
+   }
+  },
+  "RD": {
+   "n": 84,
+   "extractor": {
+    "k": 33,
+    "cluster95": [
+     0.24358974358974358,
+     0.5463917525773195
+    ]
+   },
+   "expression": {
+    "k": 51,
+    "cluster95": [
+     0.46938775510204084,
+     0.75
+    ]
+   }
+  },
+  "RR": {
+   "n": 45,
+   "extractor": {
+    "k": 41,
+    "cluster95": [
+     0.8095238095238095,
+     0.9803921568627451
+    ]
+   },
+   "expression": {
+    "k": 42,
+    "cluster95": [
+     0.8444444444444444,
+     1.0
+    ]
+   }
+  }
+ },
+ "tableA1_structured": {
+  "False": {
+   "n": 64,
+   "extractor": {
+    "k": 33,
+    "cluster95": [
+     0.38333333333333336,
+     0.6507936507936508
+    ]
+   },
+   "expression": {
+    "k": 47,
+    "cluster95": [
+     0.609375,
+     0.8461538461538461
+    ]
+   }
+  },
+  "True": {
+   "n": 791,
+   "extractor": {
+    "k": 416,
+    "cluster95": [
+     0.4824242424242424,
+     0.5691906005221932
+    ]
+   },
+   "expression": {
+    "k": 571,
+    "cluster95": [
+     0.6823671497584541,
+     0.7603092783505154
+    ]
+   }
+  }
+ },
+ "tableA1_orientation": {
+  "as_posted": {
+   "n": 853,
+   "extractor": {
+    "k": 449,
+    "cluster95": [
+     0.4857142857142857,
+     0.5699177438307873
+    ]
+   },
+   "expression": {
+    "k": 616,
+    "cluster95": [
+     0.685290763968073,
+     0.7585798816568048
+    ]
+   }
+  },
+  "negated": {
+   "n": 2,
+   "extractor": {
+    "k": 0,
+    "cluster95": [
+     0.0,
+     0.0
+    ]
+   },
+   "expression": {
+    "k": 2,
+    "cluster95": [
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "retest_all": {
+  "n": 1030,
+  "abstracts": 766,
+  "recall": {
+   "old": 569,
+   "new": 682,
+   "regex_cleaned": 722,
+   "regex_raw": 525
+  },
+  "recall_cluster95": {
+   "old": [
+    0.513671875,
+    0.5939036381514258
+   ],
+   "new": [
+    0.6231203007518797,
+    0.7018072289156626
+   ],
+   "regex_cleaned": [
+    0.6666666666666666,
+    0.7375
+   ],
+   "regex_raw": [
+    0.4715370018975332,
+    0.5501519756838906
+   ]
+  },
+  "diffs": {
+   "new_minus_old": {
+    "diff": 0.10970873786407767,
+    "cluster95": [
+     0.08983218163869694,
+     0.1308139534883721
+    ],
+    "only_first": 113,
+    "only_second": 0,
+    "mcnemar_exact_p": 1.925929944387236e-34
+   },
+   "new_minus_regex_cleaned": {
+    "diff": -0.038834951456310676,
+    "cluster95": [
+     -0.06824925816023739,
+     -0.008797653958944282
+    ],
+    "only_first": 71,
+    "only_second": 111,
+    "mcnemar_exact_p": 0.0037224493040707877
+   },
+   "new_minus_regex_raw": {
+    "diff": 0.1524271844660194,
+    "cluster95": [
+     0.11423220973782772,
+     0.19469026548672566
+    ],
+    "only_first": 246,
+    "only_second": 89,
+    "mcnemar_exact_p": 3.673481927333025e-18
+   }
+  }
+ },
+ "retest_no_dev_trials": {
+  "n": 768,
+  "abstracts": 575,
+  "recall": {
+   "old": 397,
+   "new": 495,
+   "regex_cleaned": 523,
+   "regex_raw": 387
+  },
+  "recall_cluster95": {
+   "old": [
+    0.4755784061696658,
+    0.5611702127659575
+   ],
+   "new": [
+    0.602996254681648,
+    0.6852331606217616
+   ],
+   "regex_cleaned": [
+    0.6415094339622641,
+    0.7206477732793523
+   ],
+   "regex_raw": [
+    0.4573643410852713,
+    0.5486486486486486
+   ]
+  },
+  "diffs": {
+   "new_minus_old": {
+    "diff": 0.12760416666666666,
+    "cluster95": [
+     0.10077519379844961,
+     0.1539456662354463
+    ],
+    "only_first": 98,
+    "only_second": 0,
+    "mcnemar_exact_p": 6.310887241768095e-30
+   },
+   "new_minus_regex_cleaned": {
+    "diff": -0.036458333333333336,
+    "cluster95": [
+     -0.07104557640750671,
+     -0.0026954177897574125
+    ],
+    "only_first": 56,
+    "only_second": 84,
+    "mcnemar_exact_p": 0.022154955980559526
+   },
+   "new_minus_regex_raw": {
+    "diff": 0.140625,
+    "cluster95": [
+     0.09707446808510638,
+     0.18652849740932642
+    ],
+    "only_first": 176,
+    "only_second": 68,
+    "mcnemar_exact_p": 3.2680278663907625e-12
+   }
+  },
+  "trials_removed": 185
+ },
+ "retest_distinct": {
+  "old": {
+   "entries_returned_with_interval": 974,
+   "distinct": 970,
+   "distinct_in_reference": 569,
+   "untraceable_entries_uncorrected": 5,
+   "untraceable_distinct_uncorrected": 5
+  },
+  "new": {
+   "entries_returned_with_interval": 1240,
+   "distinct": 1167,
+   "distinct_in_reference": 682,
+   "untraceable_entries_uncorrected": 2,
+   "untraceable_distinct_uncorrected": 2
+  },
+  "regex_cleaned": {
+   "entries_returned_with_interval": 1747,
+   "distinct": 1741,
+   "distinct_in_reference": 722,
+   "untraceable_entries_uncorrected": 20,
+   "untraceable_distinct_uncorrected": 19
+  },
+  "regex_raw": {
+   "entries_returned_with_interval": 1344,
+   "distinct": 1338,
+   "distinct_in_reference": 525,
+   "untraceable_entries_uncorrected": 20,
+   "untraceable_distinct_uncorrected": 19
+  }
+ },
+ "denominators": {
+  "first": {
+   "eligible_analyses": 3917,
+   "reference_values": 855,
+   "eligible_without_reference_value": 3062
+  },
+  "retest": {
+   "eligible_analyses": 5823,
+   "reference_values": 1030,
+   "repeated_values_counted_once": 48,
+   "eligible_without_reference_value": 4793
+  }
+ }
+}

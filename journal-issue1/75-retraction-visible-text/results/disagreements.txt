@@ -1,0 +1,108 @@
+disagreements: 27
+
+=== PMCID PMC8982750 PMID 35380290 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Long non-coding RNA H19 deteriorates hypoxic-ischemic brain damage by interacting with microRNA-140-5p and STAT3
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s11671-023-03830-8
+
+=== PMCID PMC6945408 PMID 31907059 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: LncRNA miR503HG interacts with miR-31-5p through multiple ways to regulate cancer cell invasion and migration in ovarian cancer
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: <ExternalRef><RefSource>https://doi.org/10.1186/s13048-020-00747-z</RefSource><RefTarget Address="10.1186/s13048-020-00747-z" TargetType="DOI"/></ExternalRef>
+
+=== PMCID PMC5603768 PMID 24781844 arm A | primary visible=False second visible=True
+  [article-title] primary: S=False T=True | second: STMT=False WHOLE=False T=True :: Retraction: Carbon enters silica forming a cristobalite-type CO2–SiO2 solid solution
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This paper has been retracted at the request of the authors.
+
+=== PMCID PMC7547472 PMID 33036645 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: The effect of early oral stimulation with breast milk on the feeding behavior of infants after congenital cardiac surgery
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s13019-023-02408-w
+
+=== PMCID PMC8460656 PMID 34556760 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Pharmacist-driven antimicrobial stewardship program in a long-term care facility by assessment of appropriateness
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1038/s41598-021-00221-w
+
+=== PMCID PMC10908038 PMID 38429769 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Chinese English Language learners’ vocabulary retention: investigating the effectiveness of neuro/metacognitive and socio-cultural strategies
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s40359-025-02811-z
+
+=== PMCID PMC10357798 PMID 37468908 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Lnc-LRRTM4 promotes proliferation, metastasis and EMT of colorectal cancer through activating LRRTM4 transcription
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s12935-026-04228-z
+
+=== PMCID PMC10399021 PMID 37533061 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Production, bioprocessing and antiproliferative activity of camptothecin from Aspergillus terreus, endophyte of Cinnamomum camphora: restoring their biosynthesis by indigenous microbiome of C. camphora
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: https://doi.org/10.1186/s12934-026-03130-7
+
+=== PMCID PMC5567161 PMID 25399761 arm A | primary visible=False second visible=True
+  [article-title] primary: S=False T=True | second: STMT=False WHOLE=False T=True :: Retraction: A photon thermal diode
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This paper has been retracted at the request of the authors.
+
+=== PMCID PMC9733084 PMID 36482382 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Triplanar osteotomy combined with proximal tibial transverse transport to accelerate healing of recalcitrant diabetic foot ulcers
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s13018-023-04351-x
+
+=== PMCID PMC8327437 PMID 34340678 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Haplotype analysis on correlation between transcription factor 7-like 2 gene polymorphism and breast cancer risk
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s12885-024-12097-w
+
+=== PMCID PMC8862355 PMID 35189935 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Multidisciplinary management for Peutz–Jeghers syndrome and prevention of vertical transmission to offspring using preimplantation genetic testing
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s13023-023-02949-2
+
+=== PMCID PMC7931683 PMID 33832857 arm A | primary visible=True second visible=False
+  (no sentence matched by either pattern in the walked text; check element placement)
+
+=== PMCID PMC5603724 PMID 24892923 arm A | primary visible=False second visible=True
+  [article-title] primary: S=False T=True | second: STMT=False WHOLE=False T=True :: Retraction: Capturing carbon dioxide as a polymer from natural gas
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This paper has been retracted at the request of the authors.
+
+=== PMCID PMC8133888 PMID 33687829 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Notice
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. You may access the details of retraction via DOI: 10.5152/eurjrheum.2021.2021.
+
+=== PMCID PMC11993991 PMID 40221781 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Exploring the dermatological applications of human mesenchymal stem cell secretome: a comprehensive review
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s13287-026-05092-4
+
+=== PMCID PMC5603726 PMID 25751743 arm A | primary visible=False second visible=True
+  [article-title] primary: S=False T=True | second: STMT=False WHOLE=False T=True :: Retraction: Bmi1 limits dilated cardiomyopathy and heart failure by inhibiting cardiac senescence
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This paper has been retracted at the request of the authors.
+
+=== PMCID PMC8097789 PMID 33952250 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Targeting a novel LncRNA SNHG15/miR-451/c-Myc signaling cascade is effective to hamper the pathogenesis of breast cancer (BC) in vitro and in vivo
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s12935-023-03049-8
+
+=== PMCID PMC6551881 PMID 31171023 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Overexpression of microRNA-195-5p reduces cisplatin resistance and angiogenesis in ovarian cancer by inhibiting the PSAT1-dependent GSK3β/β-catenin signaling pathway
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s12967-022-03560-y
+
+=== PMCID PMC9835742 PMID 36635735 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Randomized controlled trial for selective preventive transdiagnostic intervention for adolescents at risk for emotional disorders
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s13034-023-00603-0
+
+=== PMCID PMC10517503 PMID 37740221 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Effect of once versus twice intracoronary injection of allogeneic-derived mesenchymal stromal cells after acute myocardial infarction: BOOSTER-TAHA7 randomized clinical trial
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: https://doi.org/10.1186/s13287-026-05440-4
+
+=== PMCID PMC10404371 PMID 37543575 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: The effects of intermittent bolus paravertebral block on analgesia and recovery in open hepatectomy: a randomized, double-blinded, controlled study
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s12893-024-02480-6
+
+=== PMCID PMC4354271 PMID 24736316 arm A | primary visible=False second visible=True
+  [article-title] primary: S=False T=True | second: STMT=False WHOLE=False T=True :: Retraction: Experimental orthotopic transplantation of a tissue-engineered oesophagus in rats
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This paper has been retracted at the request of the authors.
+
+=== PMCID PMC8047048 PMID 33854134 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Carvacrol and PPARγ agonist, pioglitazone, affects inhaled paraquat-induced lung injury in rats
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1038/s41598-022-05046-9
+
+=== PMCID PMC6941276 PMID 31900142 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note to: Circular RNA circ_0003204 inhibits proliferation, migration and tube formation of endothelial cell in atherosclerosis via miR-370-3p/TGFβR2/phosph-SMAD3 axis
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s12929-021-00761-3
+
+=== PMCID PMC10571447 PMID 37828599 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Eobania vermiculata whole-body muscle extract-loaded chitosan nanoparticles enhanced skin regeneration and decreased pro-inflammatory cytokines in vivo
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s12951-025-03296-z
+
+=== PMCID PMC10559423 PMID 37803281 arm A | primary visible=False second visible=True
+  [article-title] primary: S=True T=True | second: STMT=False WHOLE=True T=True :: Retraction Note: Dietary intake and incidence risk of idiopathic pulmonary fibrosis: a Mendelian randomization study
+  [p] primary: S=True T=False | second: STMT=True WHOLE=False T=False :: This article has been retracted. Please see the Retraction Notice for more detail: 10.1186/s12890-024-02963-5

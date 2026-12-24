@@ -1,0 +1,242 @@
+{
+ "rows": [
+  {
+   "quantity": "main: measures",
+   "first": 20414,
+   "second": 20341,
+   "abs_diff": 73
+  },
+  {
+   "quantity": "main: gross (p<1e-4) observed",
+   "first": 71.0,
+   "second": 71,
+   "abs_diff": 0.0
+  },
+  {
+   "quantity": "main: gross expected",
+   "first": 2.0587905872412913,
+   "second": 2.051402911757999,
+   "abs_diff": 0.007387675483292444
+  },
+  {
+   "quantity": "main: body observed",
+   "first": 945.0,
+   "second": 948,
+   "abs_diff": 3.0
+  },
+  {
+   "quantity": "main: body expected",
+   "first": 1021.4942212860151,
+   "second": 1017.8354012835999,
+   "abs_diff": 3.6588200024151547
+  },
+  {
+   "quantity": "main: body ratio",
+   "first": 0.9251153656163494,
+   "second": 0.9313883156397096,
+   "abs_diff": 0.0062729500233601465
+  },
+  {
+   "quantity": "main: body ratio CI low",
+   "first": 0.8641906815145682,
+   "second": 0.868030487932345,
+   "abs_diff": 0.0038398064177768143
+  },
+  {
+   "quantity": "main: body ratio CI high",
+   "first": 0.9903351864423505,
+   "second": 0.9947461433470741,
+   "abs_diff": 0.004410956904723595
+  },
+  {
+   "quantity": "positive control: measures",
+   "first": 561,
+   "second": 521,
+   "abs_diff": 40
+  },
+  {
+   "quantity": "positive control: gross (p<1e-4) observed",
+   "first": 48.0,
+   "second": 35,
+   "abs_diff": 13.0
+  },
+  {
+   "quantity": "positive control: gross expected",
+   "first": 0.056550555144026085,
+   "second": 0.05253536277766035,
+   "abs_diff": 0.004015192366365737
+  },
+  {
+   "quantity": "positive control: body observed",
+   "first": 74.0,
+   "second": 71,
+   "abs_diff": 3.0
+  },
+  {
+   "quantity": "positive control: body expected",
+   "first": 28.069160469485517,
+   "second": 26.070871251578087,
+   "abs_diff": 1.9982892179074305
+  },
+  {
+   "quantity": "positive control: body ratio",
+   "first": 2.63634532569817,
+   "second": 2.723345887249638,
+   "abs_diff": 0.08700056155146774
+  },
+  {
+   "quantity": "positive control: body ratio CI low",
+   "first": 2.099191823524084,
+   "second": 2.089870565460153,
+   "abs_diff": 0.009321258063931026
+  },
+  {
+   "quantity": "positive control: body ratio CI high",
+   "first": 3.310948812987719,
+   "second": 3.356821209039123,
+   "abs_diff": 0.04587239605140381
+  },
+  {
+   "quantity": "negative control: measures",
+   "first": 2581,
+   "second": 2570,
+   "abs_diff": 11
+  },
+  {
+   "quantity": "negative control: gross (p<1e-4) observed",
+   "first": 1.0,
+   "second": 1,
+   "abs_diff": 0.0
+  },
+  {
+   "quantity": "negative control: gross expected",
+   "first": 0.26112566953863514,
+   "second": 0.26001240618425797,
+   "abs_diff": 0.0011132633543771697
+  },
+  {
+   "quantity": "negative control: body observed",
+   "first": 108.0,
+   "second": 108,
+   "abs_diff": 0.0
+  },
+  {
+   "quantity": "negative control: body expected",
+   "first": 129.23827326172528,
+   "second": 128.68735526932736,
+   "abs_diff": 0.5509179923979275
+  },
+  {
+   "quantity": "negative control: body ratio",
+   "first": 0.8356657611889099,
+   "second": 0.8392432945254709,
+   "abs_diff": 0.0035775333365609674
+  },
+  {
+   "quantity": "negative control: body ratio CI low",
+   "first": 0.6872405540555657,
+   "second": 0.6751746870653466,
+   "abs_diff": 0.012065866990219165
+  },
+  {
+   "quantity": "negative control: body ratio CI high",
+   "first": 1.0161467630255376,
+   "second": 1.0033119019855952,
+   "abs_diff": 0.012834861039942469
+  },
+  {
+   "quantity": "main: gross excess per 1,000 (first: delta*1000)",
+   "first": 3.3771533953541053,
+   "second": 3.389636551213903,
+   "abs_diff": 0.012483155859797535
+  },
+  {
+   "quantity": "main: gross excess CI low per 1,000",
+   "first": 2.3831721086057667,
+   "second": 2.391759071414522,
+   "abs_diff": 0.00858696280875515
+  },
+  {
+   "quantity": "main: gross excess CI high per 1,000",
+   "first": 4.563457955885096,
+   "second": 4.580591170701516,
+   "abs_diff": 0.01713321481642005
+  },
+  {
+   "quantity": "main: observed p<0.000001",
+   "first": 37.0,
+   "second": 37,
+   "abs_diff": 0.0
+  },
+  {
+   "quantity": "main: observed p<0.0001",
+   "first": 71.0,
+   "second": 71,
+   "abs_diff": 0.0
+  },
+  {
+   "quantity": "main: observed p<0.001",
+   "first": 117.0,
+   "second": 116,
+   "abs_diff": 1.0
+  },
+  {
+   "quantity": "main: observed p<0.01",
+   "first": 308.0,
+   "second": 308,
+   "abs_diff": 0.0
+  },
+  {
+   "quantity": "main: observed p<0.05",
+   "first": 1016.0,
+   "second": 1019,
+   "abs_diff": 3.0
+  },
+  {
+   "quantity": "synthetic null: gross observed (first: 1 draw; second: pooled 4 draws)",
+   "first": 3.0,
+   "second": 12,
+   "abs_diff": 9.0
+  },
+  {
+   "quantity": "synthetic null: body ratio (first: 1 draw; second: pooled 4 draws)",
+   "first": 1.0395908770030287,
+   "second": 0.9685469760318611,
+   "abs_diff": 0.07104390097116753
+  }
+ ],
+ "verdicts": {
+  "main tail": {
+   "first": "excess",
+   "second": "excess",
+   "same": true
+  },
+  "main body": {
+   "first": "consistent with chance",
+   "second": "consistent with chance",
+   "same": true
+  },
+  "positive control tail": {
+   "first": "excess",
+   "second": "excess",
+   "same": true
+  },
+  "positive control body": {
+   "first": "excess",
+   "second": "excess",
+   "same": true
+  },
+  "negative control tail": {
+   "first": "inconclusive",
+   "second": "inconclusive",
+   "same": true
+  },
+  "negative control body": {
+   "first": "consistent with chance",
+   "second": "consistent with chance",
+   "same": true
+  }
+ },
+ "second_validation_all_pass": true,
+ "second_validation_n": 12
+}

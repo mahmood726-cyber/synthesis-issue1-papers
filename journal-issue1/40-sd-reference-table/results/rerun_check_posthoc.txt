@@ -1,0 +1,2 @@
+code/posthoc.py re-run on 24 December 2026 (re-reads the raw pages, about 7 minutes). results/posthoc.json compared with the copy before the run: byte-identical.
+sha256 of results/posthoc.json: 14c9bd2c43d686799ab09bb19cf54dcb120b3261ad493d11ec4ead47cdb304ad

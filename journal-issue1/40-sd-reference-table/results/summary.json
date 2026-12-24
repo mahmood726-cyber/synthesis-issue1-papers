@@ -1,0 +1,167 @@
+{
+ "trial_cells": 5580,
+ "trials_with_a_cell": 2367,
+ "cells_with_population": 3819,
+ "trials_in_table_population": 1680,
+ "table_rows_all_sources": 89,
+ "primary_rows": 58,
+ "primary_rows_by_source_all": {
+  "SD": 58,
+  "SE of least squares mean": 24,
+  "SE of mean": 7
+ },
+ "by_outcome": {
+  "SBP": {
+   "trials_with_a_cell": 928,
+   "primary_rows": 17,
+   "populations": [
+    "Diabetes",
+    "Hypertension",
+    "Obesity"
+   ],
+   "min_trials": 12,
+   "max_trials": 76
+  },
+  "DBP": {
+   "trials_with_a_cell": 801,
+   "primary_rows": 16,
+   "populations": [
+    "Diabetes",
+    "Hypertension",
+    "Obesity"
+   ],
+   "min_trials": 10,
+   "max_trials": 73
+  },
+  "LDL": {
+   "trials_with_a_cell": 471,
+   "primary_rows": 9,
+   "populations": [
+    "Diabetes",
+    "Dyslipidaemia"
+   ],
+   "min_trials": 10,
+   "max_trials": 50
+  },
+  "HBA1C": {
+   "trials_with_a_cell": 1067,
+   "primary_rows": 12,
+   "populations": [
+    "Diabetes",
+    "Obesity"
+   ],
+   "min_trials": 10,
+   "max_trials": 179
+  },
+  "WALK": {
+   "trials_with_a_cell": 287,
+   "primary_rows": 4,
+   "populations": [
+    "Heart failure",
+    "Pulmonary hypertension"
+   ],
+   "min_trials": 10,
+   "max_trials": 21
+  }
+ },
+ "p90_over_p10_primary": {
+  "n": 58,
+  "min": 1.19,
+  "median": 1.71,
+  "max": 6.959
+ },
+ "change_vs_value": {
+  "SBP": {
+   "n": 5,
+   "min": 0.892,
+   "median": 0.904,
+   "max": 0.96
+  },
+  "DBP": {
+   "n": 4,
+   "min": 0.908,
+   "median": 0.931,
+   "max": 1.02
+  },
+  "LDL": {
+   "n": 1,
+   "min": 0.944,
+   "median": 0.944,
+   "max": 0.944
+  },
+  "HBA1C": {
+   "n": 4,
+   "min": 0.703,
+   "median": 0.777,
+   "max": 0.886
+  },
+  "WALK": {
+   "n": 0
+  }
+ },
+ "change_vs_value_all_sd": {
+  "n": 14,
+  "min": 0.703,
+  "median": 0.906,
+  "max": 1.02
+ },
+ "change_below_value_sd_cells": 13,
+ "sd_vs_se": {
+  "SE of mean": {
+   "n": 7,
+   "min": 0.848,
+   "median": 0.894,
+   "max": 1.08
+  },
+  "SE of least squares mean": {
+   "n": 24,
+   "min": 0.738,
+   "median": 0.962,
+   "max": 1.314
+  }
+ },
+ "amendment": {
+  "rows_before": 89,
+  "rows_after": 89,
+  "rows_in_both": 85,
+  "only_before": 4,
+  "only_after": 4,
+  "median_abs_change_percent": 1.47,
+  "max_abs_change_percent": 56.02,
+  "rows_changed_over_5_percent": 17
+ },
+ "dev_check": {
+  "rows": 100,
+  "correct": 88,
+  "wrong": 12,
+  "faults": {
+   "n": 6,
+   "outcome": 2,
+   "SD": 1,
+   "value type": 5
+  }
+ },
+ "counts": {
+  "studies": 48786,
+  "rows matching an outcome": 20101,
+  "row: more participants than the baseline table (overlapping groups)": 1020,
+  "row: measure or dispersion type not used": 4526,
+  "trial with rows but no listed population": 687,
+  "arm: under 10 participants": 8736,
+  "row: unit not used": 523,
+  "row: value re-classed as change": 145,
+  "row: baseline value of a model estimate": 69,
+  "arm: outside plausible range": 567,
+  "row: mean not a possible level": 177,
+  "row: early withdrawal, not a planned time point": 9,
+  "row: listed participant numbers cannot be matched": 110,
+  "row: one standard error repeated in every arm": 2,
+  "trial cells": 5580,
+  "trials with a cell": 2367,
+  "table rows (10 or more trials)": 89
+ },
+ "download": {
+  "downloaded": "2026-12-16T20:09:49",
+  "studies": 48786
+ }
+}

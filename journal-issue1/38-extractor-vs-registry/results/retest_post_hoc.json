@@ -1,0 +1,72 @@
+{
+ "by_class": {
+  "HR": {
+   "n": 407,
+   "old": 333,
+   "new": 342,
+   "regex_cleaned": 366,
+   "regex_raw": 269
+  },
+  "MD": {
+   "n": 373,
+   "old": 76,
+   "new": 150,
+   "regex_cleaned": 159,
+   "regex_raw": 121
+  },
+  "OR": {
+   "n": 85,
+   "old": 63,
+   "new": 64,
+   "regex_cleaned": 74,
+   "regex_raw": 58
+  },
+  "RATE": {
+   "n": 27,
+   "old": 21,
+   "new": 21,
+   "regex_cleaned": 23,
+   "regex_raw": 16
+  },
+  "RD": {
+   "n": 87,
+   "old": 36,
+   "new": 62,
+   "regex_cleaned": 50,
+   "regex_raw": 21
+  },
+  "RR": {
+   "n": 51,
+   "old": 40,
+   "new": 43,
+   "regex_cleaned": 50,
+   "regex_raw": 40
+  }
+ },
+ "trial_overlap": {
+  "shared_pmids": 0,
+  "shared_trials": 9,
+  "values_without_shared_trials": 1015,
+  "old": 555,
+  "new": 668,
+  "regex_cleaned": 708,
+  "regex_raw": 514,
+  "new_minus_old": 0.11133004926108374,
+  "cluster95": [
+   0.0905587668593449,
+   0.13313313313313313
+  ]
+ },
+ "values_added": {
+  "n": 205,
+  "in_reference": 113
+ },
+ "values_removed": {
+  "n": 8,
+  "in_reference": 0
+ },
+ "sign_conflicts": {
+  "old": 0,
+  "new": 0
+ }
+}

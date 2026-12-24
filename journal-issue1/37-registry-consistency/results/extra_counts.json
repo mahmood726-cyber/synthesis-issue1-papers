@@ -1,0 +1,13 @@
+{
+ "analyses": 66125,
+ "analyses_without_param_type": 19995,
+ "class_difference": 25648,
+ "class_excluded": 523,
+ "class_ratio": 9396,
+ "class_unknown": 10563,
+ "max_flags_one_trial_C3": 4,
+ "max_flags_one_trial_R3": 8,
+ "max_flags_one_trial_R4": 99,
+ "ratio_analyses_with_a_zero": 28,
+ "trials_with_a_zero_ratio": 18
+}

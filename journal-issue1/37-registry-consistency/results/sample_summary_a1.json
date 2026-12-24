@@ -1,0 +1,23 @@
+{
+ "control_pool": 2532376,
+ "n_controls": 20,
+ "n_items": 113,
+ "n_tierA_items": 61,
+ "n_tierB_items": 32,
+ "python": "3.13.13",
+ "sampled_per_rule": {
+  "C1": 2,
+  "C2": 0,
+  "C3": 17,
+  "C4": 0,
+  "C5": 0,
+  "C6": 8,
+  "C7": 8,
+  "R1": 0,
+  "R2": 2,
+  "R3": 24,
+  "R4": 16,
+  "R5": 8,
+  "R6": 8
+ }
+}

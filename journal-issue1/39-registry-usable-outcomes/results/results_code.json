@@ -1,0 +1,310 @@
+{
+ "all_primary_outcomes": {
+  "k": 76632,
+  "n": 107211
+ },
+ "any_primary_usable": {
+  "k": 37115,
+  "n": 48769
+ },
+ "by_design": {
+  "CROSSOVER": {
+   "k": 1188,
+   "n": 5526,
+   "route_A": 1188,
+   "route_B": 0
+  },
+  "FACTORIAL": {
+   "k": 599,
+   "n": 745,
+   "route_A": 94,
+   "route_B": 584
+  },
+  "NOT_GIVEN": {
+   "k": 45,
+   "n": 52,
+   "route_A": 24,
+   "route_B": 37
+  },
+  "PARALLEL": {
+   "k": 32908,
+   "n": 40812,
+   "route_A": 9009,
+   "route_B": 31173
+  },
+  "SEQUENTIAL": {
+   "k": 604,
+   "n": 735,
+   "route_A": 67,
+   "route_B": 594
+  },
+  "SINGLE_GROUP": {
+   "k": 598,
+   "n": 899,
+   "route_A": 64,
+   "route_B": 582
+  }
+ },
+ "by_measure": {
+  "COUNT_OF_PARTICIPANTS": {
+   "k": 6884,
+   "n": 7578,
+   "route_A": 1018,
+   "route_B": 6864
+  },
+  "COUNT_OF_UNITS": {
+   "k": 20,
+   "n": 130,
+   "route_A": 20,
+   "route_B": 0
+  },
+  "GEOMETRIC_LEAST_SQUARES_MEAN": {
+   "k": 79,
+   "n": 89,
+   "route_A": 62,
+   "route_B": 40
+  },
+  "GEOMETRIC_MEAN": {
+   "k": 997,
+   "n": 1291,
+   "route_A": 602,
+   "route_B": 667
+  },
+  "LEAST_SQUARES_MEAN": {
+   "k": 3910,
+   "n": 4192,
+   "route_A": 2486,
+   "route_B": 3602
+  },
+  "LOG_MEAN": {
+   "k": 10,
+   "n": 14,
+   "route_A": 2,
+   "route_B": 9
+  },
+  "MEAN": {
+   "k": 15260,
+   "n": 19456,
+   "route_A": 2713,
+   "route_B": 14717
+  },
+  "MEDIAN": {
+   "k": 1237,
+   "n": 4196,
+   "route_A": 1237,
+   "route_B": 0
+  },
+  "NOT_GIVEN": {
+   "k": 0,
+   "n": 1555,
+   "route_A": 0,
+   "route_B": 0
+  },
+  "NUMBER": {
+   "k": 7545,
+   "n": 10268,
+   "route_A": 2306,
+   "route_B": 7071
+  }
+ },
+ "by_phase": {
+  "EARLY_PHASE1": {
+   "k": 132,
+   "n": 242,
+   "route_A": 16,
+   "route_B": 126
+  },
+  "NA": {
+   "k": 10630,
+   "n": 15306,
+   "route_A": 1613,
+   "route_B": 10227
+  },
+  "PHASE1": {
+   "k": 1993,
+   "n": 2976,
+   "route_A": 656,
+   "route_B": 1463
+  },
+  "PHASE1/PHASE2": {
+   "k": 1028,
+   "n": 1558,
+   "route_A": 100,
+   "route_B": 1000
+  },
+  "PHASE2": {
+   "k": 8164,
+   "n": 10884,
+   "route_A": 2373,
+   "route_B": 7579
+  },
+  "PHASE2/PHASE3": {
+   "k": 830,
+   "n": 1089,
+   "route_A": 219,
+   "route_B": 789
+  },
+  "PHASE3": {
+   "k": 9155,
+   "n": 10917,
+   "route_A": 4631,
+   "route_B": 7963
+  },
+  "PHASE4": {
+   "k": 3978,
+   "n": 5748,
+   "route_A": 832,
+   "route_B": 3794
+  },
+  "not given": {
+   "k": 32,
+   "n": 49,
+   "route_A": 6,
+   "route_B": 29
+  }
+ },
+ "by_sponsor": {
+  "FED": {
+   "k": 1053,
+   "n": 1341,
+   "route_A": 182,
+   "route_B": 1016
+  },
+  "INDIV": {
+   "k": 32,
+   "n": 60,
+   "route_A": 3,
+   "route_B": 32
+  },
+  "INDUSTRY": {
+   "k": 17923,
+   "n": 22646,
+   "route_A": 7952,
+   "route_B": 15589
+  },
+  "NETWORK": {
+   "k": 302,
+   "n": 433,
+   "route_A": 135,
+   "route_B": 243
+  },
+  "NIH": {
+   "k": 743,
+   "n": 1085,
+   "route_A": 199,
+   "route_B": 659
+  },
+  "OTHER": {
+   "k": 15760,
+   "n": 23036,
+   "route_A": 1953,
+   "route_B": 15306
+  },
+  "OTHER_GOV": {
+   "k": 116,
+   "n": 152,
+   "route_A": 21,
+   "route_B": 113
+  },
+  "UNKNOWN": {
+   "k": 13,
+   "n": 16,
+   "route_A": 1,
+   "route_B": 12
+  }
+ },
+ "by_year": {
+  "2013-2016": {
+   "k": 6955,
+   "n": 9497,
+   "route_A": 2079,
+   "route_B": 6310
+  },
+  "2017-2019": {
+   "k": 7607,
+   "n": 10410,
+   "route_A": 2302,
+   "route_B": 6977
+  },
+  "2020 on": {
+   "k": 17661,
+   "n": 23772,
+   "route_A": 5113,
+   "route_B": 16246
+  },
+  "to 2012": {
+   "k": 3719,
+   "n": 5090,
+   "route_A": 952,
+   "route_B": 3437
+  }
+ },
+ "comparator_among_usable": {
+  "k": 16543,
+  "n": 35942
+ },
+ "comparator_identified": {
+  "k": 16543,
+  "n": 48769
+ },
+ "excluded": {},
+ "n_eligible": 48769,
+ "n_records": 48769,
+ "route_A": {
+  "k": 10446,
+  "n": 48769
+ },
+ "route_B": {
+  "k": 32970,
+  "n": 48769
+ },
+ "routes": {
+  "A_only": 2972,
+  "B_only": 25496,
+  "both": 7474,
+  "neither": 12827
+ },
+ "sensitivity": {
+  "crossover_removed": {
+   "k": 34754,
+   "n": 43243
+  },
+  "exact_p_allowed": {
+   "k": 36161,
+   "n": 48769
+  },
+  "medians_allowed": {
+   "k": 37656,
+   "n": 48769
+  },
+  "no_least_squares": {
+   "k": 34501,
+   "n": 48769
+  },
+  "no_percentage": {
+   "k": 33486,
+   "n": 48769
+  },
+  "one_row": {
+   "k": 29184,
+   "n": 48769
+  },
+  "phase_3_and_4_only": {
+   "k": 13963,
+   "n": 17754
+  },
+  "unknown_types_allowed": {
+   "k": 36194,
+   "n": 48769
+  }
+ },
+ "strata": {
+  "A": 10446,
+  "B": 25496,
+  "N": 12827
+ },
+ "usable": {
+  "k": 35942,
+  "n": 48769
+ }
+}

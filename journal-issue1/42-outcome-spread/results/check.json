@@ -1,0 +1,22 @@
+{
+  "CV ratio, final values": {
+    "trials": 1291,
+    "sponsors": 571,
+    "ratio": 1.0123556874,
+    "low": 0.98866060071,
+    "high": 1.0366186709,
+    "df": 395.4466870591,
+    "tau2_sponsor": 0.020266962767,
+    "tau2_trial": 0.047555952976
+  },
+  "variability ratio, change from baseline": {
+    "trials": 1883,
+    "sponsors": 728,
+    "ratio": 1.0505924175,
+    "low": 1.0196395665,
+    "high": 1.0824848938,
+    "df": 562.6125230806,
+    "tau2_sponsor": 0.054087569045,
+    "tau2_trial": 0.15954998674
+  }
+}

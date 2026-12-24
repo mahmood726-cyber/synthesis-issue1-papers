@@ -1,0 +1,11 @@
+{
+ "n_flagged_pool": 93,
+ "n_half1": 16,
+ "n_half2": 14,
+ "n_items": 30,
+ "n_tierA": 21,
+ "n_tierB": 9,
+ "pool_half1": 49,
+ "pool_half2": 44,
+ "python": "3.13.13"
+}

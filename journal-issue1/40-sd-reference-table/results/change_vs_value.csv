@@ -1,0 +1,19 @@
+outcome,population,setting,follow_up,unit,source,median_change,median_value,difference,ratio
+DBP,Diabetes,other or unstated,13 to 26 weeks,mmHg,SD,8.681,9.475,-0.794,0.916
+DBP,Diabetes,other or unstated,up to 12 weeks,mmHg,SD,8.978,8.799,0.179,1.02
+DBP,Hypertension,other or unstated,13 to 26 weeks,mmHg,SD,9.457,10.0,-0.543,0.946
+DBP,Hypertension,other or unstated,up to 12 weeks,mmHg,SD,9.024,9.939,-0.915,0.908
+HBA1C,Diabetes,,13 to 26 weeks,%-points,SD,0.949,1.071,-0.122,0.886
+HBA1C,Diabetes,,13 to 26 weeks,%-points,SE of least squares mean,0.896,0.909,-0.013,0.986
+HBA1C,Diabetes,,13 to 26 weeks,%-points,SE of mean,0.932,1.157,-0.225,0.806
+HBA1C,Diabetes,,27 to 52 weeks,%-points,SD,1.001,1.378,-0.377,0.726
+HBA1C,Diabetes,,27 to 52 weeks,%-points,SE of least squares mean,0.98,1.017,-0.037,0.964
+HBA1C,Diabetes,,27 to 52 weeks,%-points,SE of mean,0.895,1.168,-0.273,0.766
+HBA1C,Diabetes,,over 52 weeks,%-points,SD,1.128,1.361,-0.233,0.829
+HBA1C,Diabetes,,up to 12 weeks,%-points,SD,0.767,1.091,-0.324,0.703
+LDL,Dyslipidaemia,,up to 12 weeks,mg/dL,SD,30.162,31.941,-1.779,0.944
+SBP,Diabetes,other or unstated,13 to 26 weeks,mmHg,SD,13.495,15.065,-1.57,0.896
+SBP,Diabetes,other or unstated,up to 12 weeks,mmHg,SD,12.367,13.859,-1.492,0.892
+SBP,Hypertension,other or unstated,13 to 26 weeks,mmHg,SD,15.003,15.844,-0.841,0.947
+SBP,Hypertension,other or unstated,27 to 52 weeks,mmHg,SD,16.029,16.699,-0.67,0.96
+SBP,Hypertension,other or unstated,up to 12 weeks,mmHg,SD,13.698,15.15,-1.452,0.904

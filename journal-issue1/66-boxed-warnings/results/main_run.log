@@ -1,0 +1,80 @@
+{
+ "excluded": {
+  "no NDA reference product": 484,
+  "no marketed reference label": 717,
+  "no boxed warning on either side": 463,
+  "no marketed generic label": 115
+ },
+ "summary": {
+  "groups_in_direction_A": 236,
+  "direction_B_for_adjudication": 16,
+  "set_aside": {
+   "reference ambiguous": 7,
+   "concordant": 3
+  },
+  "stable_0_days": {
+   "k": 15,
+   "n": 236,
+   "p": 0.0635593220338983,
+   "wilson": [
+    0.03889259569913299,
+    0.10220669125106045
+   ],
+   "cluster_bootstrap": [
+    0.03292181069958848,
+    0.09913793103448276
+   ]
+  },
+  "stable_182_days": {
+   "k": 15,
+   "n": 236,
+   "p": 0.0635593220338983,
+   "wilson": [
+    0.03889259569913299,
+    0.10220669125106045
+   ],
+   "cluster_bootstrap": [
+    0.03292181069958848,
+    0.09913793103448276
+   ]
+  },
+  "stable_365_days": {
+   "k": 15,
+   "n": 236,
+   "p": 0.0635593220338983,
+   "wilson": [
+    0.03889259569913299,
+    0.10220669125106045
+   ],
+   "cluster_bootstrap": [
+    0.03292181069958848,
+    0.09913793103448276
+   ],
+   "verdict": "intermediate"
+  },
+  "stable_730_days": {
+   "k": 15,
+   "n": 236,
+   "p": 0.0635593220338983,
+   "wilson": [
+    0.03889259569913299,
+    0.10220669125106045
+   ],
+   "cluster_bootstrap": [
+    0.03292181069958848,
+    0.09913793103448276
+   ]
+  },
+  "label_level": {
+   "lacking": 36,
+   "generic_labels": 1832
+  },
+  "text": {
+   "pairs": 1792,
+   "exact": 19,
+   "normalised_equal": 346,
+   "median_ratio": 0.9833538840937115,
+   "ratio_below_0.9": 337
+  }
+ }
+}

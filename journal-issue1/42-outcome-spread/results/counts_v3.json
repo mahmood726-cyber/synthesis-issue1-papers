@@ -1,0 +1,66 @@
+{
+ "flow": {
+  "group-row: dispersion missing or zero": 362,
+  "group-row: under 10 analysed": 19169,
+  "group: placebo-comparator arm with no inert-comparator wording": 867,
+  "outcome excluded: baseline or extension title": 75,
+  "reclassified: both means negative": 71,
+  "row excluded: count of events": 585,
+  "row excluded: count or percentage of people": 54,
+  "row excluded: model-adjusted mean": 216,
+  "row excluded: pharmacokinetic": 997,
+  "row excluded: pre-treatment measurement": 133,
+  "trial excluded: cluster wording": 16,
+  "trial excluded: cross-over wording": 58,
+  "trial excluded: no eligible row with both groups": 1280,
+  "trial excluded: no identifiable placebo group": 932,
+  "trial excluded: no primary mean with SD or SE": 10287,
+  "trial excluded: not parallel-group": 2088,
+  "trials downloaded": 17944
+ },
+ "eligible trials": 3283,
+ "arms in main pairs": 6566,
+ "sponsors": 1123,
+ "by stratum": {
+  "change": 1877,
+  "final, ratio scale, positive means": 1333,
+  "final, no CV": 73
+ },
+ "by therapy area": {
+  "Mental and behavioural": 778,
+  "Other or unclassified": 648,
+  "Endocrine, metabolic and nutritional": 430,
+  "Cardiovascular": 260,
+  "Respiratory": 243,
+  "Neurological": 231,
+  "Skin": 135,
+  "Oncology": 129,
+  "Urogenital": 106,
+  "Musculoskeletal": 98,
+  "Eye": 89,
+  "Digestive": 86,
+  "Immune": 26,
+  "Infection": 24
+ },
+ "by outcome family": {
+  "Rating scale or questionnaire": 1232,
+  "Other": 857,
+  "Pain": 364,
+  "Laboratory or biomarker": 351,
+  "Glycaemic": 120,
+  "Body size": 88,
+  "Physical performance": 75,
+  "Sleep": 54,
+  "Lung function": 51,
+  "Blood pressure": 46,
+  "Lipids": 45
+ },
+ "standard errors converted": 490,
+ "bounded scale": 2066,
+ "placebo or vehicle wording": 3168,
+ "both groups matched by exact arm label": 2445,
+ "negative-control pairs": {
+  "placebo-placebo": 62,
+  "same-treatment": 4
+ }
+}

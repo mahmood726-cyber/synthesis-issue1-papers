@@ -1,0 +1,32 @@
+outcome,population,value_type,setting,follow_up,unit,source,median_se_derived,median_sd,ratio
+DBP,Diabetes,change,other or unstated,13 to 26 weeks,mmHg,SE of least squares mean,7.762,8.681,0.894
+DBP,Diabetes,change,other or unstated,27 to 52 weeks,mmHg,SE of least squares mean,8.129,8.867,0.917
+DBP,Hypertension,change,ambulatory,up to 12 weeks,mmHg,SE of least squares mean,6.688,6.922,0.966
+DBP,Hypertension,change,other or unstated,up to 12 weeks,mmHg,SE of least squares mean,8.651,9.024,0.959
+DBP,Hypertension,change,other or unstated,up to 12 weeks,mmHg,SE of mean,7.898,9.024,0.875
+DBP,Obesity,change,other or unstated,over 52 weeks,mmHg,SE of least squares mean,8.154,9.329,0.874
+HBA1C,Diabetes,baseline,,not applicable,%-points,SE of mean,0.911,1.037,0.878
+HBA1C,Diabetes,change,,13 to 26 weeks,%-points,SE of least squares mean,0.896,0.949,0.944
+HBA1C,Diabetes,change,,13 to 26 weeks,%-points,SE of mean,0.932,0.949,0.982
+HBA1C,Diabetes,change,,27 to 52 weeks,%-points,SE of least squares mean,0.98,1.001,0.979
+HBA1C,Diabetes,change,,27 to 52 weeks,%-points,SE of mean,0.895,1.001,0.894
+HBA1C,Diabetes,change,,over 52 weeks,%-points,SE of least squares mean,1.099,1.128,0.974
+HBA1C,Diabetes,change,,up to 12 weeks,%-points,SE of least squares mean,0.747,0.767,0.974
+HBA1C,Diabetes,change,,up to 12 weeks,%-points,SE of mean,0.753,0.767,0.982
+HBA1C,Diabetes,value,,13 to 26 weeks,%-points,SE of least squares mean,0.909,1.071,0.849
+HBA1C,Diabetes,value,,13 to 26 weeks,%-points,SE of mean,1.157,1.071,1.08
+HBA1C,Diabetes,value,,27 to 52 weeks,%-points,SE of least squares mean,1.017,1.378,0.738
+HBA1C,Diabetes,value,,27 to 52 weeks,%-points,SE of mean,1.168,1.378,0.848
+LDL,Diabetes,change,,13 to 26 weeks,mg/dL,SE of least squares mean,26.848,27.469,0.977
+LDL,Diabetes,change,,up to 12 weeks,mg/dL,SE of least squares mean,24.386,23.065,1.057
+LDL,Dyslipidaemia,change,,up to 12 weeks,mg/dL,SE of least squares mean,28.155,30.162,0.933
+LDL,Dyslipidaemia,percent change,,13 to 26 weeks,percent,SE of least squares mean,27.567,24.67,1.117
+LDL,Dyslipidaemia,percent change,,27 to 52 weeks,percent,SE of least squares mean,34.371,26.16,1.314
+LDL,Dyslipidaemia,percent change,,up to 12 weeks,percent,SE of least squares mean,21.583,18.48,1.168
+SBP,Diabetes,change,other or unstated,13 to 26 weeks,mmHg,SE of least squares mean,11.951,13.495,0.886
+SBP,Diabetes,change,other or unstated,27 to 52 weeks,mmHg,SE of least squares mean,12.788,13.899,0.92
+SBP,Diabetes,change,other or unstated,up to 12 weeks,mmHg,SE of least squares mean,13.882,12.367,1.123
+SBP,Hypertension,change,ambulatory,up to 12 weeks,mmHg,SE of least squares mean,10.168,10.32,0.985
+SBP,Hypertension,change,other or unstated,13 to 26 weeks,mmHg,SE of least squares mean,13.523,15.003,0.901
+SBP,Hypertension,change,other or unstated,up to 12 weeks,mmHg,SE of least squares mean,14.059,13.698,1.026
+SBP,Obesity,change,other or unstated,over 52 weeks,mmHg,SE of least squares mean,11.74,13.715,0.856

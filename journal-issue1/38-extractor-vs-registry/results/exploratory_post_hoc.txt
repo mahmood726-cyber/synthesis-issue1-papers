@@ -1,0 +1,64 @@
+class {'HR': (285, 0.84, 0.92), 'MD': (336, 0.17, 0.49), 'OR': (76, 0.76, 0.95), 'RATE': (29, 0.72, 0.9), 'RD': (84, 0.39, 0.61), 'RR': (45, 0.91, 0.93)}
+specialty {'allergic_rhinitis': (2, 0.0, 1.0), 'alzheimers': (5, 0.6, 0.6), 'anaemia': (12, 0.42, 0.67), 'ards': (4, 0.75, 1.0), 'bladder_cancer': (2, 1.0, 1.0), 'bronchiectasis': (4, 0.75, 0.75), 'cardiology': (42, 0.6, 0.79), 'cervical_cancer': (5, 1.0, 1.0), 'cholera': (1, 1.0, 1.0), 'chronic_pain': (19, 0.47, 0.68), 'chronic_rhinosinusitis': (5, 0.2, 0.6), 'covid19': (26, 0.5, 0.65), 'cystic_fibrosis': (1, 0.0, 0.0), 'dermatology': (4, 0.25, 0.25), 'diabetes': (60, 0.27, 0.42), 'diarrhoeal': (13, 0.08, 0.92), 'dyslipidaemia': (19, 0.11, 0.42), 'emergency_resuscitation': (1, 1.0, 1.0), 'endometrial_cancer': (2, 1.0, 1.0), 'endometriosis': (1, 1.0, 1.0), 'gastric_cancer': (2, 1.0, 1.0), 'gastroenterology': (4, 0.5, 1.0), 'geriatrics_frailty': (10, 0.4, 0.7), 'head_neck_cancer': (1, 1.0, 1.0), 'hepatitis': (4, 1.0, 1.0), 'hepatocellular_carcinoma': (4, 0.5, 0.75), 'hiv': (26, 0.46, 0.73), 'hypertension': (25, 0.24, 0.32), 'infectious_disease': (9, 0.56, 0.89), 'infertility_ivf': (1, 0.0, 1.0), 'influenza': (4, 0.5, 0.75), 'insomnia': (2, 0.5, 0.5), 'interstitial_lung_disease': (3, 0.33, 0.33), 'itp': (1, 0.0, 1.0), 'kidney_transplant': (4, 1.0, 1.0), 'leukaemia': (15, 0.73, 0.8), 'low_back_pain': (6, 0.0, 1.0), 'lymphoma': (3, 1.0, 1.0), 'malaria': (1, 1.0, 1.0), 'malnutrition': (1, 1.0, 1.0), 'maternal_neonatal': (2, 0.5, 0.5), 'meningitis': (23, 0.52, 0.52), 'menopause_hrt': (1, 0.0, 1.0), 'migraine': (17, 0.41, 0.59), 'multiple_myeloma': (9, 0.78, 0.89), 'multiple_sclerosis': (3, 0.33, 1.0), 'myelodysplastic_syndrome': (2, 1.0, 1.0), 'neonatology': (3, 1.0, 1.0), 'nephrology': (14, 0.57, 0.57), 'neurology': (7, 0.71, 0.86), 'obesity': (14, 0.36, 0.5), 'oncology': (174, 0.76, 0.88), 'ophthalmology': (20, 0.15, 0.4), 'osteoarthritis': (5, 0.2, 0.2), 'osteoporosis': (6, 0.33, 0.83), 'ovarian_cancer': (5, 0.8, 0.6), 'palliative_care': (3, 0.67, 1.0), 'pancreatic_cancer': (2, 1.0, 1.0), 'parkinsons': (7, 0.29, 0.43), 'perioperative': (12, 0.67, 0.83), 'pneumonia': (11, 0.27, 0.82), 'postoperative_pain': (2, 1.0, 1.0), 'prostate_cancer': (21, 0.95, 1.0), 'psychiatry': (14, 0.14, 0.64), 'pulmonary_hypertension': (3, 0.33, 0.33), 'rehabilitation_physiotherapy': (1, 0.0, 1.0), 'renal_cell_carcinoma': (2, 1.0, 1.0), 'respiratory': (30, 0.47, 0.67), 'rheumatology': (8, 0.88, 0.88), 'schizophrenia': (9, 0.44, 0.89), 'sepsis': (2, 0.5, 1.0), 'sickle_cell': (4, 0.25, 0.5), 'stroke': (7, 0.86, 1.0), 'thyroid_cancer': (3, 1.0, 1.0), 'transfusion': (8, 0.0, 0.5), 'tuberculosis': (4, 0.5, 1.0), 'unknown': (29, 0.41, 0.79), 'urinary_incontinence': (3, 0.33, 0.67), 'urticaria': (7, 0.14, 0.57), 'venous_thromboembolism': (3, 1.0, 1.0), 'wound_healing': (1, 1.0, 1.0)}
+structured {'False': (64, 0.52, 0.73), 'True': (791, 0.53, 0.72)}
+middle_dot True 195 0.569
+middle_dot False 660 0.512
+unicode_dash_or_minus True 9 0.444
+unicode_dash_or_minus False 846 0.526
+percent_sign True 802 0.546
+percent_sign False 53 0.208
+square_bracket True 376 0.582
+square_bracket False 479 0.48
+word_to True 509 0.466
+word_to False 346 0.613
+abstracts with zero effects: 192 of 628
+effects per abstract: [(0, 192), (1, 187), (2, 142), (3, 51), (4, 28), (5, 10), (6, 11), (7, 3), (8, 3), (9, 1)]
+
+ 41380962 HR ['0.49', '0.34', '0.69'] | mary analysis; PFS hazard ratio (HR) for the durvalumab + olaparib arm versus control was 0.49 [95% confidence interval (CI) 0.34-0.69, P < 0.0001; median (m) PFS 37.3 ve 
+   got: [('HR', 0.87, 0.73, 1.04)] oncology
+
+ 37993030 MD ['1.05', '-.56', '2.67'] | y. The difference between groups in the EORCT-CIPN20 at the endpoint (placebo-active) was 1.05 (95% Confidence Interval: -.56, 2.67; P = .199). The difference between gro 
+   got: [] oncology
+
+ 38884175 RD ['-2.8', '-15.7', '11.1'] |  1.0 [95% CI, 0.6, 1.8]) and transfusion avoidance (65.7% vs. 68.1%; weighted difference, -2.8 [-15.7, 11.1]), and in the secondary efficacy endpoints of breakthrough hem 
+   got: [('OR', 1.0, 0.6, 1.8)] anaemia
+
+ 42024409 MD ['4.4', '2.4', '6.4'] | 4 (least-squares mean [SE] change in letter score: 0.2 [0.72] vs -4.2 [0.73]; difference, 4.4; 95% CI, 2.4-6.4; P < .001). A higher proportion of patients receiving brolu 
+   got: [] ophthalmology
+
+ 41722591 MD ['0.09', '-1.46', '1.64'] | ) for fordadistrogene movaparvovec and 1·37 (0·65) for placebo (difference between groups 0·09 [95% CI -1·46 to 1·64]; p=0·91). Adverse events occurred in 78 (99%) of 79  
+   got: [] unknown
+
+ 40387025 RD ['5.4', '-6.5', '17.2'] | 81 of 110 patients (73.6%) in the transthoracic needle biopsy group (absolute difference, 5.4 percentage points; 95% confidence interval, -6.5 to 17.2; P = 0.003 for noni 
+   got: [] oncology
+
+ 35369650 MD ['-0.43', '-0.82', '-0.04'] | s for changes in log-transformed UACR from baseline to week 12 compared with placebo were -0.43 (95% confidence interval [95% CI], -0.82 to -0.04, P=0.03) for TMX-049 200 
+   got: [] diabetes
+
+ 39946099 MD ['-5.9', '-8.61', '-3.29'] | % confidence interval [CI], -7.60,-3.84; effect size [ES], -0.64; P < 0.0001), MDD (LSMD, -5.9; 95% CI, -8.61,-3.29; ES, -0.67; P < 0.0001), and bipolar depression (LSMD, 
+   got: [] psychiatry
+
+ 37930283 MD ['-0.04', '-0.60', '0.52'] |  -12.4 to 6.4). The difference in microbial load on intervention versus control hands was -0.04 (95% CI, -0.60 to 0.52) log10 CFU/mL, with an upper 95% CI limit below the 
+   got: [] unknown
+
+ 41721795 OR ['0.006', '0.003', '0.013'] | atment arms. Pelacarsen reduced the mean rates of LA (0.16 vs 0.93 in placebo, odds ratio 0.006, 95% confidence interval [CI] 0.003, 0.013; P < .0001) and substantially i 
+   got: [] cardiology
+abstracts 628 extractor values with interval 833 baseline values 1601
+extractor share of returned values that are a registry-confirmed triplet: 456 / 833 0.547
+baseline share of returned values that are a registry-confirmed triplet: 619 / 1601 0.387
+37739573 MD -0.9 -2.23 0.24 | difference -0.99 [95% CI -2.23 to 0.24
+38280392 MD 0.7 -1.42 2.98 | difference 0.78 [95% CI -1.42 to 2.98
+39152028 MD -1.3 -2.932 0.19 | difference -1.37 [95% CI -2.932 to 0.190
+39862879 MD -1.4 -2.38 -0.52 | difference -1.45 [95% CI -2.38 to -0.52
+40147459 MD 3.1 1.62 4.75 | difference 3.18 [95% CI 1.62 to 4.75
+40147459 MD -1.4 -2.42 -0.41 | difference -1.41 [95% CI -2.42 to -0.41
+40147459 MD -0.3 -1.35 0.62 | difference -0.37 [95% CI -1.35 to 0.62
+40147459 MD 3.9 2.01 5.83 | difference 3.92 [95% CI 2.01 to 5.83
+40209740 MD -5.3 -9.55 -1.1 | difference -5.33 [95% CI -9.55 to -1.10
+40252681 MD -16.0 -23.3 -8.9 | difference -16.1 [95% CI -23.3 to -8.9
+41173016 MD -0.7 -1.15 -0.28 | difference -0.72 [95% CI -1.15 to -0.28
+41319662 MD 0.0 -0.01 0.05 | difference 0.02 [95% CI -0.01 to 0.05
+41319662 MD -0.5 -4.21 3.17 | difference -0.52 [95% CI -4.21 to 3.17
+42456682 MD -9.0 -11.7 -6.5 | difference -9.1 [95% CI -11.7 to -6.5
+42716044 MD -0.4 -1.71 0.88 | difference -0.41 [95% CI -1.71 to 0.88
+untraceable 15 with the correct twin also returned 15

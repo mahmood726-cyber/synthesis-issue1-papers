@@ -1,0 +1,17 @@
+built 1 articles, 7 pages (0 without banner) in <home>\AppData\Local\Temp\tmpangch5uv\preview
+display faults: none
+Counts are manuscript/HTML/JATS (OWNER markers: HTML and JATS may be higher where a marker is also in a field).
+77-delay-approval: headings 24/24/24; tables 1/1/1; table cells 15/15/15; figures 1/1/1; legends 1/1/1; alt texts 1/1/1; references 8/8/8; refs cited 8/8/8; text pieces 61/61/61; OWNER markers 9/12/9  OK
+
+negative control (ISSN and article number removed): Style Checker found 4 errors
+77-delay-approval: DTD valid; Style Checker ran: 2 errors, 0 warnings; journal's own check: 1 must, 4 should
+    style error: contrib content check: <contrib> must have one of the following: [collab, collab-alternatives, name, name-alternatives, anonymous].
+    style error: name check: When string-name only contains given-names, it must specify @name-style="given-only".
+    journal must: The family name of [OWNER TO CONFIRM: authors] is not recorded, so the name is not split.
+    journal should: No author has an ORCID.
+    journal should: No date of receipt is recorded.
+    journal should: No date of acceptance is recorded.
+    journal should: The PDF does not say that it is PDF/A, which PubMed Central prefers.
+
+validate.py reported problems (exit 1)
+build exit 1

@@ -1,0 +1,16 @@
+{
+ "total": 3253,
+ "industry": 2758,
+ "not_industry": 495,
+ "industry_flag_not_true": 1371,
+ "industry_flag_missing": 1195,
+ "industry_flag_true": 1387,
+ "industry_flag_true_with_date": 1387,
+ "cat_NO_SPONSOR_MATCH": 92,
+ "cat_NOT_ELIGIBLE": 26,
+ "cat_NO_NAME_MATCH": 708,
+ "cat_AMBIGUOUS_PRODUCT": 173,
+ "cat_APPROVED_IN_WINDOW": 231,
+ "cat_CBER_OUT_OF_SCOPE": 38,
+ "cat_APPROVED_OUTSIDE_WINDOW": 119
+}

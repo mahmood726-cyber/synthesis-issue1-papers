@@ -1,0 +1,57 @@
+{
+ "delay_days": {
+  "median": 161.0,
+  "q1": 47.0,
+  "q3": 355.0,
+  "within_30": 361,
+  "n": 2115
+ },
+ "sponsor_by_form": {
+  "OTHER|combined": {
+   "k": 767,
+   "n": 3575
+  },
+  "OTHER|stand-alone": {
+   "k": 323,
+   "n": 682
+  },
+  "industry|combined": {
+   "k": 86,
+   "n": 485
+  },
+  "industry|stand-alone": {
+   "k": 774,
+   "n": 1549
+  },
+  "rest|combined": {
+   "k": 108,
+   "n": 435
+  },
+  "rest|stand-alone": {
+   "k": 57,
+   "n": 111
+  }
+ },
+ "code_A_subtype": {
+  "stated_earlier_version": 36,
+  "date_on_posted_pages": 9
+ },
+ "no_documented_sap_date_by_pcd": {
+  "p": 0.21654234313295304,
+  "lo": 0.19254332523398884,
+  "hi": 0.2374515809038797
+ },
+ "no_sap_date_stated_versions_only": {
+  "p": 0.23510311540149187,
+  "lo": 0.21212135471803872,
+  "hi": 0.25406816191849624
+ },
+ "unsure": [
+  27,
+  15
+ ],
+ "api_counts": {
+  "open_label_randomised_with_results_in_window": 6969,
+  "of_which_with_sap_flag": 6838
+ }
+}

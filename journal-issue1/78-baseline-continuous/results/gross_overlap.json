@@ -1,0 +1,11 @@
+{
+ "first_measures": 20414,
+ "second_measures": 20341,
+ "shared_measures": 20123,
+ "first_gross": 71,
+ "second_gross": 71,
+ "shared_gross": 70,
+ "union_gross": 72,
+ "first_only_gross_present_in_second_sample": 0,
+ "second_only_gross_present_in_first_sample": 0
+}

@@ -1,0 +1,8 @@
+Extraction re-run from data/raw on 23 December 2026 under the frozen Amendment 3 rules.
+Command: python -B code/extract.py (about 12 minutes). Raw pages: 98 of 98 match the SHA-256 values (of the decompressed pages) in data/manifest.json.
+Frozen rule files verified before and after the run with results/frozen_rules_amendment_3.sha256 (code/rules.py and code/extract.py: OK).
+Outputs compared by SHA-256 with the files present before the run:
+b95d9403b5399030ca4d0b433dbbd29f77693cf72fcb4722d78a65c70eb5ddc1  data/rows.json      identical
+646320a14f72c228bcd6d25ff3356b3ac9e9e5fccb95cf8cc56f472e763d868f  results/table.csv   identical
+a78692b91ca3893e3be3bf204deb1998976d3a4f47751bd701f1bdcbfef34e0c  results/counts.json identical
+(results/rerun_check.txt records the earlier re-run under Amendment 2 rules, 17 December 2026.)

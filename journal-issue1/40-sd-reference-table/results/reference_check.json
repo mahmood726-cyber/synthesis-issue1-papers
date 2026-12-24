@@ -1,0 +1,171 @@
+[
+ {
+  "doi": "10.1136/bmj.b1732",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Reporting of sample size calculation in randomised controlled trials: review",
+  "crossref_year": "2009",
+  "crossref_volume": "338"
+ },
+ {
+  "doi": "10.1016/S0895-4356(03)00141-0",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Underpowering in randomized trials reporting a sample size calculation",
+  "crossref_year": "2003",
+  "crossref_volume": "56"
+ },
+ {
+  "doi": "10.1002/sim.4780141709",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "On the use of a pilot sample for sample size determination",
+  "crossref_year": "1995",
+  "crossref_volume": "14"
+ },
+ {
+  "doi": "10.1016/j.jclinepi.2011.07.011",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "The size of a pilot study for a clinical trial should be calculated in relation to considerations of precision and efficiency",
+  "crossref_year": "2012",
+  "crossref_volume": "65"
+ },
+ {
+  "doi": "10.1186/1745-6215-15-264",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Sample size requirements to estimate key design parameters from external pilot randomised controlled trials: a simulation study",
+  "crossref_year": "2014",
+  "crossref_volume": "15"
+ },
+ {
+  "doi": "10.1177/1740774513490250",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Caution regarding the choice of standard deviations to guide sample size calculations in clinical trials",
+  "crossref_year": "2013",
+  "crossref_volume": "10"
+ },
+ {
+  "doi": "10.1002/pst.197",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Sample size calculations for clinical studies allowing for uncertainty about the variance",
+  "crossref_year": "2006",
+  "crossref_volume": "5"
+ },
+ {
+  "doi": "10.1016/j.jclinepi.2005.06.006",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Imputing missing standard deviations in meta-analyses can provide accurate results",
+  "crossref_year": "2006",
+  "crossref_volume": "59"
+ },
+ {
+  "doi": "10.1056/NEJMsa1012065",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "The ClinicalTrials.gov Results Database \u2014 Update and Key Issues",
+  "crossref_year": "2011",
+  "crossref_volume": "364"
+ },
+ {
+  "doi": "10.1136/bmj.k1452",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "How to avoid common problems when using ClinicalTrials.gov in research: 10 issues to consider",
+  "crossref_year": "2018",
+  "crossref_volume": null
+ },
+ {
+  "doi": "10.1016/j.jclinepi.2018.08.023",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "Automatic extraction of quantitative data from ClinicalTrials.gov to conduct meta-analyses",
+  "crossref_year": "2019",
+  "crossref_volume": "105"
+ },
+ {
+  "doi": "10.1016/S0140-6736(07)61602-X",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies",
+  "crossref_year": "2007",
+  "crossref_volume": "370"
+ },
+ {
+  "doi": "10.1136/bmj.k3750",
+  "ok": true,
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "crossref_title": "DELTA<sup>2</sup> guidance on choosing the target difference and undertaking and reporting the sample size calculation for a randomised controlled trial",
+  "crossref_year": "2018",
+  "crossref_volume": null
+ }
+]

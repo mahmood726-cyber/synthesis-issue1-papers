@@ -1,0 +1,36 @@
+{
+ "groups_run_py": 236,
+ "groups_second": 236,
+ "groups_differing": [],
+ "k_run_py": 15,
+ "k_second": 15,
+ "n_run_py": 236,
+ "n_second": 236,
+ "wilson_run_py": [
+  0.03889259569913299,
+  0.10220669125106045
+ ],
+ "wilson_second": [
+  0.038892595699133,
+  0.10220669125106047
+ ],
+ "label_level_run_py": {
+  "lacking": 36,
+  "generic_labels": 1832
+ },
+ "label_level_second": {
+  "lacking": 36,
+  "generic_labels": 1832
+ },
+ "bootstrap_run_py": [
+  0.03292181069958848,
+  0.09913793103448276
+ ],
+ "bootstrap_second_numpy_rng": [
+  0.032520325203252036,
+  0.1
+ ],
+ "direction_B_run_py_after_xml": 16,
+ "direction_B_second_before_xml": 19,
+ "same_all_windows": true
+}

@@ -1,0 +1,60 @@
+{
+ "body_ratio": 0.9251153656163494,
+ "body_ratio_over_synthetic_null_ratio": 0.8898840746691684,
+ "body_ratio_over_synthetic_null_ratio_interval": [
+  0.8312795933780117,
+  0.9526201204240323
+ ],
+ "max_tail_in_one_trial": 5,
+ "measures": 20414,
+ "p_ge_0.95": {
+  "E": 1020.0435216101055,
+  "O": 1223
+ },
+ "p_ge_0.99": {
+  "E": null,
+  "O": 647
+ },
+ "pilot_six_seed_pooled_null_ratio": 1.029605933577636,
+ "synthetic_null_body_ratio": 1.0395908770030287,
+ "tail_arm_ratio_gt_1.5": {
+  "E": 0.24735415369419295,
+  "O": 8.0,
+  "delta": 0.0031591873864326844,
+  "dispersion": 1.0,
+  "hi": 0.00632267117624251,
+  "lo": 0.001306633261228325,
+  "measures": 2454,
+  "tables": 2454
+ },
+ "tail_arm_ratio_le_1.5": {
+  "E": 1.8114364335470978,
+  "O": 63.0,
+  "delta": 0.003406935610604282,
+  "dispersion": 1.7924155901565373,
+  "hi": 0.0047192365655337335,
+  "lo": 0.0023194071326468903,
+  "measures": 17960,
+  "tables": 17960
+ },
+ "tail_measures": 71,
+ "tail_p_below": {
+  "1e-06": 37,
+  "1e-08": 27,
+  "1e-12": 18
+ },
+ "tail_remaining_if_n_overstated_by_fraction": {
+  "0.1": 61,
+  "0.2": 55,
+  "0.3": 44,
+  "0.5": 32
+ },
+ "tail_trials": 57,
+ "tail_trials_by_number_of_tail_measures": {
+  "1": 50,
+  "2": 3,
+  "3": 2,
+  "4": 1,
+  "5": 1
+ }
+}

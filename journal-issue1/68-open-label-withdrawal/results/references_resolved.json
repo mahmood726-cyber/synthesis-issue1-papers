@@ -1,0 +1,138 @@
+{
+ "10.6004/jnccn.2021.7015": {
+  "title": "Quantifying Withdrawal of Consent, Loss to Follow-Up, Early Drug Discontinuation, and Censoring in Oncology Trials",
+  "journal": "Journal of the National Comprehensive Cancer Network",
+  "year": 2021,
+  "volume": "19",
+  "issue": "12",
+  "page": "1433-1440",
+  "authors": [
+   "Wilson BE",
+   "Nadler MB",
+   "Desnoyers A",
+   "Amir E"
+  ],
+  "pmid": "34479210",
+  "europepmc_authors": "Wilson BE, Nadler MB, Desnoyers A, Amir E.",
+  "europepmc_pages": "1433-1440"
+ },
+ "10.1093/jnci/djag351": {
+  "title": "Two-to-one randomization is associated with increased control-arm patient withdrawal",
+  "journal": "JNCI: Journal of the National Cancer Institute",
+  "year": 2026,
+  "volume": "118",
+  "issue": "12",
+  "page": "2492-2494",
+  "authors": [
+   "Freidlin B",
+   "Korn EL"
+  ],
+  "pmid": "42813972",
+  "europepmc_authors": "Freidlin B, Korn EL.",
+  "europepmc_pages": "2492-2494"
+ },
+ "10.1093/ije/dyu115": {
+  "title": "Bias due to lack of patient blinding in clinical trials. A systematic review of trials randomizing patients to blind and nonblind sub-studies",
+  "journal": "International Journal of Epidemiology",
+  "year": 2014,
+  "volume": "43",
+  "issue": "4",
+  "page": "1272-1283",
+  "authors": [
+   "Hr\u00f3bjartsson A",
+   "Emanuelsson F",
+   "Skou Thomsen AS",
+   "Hilden J",
+   "Brorson S"
+  ],
+  "pmid": "24881045",
+  "europepmc_authors": "Hr\u00f3bjartsson A, Emanuelsson F, Skou Thomsen AS, Hilden J, Brorson S.",
+  "europepmc_pages": "1272-1283"
+ },
+ "10.1002/jrsm.1708": {
+  "title": "Impact of trial attrition rates on treatment effect estimates in chronic inflammatory diseases: A meta\u2010epidemiological study",
+  "journal": "Research Synthesis Methods",
+  "year": 2024,
+  "volume": "15",
+  "issue": "4",
+  "page": "561-575",
+  "authors": [
+   "Overgaard SH",
+   "Moos CM",
+   "Ioannidis JPA",
+   "Luta G",
+   "Berg JI",
+   "Nielsen SM",
+   "Andersen V",
+   "Christensen R"
+  ],
+  "pmid": "38351627",
+  "europepmc_authors": "Overgaard SH, Moos CM, Ioannidis JPA, Luta G, Berg JI, Nielsen SM, Andersen V, Christensen R.",
+  "europepmc_pages": "561-575"
+ },
+ "10.1016/j.jclinepi.2013.03.019": {
+  "title": "No differential attrition was found in randomized controlled trials published in general medical journals: a meta-analysis",
+  "journal": "Journal of Clinical Epidemiology",
+  "year": 2013,
+  "volume": "66",
+  "issue": "9",
+  "page": "948-954",
+  "authors": [
+   "Crutzen R",
+   "Viechtbauer W",
+   "Kotz D",
+   "Spigt M"
+  ],
+  "pmid": "23790724",
+  "europepmc_authors": "Crutzen R, Viechtbauer W, Kotz D, Spigt M.",
+  "europepmc_pages": "948-954"
+ },
+ "10.1056/NEJMsr1203730": {
+  "title": "The Prevention and Treatment of Missing Data in Clinical Trials",
+  "journal": "New England Journal of Medicine",
+  "year": 2012,
+  "volume": "367",
+  "issue": "14",
+  "page": "1355-1360",
+  "authors": [
+   "Little RJ",
+   "D'Agostino R",
+   "Cohen ML",
+   "Dickersin K",
+   "Emerson SS",
+   "Farrar JT",
+   "Frangakis C",
+   "Hogan JW",
+   "Molenberghs G",
+   "Murphy SA",
+   "Neaton JD",
+   "Rotnitzky A",
+   "Scharfstein D",
+   "Shih WJ",
+   "Siegel JP",
+   "Stern H"
+  ],
+  "pmid": "23034025",
+  "europepmc_authors": "Little RJ, D'Agostino R, Cohen ML, Dickersin K, Emerson SS, Farrar JT, Frangakis C, Hogan JW, Molenberghs G, Murphy SA, Neaton JD, Rotnitzky A, Scharfstein D, Shih WJ, Siegel JP, Stern H.",
+  "europepmc_pages": "1355-1360"
+ },
+ "10.1016/S0140-6736(07)61602-X": {
+  "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies",
+  "journal": "The Lancet",
+  "year": 2007,
+  "volume": "370",
+  "issue": "9596",
+  "page": "1453-1457",
+  "authors": [
+   "von Elm E",
+   "Altman DG",
+   "Egger M",
+   "Pocock SJ",
+   "G\u00f8tzsche PC",
+   "Vandenbroucke JP"
+  ],
+  "pmid": "18064739",
+  "europepmc_authors": "von Elm E, Altman DG, Egger M, Pocock SJ, G\u00f8tzsche PC, Vandenbroucke JP, STROBE Initiative.",
+  "europepmc_pages": "1453-1457"
+ }
+}

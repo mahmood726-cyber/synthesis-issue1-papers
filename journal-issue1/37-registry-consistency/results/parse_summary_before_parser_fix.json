@@ -1,0 +1,363 @@
+{
+ "fields": {
+  "adverseEvents.deathsNumAffected": {
+   "present": 91197,
+   "unreadable": 0
+  },
+  "adverseEvents.deathsNumAtRisk": {
+   "present": 91197,
+   "unreadable": 0
+  },
+  "adverseEvents.otherNumAffected": {
+   "present": 143083,
+   "unreadable": 0
+  },
+  "adverseEvents.otherNumAtRisk": {
+   "present": 142395,
+   "unreadable": 0
+  },
+  "adverseEvents.seriousNumAffected": {
+   "present": 143083,
+   "unreadable": 0
+  },
+  "adverseEvents.seriousNumAtRisk": {
+   "present": 142427,
+   "unreadable": 0
+  },
+  "analysis.ciLowerLimit": {
+   "present": 41291,
+   "unreadable": 8
+  },
+  "analysis.ciPctValue": {
+   "present": 44902,
+   "unreadable": 0
+  },
+  "analysis.ciUpperLimit": {
+   "present": 41325,
+   "unreadable": 5
+  },
+  "analysis.pValue": {
+   "present": 50198,
+   "unreadable": 7
+  },
+  "analysis.paramValue": {
+   "present": 46113,
+   "unreadable": 2
+  },
+  "baseline.categoryValue": {
+   "present": 1605670,
+   "unreadable": 1532
+  },
+  "baseline.classDenom": {
+   "present": 131325,
+   "unreadable": 0
+  },
+  "baseline.denom": {
+   "present": 174446,
+   "unreadable": 70
+  },
+  "baseline.measureDenom": {
+   "present": 3162,
+   "unreadable": 125
+  },
+  "flow.numSubjects": {
+   "present": 612074,
+   "unreadable": 318
+  },
+  "outcome.categoryValue": {
+   "present": 284633,
+   "unreadable": 219
+  },
+  "outcome.classDenom": {
+   "present": 88580,
+   "unreadable": 0
+  },
+  "outcome.denom": {
+   "present": 302392,
+   "unreadable": 135
+  }
+ },
+ "n_records": 48769,
+ "unreadable_most_common": {
+  "analysis.ciLowerLimit": [
+   [
+    "- 0.8077",
+    1
+   ],
+   [
+    "- 0.6",
+    1
+   ],
+   [
+    "- 4.84",
+    1
+   ],
+   [
+    "- 2.10",
+    1
+   ],
+   [
+    "- 0.74",
+    1
+   ],
+   [
+    "- 0.36",
+    1
+   ],
+   [
+    "- 1.92",
+    1
+   ],
+   [
+    "-0. 54",
+    1
+   ]
+  ],
+  "analysis.ciUpperLimit": [
+   [
+    "- 0.0112",
+    1
+   ],
+   [
+    "- 0.0180",
+    1
+   ],
+   [
+    "- 0.0160",
+    1
+   ],
+   [
+    "- 0.0278",
+    1
+   ],
+   [
+    "- 0.43",
+    1
+   ]
+  ],
+  "analysis.pValue": [
+   [
+    "< 0 .0125",
+    2
+   ],
+   [
+    "p<0.20",
+    1
+   ],
+   [
+    "p=0.001",
+    1
+   ],
+   [
+    "p<0.001",
+    1
+   ],
+   [
+    "0. 9818",
+    1
+   ],
+   [
+    "0. 1071",
+    1
+   ]
+  ],
+  "analysis.paramValue": [
+   [
+    "- 0.34",
+    1
+   ],
+   [
+    "- 1.18",
+    1
+   ]
+  ],
+  "baseline.categoryValue": [
+   [
+    "NA",
+    1164
+   ],
+   [
+    "0.0",
+    90
+   ],
+   [
+    "4.0",
+    8
+   ],
+   [
+    "29.0",
+    7
+   ],
+   [
+    "1.0",
+    7
+   ],
+   [
+    "39.0",
+    5
+   ],
+   [
+    "16.0",
+    5
+   ],
+   [
+    "18.0",
+    5
+   ],
+   [
+    "25.0",
+    5
+   ],
+   [
+    "53.0",
+    5
+   ],
+   [
+    "19.0",
+    5
+   ],
+   [
+    "6.0",
+    5
+   ],
+   [
+    "26.0",
+    4
+   ],
+   [
+    "11.0",
+    4
+   ],
+   [
+    "30.0",
+    4
+   ],
+   [
+    "28.0",
+    4
+   ],
+   [
+    "27.0",
+    4
+   ],
+   [
+    "50.0",
+    4
+   ],
+   [
+    "8.0",
+    4
+   ],
+   [
+    "24.0",
+    4
+   ],
+   [
+    "13.0",
+    4
+   ],
+   [
+    "251.0",
+    4
+   ],
+   [
+    "76.0",
+    3
+   ],
+   [
+    "61.0",
+    3
+   ],
+   [
+    "48.0",
+    3
+   ],
+   [
+    "52.0",
+    3
+   ],
+   [
+    "9.0",
+    3
+   ],
+   [
+    "20.0",
+    3
+   ],
+   [
+    "31.0",
+    3
+   ],
+   [
+    "21.0",
+    3
+   ]
+  ],
+  "baseline.denom": [
+   [
+    "NA",
+    67
+   ],
+   [
+    "7.0",
+    1
+   ],
+   [
+    "11.0",
+    1
+   ],
+   [
+    "10.0",
+    1
+   ]
+  ],
+  "baseline.measureDenom": [
+   [
+    "NA",
+    125
+   ]
+  ],
+  "flow.numSubjects": [
+   [
+    "NA",
+    318
+   ]
+  ],
+  "outcome.categoryValue": [
+   [
+    "NA",
+    216
+   ],
+   [
+    "0.00",
+    1
+   ],
+   [
+    "0.0",
+    1
+   ],
+   [
+    "332.0",
+    1
+   ]
+  ],
+  "outcome.denom": [
+   [
+    "NA",
+    132
+   ],
+   [
+    "53.",
+    1
+   ],
+   [
+    "29.0",
+    1
+   ],
+   [
+    "36.0",
+    1
+   ]
+  ]
+ }
+}

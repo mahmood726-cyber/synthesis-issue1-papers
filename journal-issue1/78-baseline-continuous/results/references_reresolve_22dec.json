@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-22",
+ "method": "code/resolve_references.py (PubMed esummary, fails closed on title word/first author) re-run; each DOI then looked up at api.crossref.org",
+ "items": [
+  {
+   "key": "senn1994",
+   "pmid": "7997705",
+   "doi": "10.1002/sim.4780131703",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "Testing for baseline balance in clinical trials"
+  },
+  {
+   "key": "roberts1999",
+   "pmid": "10406763",
+   "doi": "10.1136/bmj.319.7203.185",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "Understanding controlled trials: Baseline imbalance in randomised controlled trials"
+  },
+  {
+   "key": "consort",
+   "pmid": "20332509",
+   "doi": "10.1136/bmj.c332",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "CONSORT 2010 Statement: updated guidelines for reporting parallel group randomised trials"
+  },
+  {
+   "key": "carlisle2017",
+   "pmid": "28580651",
+   "doi": "10.1111/anae.13938",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "Data fabrication and other reasons for non\u2010random sampling in 5087 randomised, controlled trials in anaesthetic and general medical journals"
+  },
+  {
+   "key": "carlisle2012",
+   "pmid": "22404311",
+   "doi": "10.1111/j.1365-2044.2012.07128.x",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "The analysis of 168 randomised controlled trials to test data integrity"
+  },
+  {
+   "key": "klang2026",
+   "pmid": "42995542",
+   "doi": "10.1186/s12874-026-03082-x",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "Distribution of combined p-values for baseline variables in a consecutive sample of randomized controlled trials"
+  },
+  {
+   "key": "bolland2023",
+   "pmid": "36584733",
+   "doi": "10.1016/j.jclinepi.2022.12.018",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "Distributions of baseline categorical variables were different from the expected distributions in randomized trials with integrity concerns"
+  },
+  {
+   "key": "bolland2025",
+   "pmid": "39829675",
+   "doi": "10.1098/rsos.240170",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "Accuracy and distribution of baseline categorical variables and\n                    <i>p</i>\n                    -values in spine randomized controlled trials"
+  },
+  {
+   "key": "barnett",
+   "pmid": "37360941",
+   "doi": "10.12688/f1000research.123002.2",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "Automated detection of over- and under-dispersion in baseline tables in randomised controlled trials"
+  },
+  {
+   "key": "sherry2023",
+   "pmid": "37827064",
+   "doi": "10.1016/j.ejca.2023.113357",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "Prevalence and implications of significance testing for baseline covariate imbalance in randomised cancer clinical trials: The Table 1 Fallacy"
+  },
+  {
+   "key": "zarin2011",
+   "pmid": "21366476",
+   "doi": "10.1056/NEJMsa1012065",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "The ClinicalTrials.gov Results Database \u2014 Update and Key Issues"
+  },
+  {
+   "key": "tse2018",
+   "pmid": "29802130",
+   "doi": "10.1136/bmj.k1452",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "How to avoid common problems when using ClinicalTrials.gov in research: 10 issues to consider"
+  },
+  {
+   "key": "strobe",
+   "pmid": "17941714",
+   "doi": "10.1371/journal.pmed.0040296",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies"
+  },
+  {
+   "key": "almarzouki2005",
+   "pmid": "16052019",
+   "doi": "10.1136/bmj.331.7511.267",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "Are these data real? Statistical methods for the detection of data fabrication in clinical trials"
+  },
+  {
+   "key": "carlisle2021",
+   "pmid": "33040331",
+   "doi": "10.1111/anae.15263",
+   "pubmed_record_identical_to_stored": true,
+   "crossref_status": 200,
+   "crossref_title": "False individual patient data and zombie randomised controlled trials submitted to\n                    <i>Anaesthesia</i>"
+  }
+ ]
+}

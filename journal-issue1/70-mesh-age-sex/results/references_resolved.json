@@ -1,0 +1,79 @@
+[
+ {
+  "pmid": "17213044",
+  "doi": "10.2196/jmir.8.4.e25",
+  "year": "2006",
+  "title": "Age-specific search strategies for Medline",
+  "text": "Kastner M, Wilczynski NL, Walker-Dilks C, McKibbon KA, Haynes B. Age-specific search strategies for Medline. J Med Internet Res. 2006;8(4):e25. PMID: 17213044. doi:10.2196/jmir.8.4.e25"
+ },
+ {
+  "pmid": "41229662",
+  "doi": "10.5195/jmla.2025.2034",
+  "year": "2025",
+  "title": "Developing and validating infant hedges for PubMed and Ovid MEDLINE: a Medical Library Association Pediatric Librarians Caucus initiative",
+  "text": "Kysh L, Baker Z, Bogucka R, Brennan EA, Hinrichs RJ, Willis C. Developing and validating infant hedges for PubMed and Ovid MEDLINE: a Medical Library Association Pediatric Librarians Caucus initiative. J Med Libr Assoc. 2025;113(4):281-289. PMID: 41229662. doi:10.5195/jmla.2025.2034"
+ },
+ {
+  "pmid": "6344946",
+  "doi": null,
+  "year": "1983",
+  "title": "Indexing consistency in MEDLINE",
+  "text": "Funk ME, Reid CA. Indexing consistency in MEDLINE. Bull Med Libr Assoc. 1983;71(2):176-83. PMID: 6344946."
+ },
+ {
+  "pmid": "42453322",
+  "doi": "10.5195/jmla.2026.2406",
+  "year": "2026",
+  "title": "Automated indexing in MEDLINE and the Medical Text Indexer (MTI), 2000-2025: a scoping review",
+  "text": "Giustini D, Amar-Zifkin A, Chen E, Kung JY. Automated indexing in MEDLINE and the Medical Text Indexer (MTI), 2000-2025: a scoping review. J Med Libr Assoc. 2026;114(3):191-207. PMID: 42453322. doi:10.5195/jmla.2026.2406"
+ },
+ {
+  "pmid": "37483360",
+  "doi": "10.5195/jmla.2023.1588",
+  "year": "2023",
+  "title": "Automated indexing using NLM's Medical Text Indexer (MTI) compared to human indexing in Medline: a pilot study",
+  "text": "Chen E, Bullard J, Giustini D. Automated indexing using NLM's Medical Text Indexer (MTI) compared to human indexing in Medline: a pilot study. J Med Libr Assoc. 2023;111(3):684-694. PMID: 37483360. doi:10.5195/jmla.2023.1588"
+ },
+ {
+  "pmid": "39975491",
+  "doi": "10.5195/jmla.2025.1936",
+  "year": "2025",
+  "title": "Algorithmic indexing in MEDLINE frequently overlooks important concepts and may compromise literature search results",
+  "text": "Amar-Zifkin A, Ekmekjian T, Paquet V, Landry T. Algorithmic indexing in MEDLINE frequently overlooks important concepts and may compromise literature search results. J Med Libr Assoc. 2025;113(1):39-48. PMID: 39975491. doi:10.5195/jmla.2025.1936"
+ },
+ {
+  "pmid": "39975499",
+  "doi": "10.5195/jmla.2025.1972",
+  "year": "2025",
+  "title": "Filtering failure: the impact of automated indexing in Medline on retrieval of human studies for knowledge synthesis",
+  "text": "Askin N, Ostapyk T, Epp C. Filtering failure: the impact of automated indexing in Medline on retrieval of human studies for knowledge synthesis. J Med Libr Assoc. 2025;113(1):58-64. PMID: 39975499. doi:10.5195/jmla.2025.1972"
+ },
+ {
+  "pmid": "17941714",
+  "doi": "10.1371/journal.pmed.0040296",
+  "year": "2007",
+  "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies",
+  "text": "von Elm E, Altman DG, Egger M, Pocock SJ, Gøtzsche PC, Vandenbroucke JP. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies. PLoS Med. 2007;4(10):e296. PMID: 17941714. doi:10.1371/journal.pmed.0040296"
+ },
+ {
+  "pmid": null,
+  "doi": "10.1080/01621459.1927.10502953",
+  "year": "1927",
+  "title": "Probable Inference, the Law of Succession, and Statistical Inference",
+  "text": "Wilson EB. Probable Inference, the Law of Succession, and Statistical Inference. Journal of the American Statistical Association. 1927;22(158):209-212. doi:10.1080/01621459.1927.10502953"
+ },
+ {
+  "pmid": "4005387",
+  "doi": null,
+  "year": "1985",
+  "title": "Estimation of a common effect parameter from sparse follow-up data",
+  "text": "Greenland S, Robins JM. Estimation of a common effect parameter from sparse follow-up data. Biometrics. 1985;41(1):55-68. PMID: 4005387."
+ },
+ {
+  "pmid": "41171215",
+  "doi": "10.1093/biomtc/ujaf142",
+  "year": "2025",
+  "title": "Clarifying the role of the Mantel-Haenszel risk difference estimator in randomized clinical trials",
+  "text": "Qiu X, Qian Y, Yi J, Wang J, Du Y, Yi Y, et al. Clarifying the role of the Mantel-Haenszel risk difference estimator in randomized clinical trials. Biometrics. 2025;81(4). PMID: 41171215. doi:10.1093/biomtc/ujaf142"
+ }
+]

@@ -1,0 +1,26 @@
+{
+ "source": "code/build.py (frozen) re-run on split=main",
+ "trials_candidate": 23163,
+ "measures_written": 20975,
+ "dropped_by_reason": {
+  "n_inconsistent_with_total_mean": 2479,
+  "rounding_dominates": 3393,
+  "sd_coarsely_rounded": 1874,
+  "cv_gt_1_skewed": 1227,
+  "stratified_on_this_variable": 641,
+  "crossover_text": 173,
+  "unparseable_number": 299,
+  "population_defined_group": 264,
+  "n_below_10": 2699,
+  "dispersion_not_sd_or_se": 23,
+  "cluster_text": 327,
+  "not_exactly_one_value_per_arm": 218,
+  "duplicate_measure_in_trial": 8,
+  "sd_not_positive": 43
+ },
+ "n_inconsistent_with_total_mean": 2479,
+ "n_verified_by_total_row": 20958,
+ "rebuild_sha256": "4a39aba52d336e5563a35c36c0cec9c76ff5cee03794d92be7b6eb8e78a91f58",
+ "committed_measures_main_sha256": "4a39aba52d336e5563a35c36c0cec9c76ff5cee03794d92be7b6eb8e78a91f58",
+ "rebuild_identical_to_committed": true
+}

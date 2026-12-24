@@ -1,0 +1,128 @@
+{
+ "by_period_method": {
+  "2005-2018": {
+   "Automated": {
+    "k": 0,
+    "lower": 0.0,
+    "n": 1,
+    "p": 0.0,
+    "upper": 0.7934506856227626
+   },
+   "Curated": {
+    "k": 4,
+    "lower": 0.004752386154246238,
+    "n": 328,
+    "p": 0.012195121951219513,
+    "upper": 0.030931698838558994
+   },
+   "Manual": {
+    "k": 56,
+    "lower": 0.010161308539074258,
+    "n": 4250,
+    "p": 0.013176470588235295,
+    "upper": 0.01707089086047958
+   }
+  },
+  "2019-2022": {
+   "Automated": {
+    "k": 73,
+    "lower": 0.05183106065792821,
+    "n": 1127,
+    "p": 0.064773735581189,
+    "upper": 0.08067333034393455
+   },
+   "Curated": {
+    "k": 27,
+    "lower": 0.03592704937037569,
+    "n": 520,
+    "p": 0.051923076923076926,
+    "upper": 0.07449082200412485
+   },
+   "Manual": {
+    "k": 16,
+    "lower": 0.006918144306873315,
+    "n": 1426,
+    "p": 0.011220196353436185,
+    "upper": 0.01814859200825317
+   }
+  },
+  "2023-2026": {
+   "Automated": {
+    "k": 33,
+    "lower": 0.029118574990993656,
+    "n": 811,
+    "p": 0.040690505548705305,
+    "upper": 0.056593139925641106
+   },
+   "Curated": {
+    "k": 18,
+    "lower": 0.004599744844421775,
+    "n": 2478,
+    "p": 0.007263922518159807,
+    "upper": 0.011453439648525549
+   },
+   "Manual": {
+    "k": 1,
+    "lower": 0.02567962434474355,
+    "n": 7,
+    "p": 0.14285714285714285,
+    "upper": 0.5131278292743189
+   }
+  }
+ },
+ "flagged_reports_stating_group": {
+  "Automated": {
+   "all_reports": 1939,
+   "flagged": 106,
+   "flagged_and_stated_per_all": [
+    0.01701908200103146,
+    0.012143953518995328,
+    0.023804146365123856
+   ],
+   "group_stated_in_title_or_abstract": 33,
+   "texts_found": 106
+  },
+  "Curated": {
+   "all_reports": 3326,
+   "flagged": 49,
+   "flagged_and_stated_per_all": [
+    0.0039085989176187615,
+    0.0022856773431236344,
+    0.006676148374327448
+   ],
+   "group_stated_in_title_or_abstract": 13,
+   "texts_found": 49
+  },
+  "Manual": {
+   "all_reports": 5683,
+   "flagged": 73,
+   "flagged_and_stated_per_all": [
+    0.007390462783740982,
+    0.005472423388200011,
+    0.009974017216266956
+   ],
+   "group_stated_in_title_or_abstract": 42,
+   "texts_found": 73
+  }
+ },
+ "no_completion_date_rule_skipped": {
+  "added_trials": 392,
+  "coprimary": {
+   "difference": 0.04800212119724215,
+   "lower": 0.026709752987380864,
+   "strata": 18,
+   "upper": 0.06929448940710344
+  },
+  "primary": {
+   "k": 106,
+   "lower": 0.045283839121396725,
+   "n": 1944,
+   "p": 0.05452674897119342,
+   "upper": 0.06552674961685392
+  },
+  "selected_reports": 11340,
+  "trials_without_completion_date_in_main": 480,
+  "verdict": "intermediate"
+ },
+ "note": "keyword proxy on title and abstract; not a reading of the paper; no text stored"
+}

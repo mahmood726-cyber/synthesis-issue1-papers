@@ -1,0 +1,124 @@
+{
+ "checked_on": "2026-12-23",
+ "references": 13,
+ "resolved_and_agree": 13,
+ "rows": [
+  {
+   "ref": 1,
+   "doi": "10.1097/EDE.0000000000001401",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "Detecting Heterogeneity of Intervention Effects Using Analysis and Meta-analysis of Differences in Variance Between Trial Arms",
+   "registered_year": 2021,
+   "registered_first_author": "Mills"
+  },
+  {
+   "ref": 2,
+   "doi": "10.1002/sim.70859",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "Alternatives to Mean‐Difference‐Based Inference When Arm‐Level Variances Differ Within Studies",
+   "registered_year": 2026,
+   "registered_first_author": "Kulinskaya"
+  },
+  {
+   "ref": 3,
+   "doi": "10.1001/jamapsychiatry.2019.1530",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "Evaluation of Differences in Individual Treatment Response in Schizophrenia Spectrum Disorders",
+   "registered_year": 2019,
+   "registered_first_author": "Winkelbeiner"
+  },
+  {
+   "ref": 4,
+   "doi": "10.1038/s41380-019-0502-5",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "The efficacy and heterogeneity of antipsychotic response in schizophrenia: A meta-analysis",
+   "registered_year": 2021,
+   "registered_first_author": "McCutcheon"
+  },
+  {
+   "ref": 5,
+   "doi": "10.1371/journal.pone.0237950",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "Individual response to antidepressants for depression in adults-a meta-analysis and simulation study",
+   "registered_year": 2020,
+   "registered_first_author": "Munkholm"
+  },
+  {
+   "ref": 6,
+   "doi": "10.12688/f1000research.13490.5",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "Does evidence support the high expectations placed in precision medicine? A bibliographic review",
+   "registered_year": 2019,
+   "registered_first_author": "Cortés"
+  },
+  {
+   "ref": 7,
+   "doi": "10.1056/NEJMsa1012065",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "The ClinicalTrials.gov Results Database — Update and Key Issues",
+   "registered_year": 2011,
+   "registered_first_author": "Zarin"
+  },
+  {
+   "ref": 8,
+   "doi": "10.1111/2041-210X.12309",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "Meta‐analysis of variation: ecological and evolutionary applications and beyond",
+   "registered_year": 2015,
+   "registered_first_author": "Nakagawa"
+  },
+  {
+   "ref": 9,
+   "doi": "10.1037/met0000011",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "Small sample adjustments for robust variance estimation with meta-regression.",
+   "registered_year": 2015,
+   "registered_first_author": "Tipton"
+  },
+  {
+   "ref": 10,
+   "doi": "10.1080/07350015.2016.1247004",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "Small-Sample Methods for Cluster-Robust Variance Estimation and Hypothesis Testing in Fixed Effects Models",
+   "registered_year": 2018,
+   "registered_first_author": "Pustejovsky"
+  },
+  {
+   "ref": 11,
+   "doi": "10.18637/jss.v036.i03",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "Conducting Meta-Analyses in\n                    <i>R</i>\n                    with the\n                    <b>metafor</b>\n                    Package",
+   "registered_year": 2010,
+   "registered_first_author": "Viechtbauer"
+  },
+  {
+   "ref": 12,
+   "doi": "10.1136/ebmed-2017-110713",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "Guidelines for reporting meta-epidemiological methodology research",
+   "registered_year": 2017,
+   "registered_first_author": "Murad"
+  },
+  {
+   "ref": 13,
+   "doi": "10.1007/s00125-023-05951-2",
+   "status": "RESOLVED, details agree",
+   "problems": [],
+   "registered_title": "How amenable is type 2 diabetes treatment for precision diabetology? A meta-regression of glycaemic control data from 174 randomised trials",
+   "registered_year": 2023,
+   "registered_first_author": "Kuss"
+  }
+ ]
+}

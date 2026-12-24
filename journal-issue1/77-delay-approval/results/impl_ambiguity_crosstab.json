@@ -1,0 +1,18 @@
+{
+ "both_ambiguous": 136,
+ "first_ambiguous_second_other": {
+  "CBER_OUT_OF_SCOPE": 6,
+  "NOT_ELIGIBLE": 23,
+  "NO_NAME_MATCH": 7,
+  "NO_SPONSOR_MATCH": 1
+ },
+ "first_ambiguous_total": 173,
+ "second_ambiguous_first_other": {
+  "APPROVED_IN_WINDOW": 56,
+  "APPROVED_OUTSIDE_WINDOW": 25,
+  "CBER_OUT_OF_SCOPE": 1,
+  "NO_NAME_MATCH": 91,
+  "NO_SPONSOR_MATCH": 13
+ },
+ "second_ambiguous_total": 322
+}

@@ -1,0 +1,635 @@
+{
+ "sample": "test",
+ "as_of": "20261216",
+ "summary": {
+  "n": 33,
+  "direction_B_candidates": 3,
+  "stable_0": {
+   "k": 2,
+   "n": 33,
+   "wilson": [
+    0.016780883087191875,
+    0.1960624480864781
+   ],
+   "bootstrap_numpy": [
+    0.0,
+    0.14634146341463414
+   ]
+  },
+  "stable_182": {
+   "k": 2,
+   "n": 33,
+   "wilson": [
+    0.016780883087191875,
+    0.1960624480864781
+   ],
+   "bootstrap_numpy": [
+    0.0,
+    0.14285714285714285
+   ]
+  },
+  "stable_365": {
+   "k": 2,
+   "n": 33,
+   "wilson": [
+    0.016780883087191875,
+    0.1960624480864781
+   ],
+   "bootstrap_numpy": [
+    0.0,
+    0.14285714285714285
+   ]
+  },
+  "stable_730": {
+   "k": 2,
+   "n": 33,
+   "wilson": [
+    0.016780883087191875,
+    0.1960624480864781
+   ],
+   "bootstrap_numpy": [
+    0.0,
+    0.14285714285714285
+   ]
+  },
+  "label_level": {
+   "lacking": 3,
+   "generic_labels": 276
+  }
+ },
+ "rows": [
+  {
+   "group": [
+    [
+     "AMBRISENTAN"
+    ],
+    "TABLET",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "725d4e73-6c83-477a-adc6-0ae4a133a844"
+   ],
+   "lacking": [],
+   "n_generic": 9
+  },
+  {
+   "group": [
+    [
+     "BACLOFEN"
+    ],
+    "INJECTABLE",
+    "INTRATHECAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "00d3e846-dd92-448d-9ab8-6a07be823cc1",
+    "6f3bdcc0-ffc8-4911-8c35-958c8103a2c5"
+   ],
+   "lacking": [],
+   "n_generic": 7
+  },
+  {
+   "group": [
+    [
+     "BISMUTH SUBCITRATE POTASSIUM",
+     "METRONIDAZOLE",
+     "TETRACYCLINE HYDROCHLORIDE"
+    ],
+    "CAPSULE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "5cdacbf5-67be-42eb-bd54-8acc32ea1abc",
+    "c50626a2-5969-490b-a88a-a4ee45e79615"
+   ],
+   "lacking": [],
+   "n_generic": 2
+  },
+  {
+   "group": [
+    [
+     "BUDESONIDE"
+    ],
+    "SUSPENSION",
+    "INHALATION"
+   ],
+   "result": "direction B candidate",
+   "generic": [
+    "944cbb7c-b41d-4a6d-8a93-2e646365c982"
+   ]
+  },
+  {
+   "group": [
+    [
+     "CHLORDIAZEPOXIDE HYDROCHLORIDE",
+     "CLIDINIUM BROMIDE"
+    ],
+    "CAPSULE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "f99ebf66-f207-4a97-9666-4da1d72b061c"
+   ],
+   "lacking": [],
+   "n_generic": 10
+  },
+  {
+   "group": [
+    [
+     "DROXIDOPA"
+    ],
+    "CAPSULE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "2179f02c-48d7-48eb-8007-5ae43d8d16bc"
+   ],
+   "lacking": [],
+   "n_generic": 13
+  },
+  {
+   "group": [
+    [
+     "FENTANYL CITRATE"
+    ],
+    "INJECTABLE",
+    "INJECTION"
+   ],
+   "result": "concordant",
+   "ref": [
+    "58dcd3f7-e3d8-4929-a186-8f680a51ff11",
+    "aacf276b-e133-4199-ad3f-67b894744c04",
+    "c5fcdcbd-1dd1-4ebf-aa0d-edfe845414b7",
+    "ce5db1c2-feb1-4ad2-847a-d02e865bd47e"
+   ],
+   "lacking": [],
+   "n_generic": 2
+  },
+  {
+   "group": [
+    [
+     "HYDROXYUREA"
+    ],
+    "CAPSULE",
+    "ORAL"
+   ],
+   "result": "reference ambiguous"
+  },
+  {
+   "group": [
+    [
+     "HYDROXYUREA"
+    ],
+    "TABLET",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "76957c0d-0f98-4376-bb06-eee651adc09d"
+   ],
+   "lacking": [],
+   "n_generic": 1
+  },
+  {
+   "group": [
+    [
+     "IBUTILIDE FUMARATE"
+    ],
+    "INJECTABLE",
+    "INJECTION"
+   ],
+   "result": "generic lacks",
+   "ref": [
+    "2428969a-7431-4e94-9503-ad5c680e2ea4",
+    "b7d717ed-022d-4459-b5e6-098c2a8b7427"
+   ],
+   "lacking": [
+    "0cf8724a-f0d1-4ce2-b7c1-cf5fac345fd0"
+   ],
+   "n_generic": 1,
+   "days": 730
+  },
+  {
+   "group": [
+    [
+     "LAMOTRIGINE"
+    ],
+    "TABLET",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "d7e3572d-56fe-4727-2bb4-013ccca22678"
+   ],
+   "lacking": [],
+   "n_generic": 17
+  },
+  {
+   "group": [
+    [
+     "LAMOTRIGINE"
+    ],
+    "TABLET, EXTENDED RELEASE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "3e2c9a35-6a39-41d7-ad84-3c0bb8894b09"
+   ],
+   "lacking": [],
+   "n_generic": 11
+  },
+  {
+   "group": [
+    [
+     "LAMOTRIGINE"
+    ],
+    "TABLET, FOR SUSPENSION",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "d7e3572d-56fe-4727-2bb4-013ccca22678"
+   ],
+   "lacking": [],
+   "n_generic": 7
+  },
+  {
+   "group": [
+    [
+     "LAMOTRIGINE"
+    ],
+    "TABLET, ORALLY DISINTEGRATING",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "d7e3572d-56fe-4727-2bb4-013ccca22678"
+   ],
+   "lacking": [],
+   "n_generic": 11
+  },
+  {
+   "group": [
+    [
+     "LEFLUNOMIDE"
+    ],
+    "TABLET",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "320f63f2-fac3-4aee-aff8-85724e00ef52"
+   ],
+   "lacking": [],
+   "n_generic": 11
+  },
+  {
+   "group": [
+    [
+     "LISDEXAMFETAMINE DIMESYLATE"
+    ],
+    "CAPSULE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "704e4378-ca83-445c-8b45-3cfa51c1ecad"
+   ],
+   "lacking": [],
+   "n_generic": 16
+  },
+  {
+   "group": [
+    [
+     "LISDEXAMFETAMINE DIMESYLATE"
+    ],
+    "TABLET, CHEWABLE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "704e4378-ca83-445c-8b45-3cfa51c1ecad"
+   ],
+   "lacking": [],
+   "n_generic": 6
+  },
+  {
+   "group": [
+    [
+     "LITHIUM CARBONATE"
+    ],
+    "CAPSULE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "7dc9c6d2-6d9a-49e4-a8ab-437b0ed5f84e",
+    "b839ff4b-f62d-41ab-a823-550a756d58ec"
+   ],
+   "lacking": [],
+   "n_generic": 4
+  },
+  {
+   "group": [
+    [
+     "LURASIDONE HYDROCHLORIDE"
+    ],
+    "TABLET",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "afad3051-9df2-4c54-9684-e8262a133af8"
+   ],
+   "lacking": [],
+   "n_generic": 22
+  },
+  {
+   "group": [
+    [
+     "MACITENTAN"
+    ],
+    "TABLET",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "1e484a50-55db-4b85-8c57-6cd1b0353abd"
+   ],
+   "lacking": [],
+   "n_generic": 14
+  },
+  {
+   "group": [
+    [
+     "METHYLPHENIDATE"
+    ],
+    "FILM, EXTENDED RELEASE",
+    "TRANSDERMAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "2c312c31-3198-4775-91ab-294e0b4b9e7f"
+   ],
+   "lacking": [],
+   "n_generic": 1
+  },
+  {
+   "group": [
+    [
+     "METHYLPHENIDATE HYDROCHLORIDE"
+    ],
+    "CAPSULE, EXTENDED RELEASE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "29f06562-6b6a-4ca6-b62e-d08a45fb3dd4",
+    "d95dede0-b1ff-4489-8f91-3bbe122852bf"
+   ],
+   "lacking": [],
+   "n_generic": 5
+  },
+  {
+   "group": [
+    [
+     "METHYLPHENIDATE HYDROCHLORIDE"
+    ],
+    "SOLUTION",
+    "ORAL"
+   ],
+   "result": "generic lacks",
+   "ref": [
+    "9e3c22d9-71d9-46a7-b315-8021c94c4bec"
+   ],
+   "lacking": [
+    "45ebb59c-9603-4df6-b1be-3295ba2db1e7",
+    "7d66dbf9-3966-4949-b7c9-d2ca8c7f3278"
+   ],
+   "n_generic": 8,
+   "days": 730
+  },
+  {
+   "group": [
+    [
+     "METHYLPHENIDATE HYDROCHLORIDE"
+    ],
+    "TABLET",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "d6fb2750-cdab-4749-ba0d-7534840a5892"
+   ],
+   "lacking": [],
+   "n_generic": 12
+  },
+  {
+   "group": [
+    [
+     "METHYLPHENIDATE HYDROCHLORIDE"
+    ],
+    "TABLET, EXTENDED RELEASE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "1a88218c-5b18-4220-8f56-526de1a276cd",
+    "22d5fa47-b5b9-4fd9-980c-4eb88e95ae5d"
+   ],
+   "lacking": [],
+   "n_generic": 14
+  },
+  {
+   "group": [
+    [
+     "NAFCILLIN SODIUM"
+    ],
+    "INJECTABLE",
+    "INJECTION"
+   ],
+   "result": "direction B candidate",
+   "generic": [
+    "5d271b9a-a667-0fd2-e063-6294a90a3b4a"
+   ]
+  },
+  {
+   "group": [
+    [
+     "PAROXETINE HYDROCHLORIDE"
+    ],
+    "TABLET",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e"
+   ],
+   "lacking": [],
+   "n_generic": 10
+  },
+  {
+   "group": [
+    [
+     "PAROXETINE HYDROCHLORIDE"
+    ],
+    "TABLET, EXTENDED RELEASE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "483bd97f-c4d0-4e23-aaa8-6334f4471e0c"
+   ],
+   "lacking": [],
+   "n_generic": 8
+  },
+  {
+   "group": [
+    [
+     "PAROXETINE MESYLATE"
+    ],
+    "CAPSULE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "502311b3-b617-4cbd-a3ab-a60f2c62880a"
+   ],
+   "lacking": [],
+   "n_generic": 1
+  },
+  {
+   "group": [
+    [
+     "PAZOPANIB HYDROCHLORIDE"
+    ],
+    "TABLET",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7"
+   ],
+   "lacking": [],
+   "n_generic": 6
+  },
+  {
+   "group": [
+    [
+     "PIMAVANSERIN TARTRATE"
+    ],
+    "CAPSULE",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "1e6bea44-57d6-4bac-9328-46e1ee59f83b"
+   ],
+   "lacking": [],
+   "n_generic": 1
+  },
+  {
+   "group": [
+    [
+     "PIPERACILLIN SODIUM",
+     "TAZOBACTAM SODIUM"
+    ],
+    "INJECTABLE",
+    "INJECTION"
+   ],
+   "result": "direction B candidate",
+   "generic": [
+    "68d5384d-1691-4afc-8a1a-488f8e2ef2c5",
+    "6e5784d6-a850-463e-ac19-8ce87331ef68",
+    "e53ebafc-3afa-4a1e-9313-fecd1c1c5d7c",
+    "2cfa6723-175b-4c4d-8212-266844b07610",
+    "c78e0931-ec79-58e5-8658-7fe692dc3b8b",
+    "668a2730-e95a-4639-a506-ae95a6502ca1",
+    "17a400ae-cbaa-4d07-95f4-c6917dfc0585"
+   ]
+  },
+  {
+   "group": [
+    [
+     "TESTOSTERONE"
+    ],
+    "GEL",
+    "TRANSDERMAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "9f2aae1f-898d-4955-be31-678e0cf85395",
+    "f4e8d29b-8707-4d47-e053-2a95a90aecee",
+    "f4e8fc4e-d6ba-2783-e053-2a95a90a7ae7"
+   ],
+   "lacking": [],
+   "n_generic": 6
+  },
+  {
+   "group": [
+    [
+     "TESTOSTERONE"
+    ],
+    "GEL, METERED",
+    "TRANSDERMAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "f4e8d29b-8707-4d47-e053-2a95a90aecee",
+    "f4e8fc4e-d6ba-2783-e053-2a95a90a7ae7"
+   ],
+   "lacking": [],
+   "n_generic": 9
+  },
+  {
+   "group": [
+    [
+     "VALGANCICLOVIR HYDROCHLORIDE"
+    ],
+    "FOR SOLUTION",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "4c517a39-2ded-4c5a-8d56-276853414b31"
+   ],
+   "lacking": [],
+   "n_generic": 14
+  },
+  {
+   "group": [
+    [
+     "VALGANCICLOVIR HYDROCHLORIDE"
+    ],
+    "TABLET",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "4c517a39-2ded-4c5a-8d56-276853414b31"
+   ],
+   "lacking": [],
+   "n_generic": 8
+  },
+  {
+   "group": [
+    [
+     "VILAZODONE HYDROCHLORIDE"
+    ],
+    "TABLET",
+    "ORAL"
+   ],
+   "result": "concordant",
+   "ref": [
+    "4c55ccfb-c4cf-11df-851a-0800200c9a66"
+   ],
+   "lacking": [],
+   "n_generic": 9
+  }
+ ]
+}

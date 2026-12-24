@@ -1,0 +1,12 @@
+{
+ "studies": 48786,
+ "rows matching an outcome": 21721,
+ "trial with rows but no listed population": 822,
+ "row: measure or dispersion type not used": 4843,
+ "arm: under 10 participants": 9039,
+ "row: unit not used": 768,
+ "arm: outside plausible range": 869,
+ "trial cells": 5871,
+ "trials with a cell": 2584,
+ "table rows (10 or more trials)": 89
+}

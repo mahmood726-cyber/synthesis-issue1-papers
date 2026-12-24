@@ -1,0 +1,28 @@
+{
+ "trial_drops": {
+  "interventional_parallel_results_both_alloc": 44735,
+  "in_main_split": 35944,
+  "exactly_two_design_groups": 24895,
+  "exactly_two_baseline_groups_ex_total": 23163,
+  "group_title_not_sex_age_race_cohort": 22675,
+  "no_cluster_or_crossover_wording": 22186,
+  "measure_keys_with_mean_rows": 35115
+ },
+ "measure_drops": {
+  "k_two_arms": 34895,
+  "one_value_per_arm": 34872,
+  "sd_type": 33092,
+  "plain": 32765,
+  "n10": 30191,
+  "sd_res": 28342,
+  "sd_le_mean": 27162,
+  "rounding_ok": 23888,
+  "total_consistency_dropped": 2365,
+  "dup_dropped": 29,
+  "strat_dropped": 655,
+  "total_checked": 23871
+ },
+ "rows_mean_in_candidate_groups": 105197,
+ "kept_measures": 20862,
+ "kept_trials": 11871
+}

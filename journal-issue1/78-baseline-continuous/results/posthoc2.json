@@ -1,0 +1,231 @@
+{
+ "gross_measures_per_trial_top5": [
+  5,
+  4,
+  3,
+  3,
+  2
+ ],
+ "industry_vs_non_industry": {
+  "by_lead_sponsor_name": {
+   "ci95_normal_per_1000": [
+    1.5137095779961378,
+    5.994963747581532
+   ],
+   "cluster": "lead sponsor name",
+   "cluster_robust_se_per_1000": 1.1431980815936913,
+   "clusters_industry": 1226,
+   "clusters_non_industry": 1479,
+   "difference_non_industry_minus_industry_per_1000": 3.7543366627888353,
+   "industry": {
+    "E": 0.9279945735276507,
+    "O": 13,
+    "T": 9192,
+    "cluster_se_per_1000": 0.4406478110415426,
+    "excess_per_1000": 1.3133165172402468
+   },
+   "non_industry": {
+    "E": 1.1307960137136401,
+    "O": 58,
+    "T": 11222,
+    "cluster_se_per_1000": 1.054860825125188,
+    "excess_per_1000": 5.067653180029082
+   },
+   "p_normal": 0.001023213664454385,
+   "p_t_conservative_df_min_clusters_minus_1": 0.0010521305615724013,
+   "z": 3.284064873127717
+  },
+  "by_trial": {
+   "ci95_normal_per_1000": [
+    1.7943203541449828,
+    5.714352971432688
+   ],
+   "cluster": "trial",
+   "cluster_robust_se_per_1000": 1.0000266885737965,
+   "clusters_industry": 5690,
+   "clusters_non_industry": 5832,
+   "difference_non_industry_minus_industry_per_1000": 3.7543366627888353,
+   "industry": {
+    "E": 0.9279945735276509,
+    "O": 13,
+    "T": 9192,
+    "cluster_se_per_1000": 0.4209299163719913,
+    "excess_per_1000": 1.3133165172402468
+   },
+   "non_industry": {
+    "E": 1.1307960137136401,
+    "O": 58,
+    "T": 11222,
+    "cluster_se_per_1000": 0.9071225845292031,
+    "excess_per_1000": 5.067653180029082
+   },
+   "p_normal": 0.00017387066471119525,
+   "p_t_conservative_df_min_clusters_minus_1": 0.00017560487808989213,
+   "z": 3.754236467571821
+  },
+  "note": "POST HOC. Gross tail = p < 1e-4; E = frozen exact null expected count (plug-in). Difference = non-industry minus industry excess rate.",
+  "permutation_by_lead_sponsor_name": {
+   "cluster": "lead sponsor name",
+   "observed_difference_per_1000": 3.7543366627888353,
+   "p_two_sided": 0.0014999250037498126,
+   "permutations": 20000
+  },
+  "permutation_by_trial": {
+   "cluster": "trial",
+   "observed_difference_per_1000": 3.7543366627888353,
+   "p_two_sided": 0.00039998000099995,
+   "permutations": 20000
+  },
+  "sponsor_name_coverage": 1.0
+ },
+ "measures": 20414,
+ "note": "POST HOC (after the main results were known). Null simulated per measure with SD rounding; the frozen exact null does not model SD rounding.",
+ "observed_rounding_sensitive": 55,
+ "reps": 1000,
+ "simulated_P_count_rounding_sensitive_ge_observed": 0.0,
+ "simulated_gross_count_all_per_rep_mean_sd": [
+  2.081,
+  1.4347464924151225
+ ],
+ "simulated_gross_count_rounding_sensitive_per_rep_mean_sd": [
+  1.013,
+  1.0049083743510354
+ ],
+ "strata": {
+  "all": {
+   "excess_per_1000_vs_plug_in": 3.3771533953541053,
+   "excess_per_1000_vs_sim": 3.376065445282649,
+   "gross_expected_plug_in_exact": 2.058790587241291,
+   "gross_expected_simulated_SD_unrounded": 2.071,
+   "gross_expected_simulated_with_SD_rounding": 2.081,
+   "gross_observed": 71,
+   "mc_se_of_simulated_expected": 0.045592707750253224,
+   "measures": 20414,
+   "observed_poisson_95ci_lo_hi": [
+    55.451589054499024,
+    89.55683910710061
+   ],
+   "ratio_observed_to_sim_expected": 34.118212397885635
+  },
+  "round_ratio 0.1-0.25": {
+   "excess_per_1000_vs_plug_in": 3.3430379798239303,
+   "excess_per_1000_vs_sim": 3.3452432199741713,
+   "gross_expected_plug_in_exact": 0.7023683186070291,
+   "gross_expected_simulated_SD_unrounded": 0.688,
+   "gross_expected_simulated_with_SD_rounding": 0.687,
+   "gross_observed": 24,
+   "mc_se_of_simulated_expected": 0.02619627836162992,
+   "measures": 6969,
+   "observed_poisson_95ci_lo_hi": [
+    15.377252854686466,
+    35.71009759375321
+   ],
+   "ratio_observed_to_sim_expected": 34.93449781659388
+  },
+  "round_ratio 0.25-0.5": {
+   "excess_per_1000_vs_plug_in": 10.178210338418108,
+   "excess_per_1000_vs_sim": 10.17379767827529,
+   "gross_expected_plug_in_exact": 0.31269582966940523,
+   "gross_expected_simulated_SD_unrounded": 0.322,
+   "gross_expected_simulated_with_SD_rounding": 0.326,
+   "gross_observed": 31,
+   "mc_se_of_simulated_expected": 0.018045276390235756,
+   "measures": 3015,
+   "observed_poisson_95ci_lo_hi": [
+    21.062995979141853,
+    44.00202550324876
+   ],
+   "ratio_observed_to_sim_expected": 95.0920245398773
+  },
+  "rounding_insensitive (round_ratio <= 0.1)": {
+   "excess_per_1000_vs_plug_in": 1.4339667843753734,
+   "excess_per_1000_vs_sim": 1.431639501438159,
+   "gross_expected_plug_in_exact": 1.0437264389648568,
+   "gross_expected_simulated_SD_unrounded": 1.061,
+   "gross_expected_simulated_with_SD_rounding": 1.068,
+   "gross_observed": 16,
+   "mc_se_of_simulated_expected": 0.03266217996398893,
+   "measures": 10430,
+   "observed_poisson_95ci_lo_hi": [
+    9.145382453641524,
+    25.98299759756093
+   ],
+   "ratio_observed_to_sim_expected": 14.9812734082397
+  },
+  "rounding_sensitive (round_ratio > 0.1)": {
+   "excess_per_1000_vs_plug_in": 5.407145017199876,
+   "excess_per_1000_vs_sim": 5.407351762820513,
+   "gross_expected_plug_in_exact": 1.0150641482764342,
+   "gross_expected_simulated_SD_unrounded": 1.01,
+   "gross_expected_simulated_with_SD_rounding": 1.013,
+   "gross_observed": 55,
+   "mc_se_of_simulated_expected": 0.03181001414649167,
+   "measures": 9984,
+   "observed_poisson_95ci_lo_hi": [
+    41.433526971438475,
+    71.59005997595936
+   ],
+   "ratio_observed_to_sim_expected": 54.29417571569596
+  },
+  "rounding_sensitive AND smaller SD < 30 units": {
+   "excess_per_1000_vs_plug_in": 20.998286025772757,
+   "excess_per_1000_vs_sim": 21.005504587155965,
+   "gross_expected_plug_in_exact": 0.11186823190769596,
+   "gross_expected_simulated_SD_unrounded": 0.095,
+   "gross_expected_simulated_with_SD_rounding": 0.104,
+   "gross_observed": 23,
+   "mc_se_of_simulated_expected": 0.010192448184808202,
+   "measures": 1090,
+   "observed_poisson_95ci_lo_hi": [
+    14.580027037044678,
+    34.51129289483303
+   ],
+   "ratio_observed_to_sim_expected": 221.15384615384616
+  },
+  "rounding_sensitive AND smaller SD >= 30 units": {
+   "excess_per_1000_vs_plug_in": 3.496380040885008,
+   "excess_per_1000_vs_sim": 3.4957274567123906,
+   "gross_expected_plug_in_exact": 0.9031959163687382,
+   "gross_expected_simulated_SD_unrounded": 0.915,
+   "gross_expected_simulated_with_SD_rounding": 0.909,
+   "gross_observed": 32,
+   "mc_se_of_simulated_expected": 0.030132889008523563,
+   "measures": 8894,
+   "observed_poisson_95ci_lo_hi": [
+    21.887976311284564,
+    45.17445207942047
+   ],
+   "ratio_observed_to_sim_expected": 35.203520352035206
+  },
+  "smaller SD < 30 units of its last decimal": {
+   "excess_per_1000_vs_plug_in": 18.516845395942354,
+   "excess_per_1000_vs_sim": 18.52521334367727,
+   "gross_expected_plug_in_exact": 0.1317862846303055,
+   "gross_expected_simulated_SD_unrounded": 0.11,
+   "gross_expected_simulated_with_SD_rounding": 0.121,
+   "gross_observed": 24,
+   "mc_se_of_simulated_expected": 0.010993952883289977,
+   "measures": 1289,
+   "observed_poisson_95ci_lo_hi": [
+    15.377252854686466,
+    35.71009759375321
+   ],
+   "ratio_observed_to_sim_expected": 198.34710743801654
+  },
+  "smaller SD >= 30 units": {
+   "excess_per_1000_vs_plug_in": 2.356757944961517,
+   "excess_per_1000_vs_sim": 2.355032679738562,
+   "gross_expected_plug_in_exact": 1.9270043026109853,
+   "gross_expected_simulated_SD_unrounded": 1.961,
+   "gross_expected_simulated_with_SD_rounding": 1.96,
+   "gross_observed": 47,
+   "mc_se_of_simulated_expected": 0.04424735020314776,
+   "measures": 19125,
+   "observed_poisson_95ci_lo_hi": [
+    34.53383216706575,
+    62.50003634064697
+   ],
+   "ratio_observed_to_sim_expected": 23.979591836734695
+  }
+ }
+}

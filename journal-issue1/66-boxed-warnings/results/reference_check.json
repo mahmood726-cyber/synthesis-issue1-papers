@@ -1,0 +1,136 @@
+[
+ {
+  "ref": 1,
+  "kind": "eCFR",
+  "ok": true,
+  "status": 200
+ },
+ {
+  "ref": 2,
+  "kind": "eCFR",
+  "ok": true,
+  "status": 200
+ },
+ {
+  "ref": 3,
+  "doi": "10.1002/pds.3351",
+  "kind": "Crossref",
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "ok": true,
+  "title": "Consistency in the safety labeling of bioequivalent medications",
+  "year": 2012,
+  "pmid_matches_doi": true
+ },
+ {
+  "ref": 4,
+  "doi": "10.1007/s40801-020-00187-7",
+  "kind": "Crossref",
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "ok": true,
+  "title": "Discrepancies Between the Labels of Originator and Generic Pharmaceutical Products: Implications for Patient Safety",
+  "year": 2020,
+  "pmid_matches_doi": true
+ },
+ {
+  "ref": 5,
+  "doi": "10.17605/OSF.IO/VFK84",
+  "kind": "DataCite",
+  "checks": {
+   "title_start": true,
+   "year_within_one": true
+  },
+  "ok": true,
+  "title": "Time to adoption of the FDA DPYD testing boxed warning in US generic capecitabine labels",
+  "year": 2027
+ },
+ {
+  "ref": 6,
+  "doi": "10.5281/zenodo.25049643",
+  "kind": "DataCite",
+  "checks": {
+   "title_start": true,
+   "year_within_one": true
+  },
+  "ok": true,
+  "title": "Generic and Repackager Drug Labels After FDA Safety Communications: A Retrospective DailyMed Cohort Study (study 098 v4 and v5: data, code and validation files)",
+  "year": 2026
+ },
+ {
+  "ref": 7,
+  "doi": "10.1093/jamia/ocv153",
+  "kind": "Crossref",
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "ok": true,
+  "title": "OpenFDA: an innovative platform providing access to a wealth of FDA’s publicly available data",
+  "year": 2015
+ },
+ {
+  "ref": 8,
+  "doi": "10.1016/S0140-6736(07)61602-X",
+  "kind": "Crossref",
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "ok": true,
+  "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies",
+  "year": 2007
+ },
+ {
+  "ref": 9,
+  "doi": "10.1371/journal.pmed.1001885",
+  "kind": "Crossref",
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "ok": true,
+  "title": "The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) Statement",
+  "year": 2015
+ },
+ {
+  "ref": 10,
+  "doi": "10.1080/01621459.1927.10502953",
+  "kind": "Crossref",
+  "checks": {
+   "title_start": true,
+   "first_author": true,
+   "volume": true,
+   "year_within_one": true
+  },
+  "ok": true,
+  "title": "Probable Inference, the Law of Succession, and Statistical Inference",
+  "year": 1927
+ },
+ {
+  "ref": 11,
+  "doi": "10.5281/zenodo.25405436",
+  "kind": "DataCite",
+  "checks": {
+   "title_start": true,
+   "year_within_one": true
+  },
+  "ok": true,
+  "title": "Omission of Structured Boxed Warning Tags (LOINC 34066-1) in Live DailyMed HL7 SPL XML Files Across U.S. Prescription Drug Labels",
+  "year": 2026
+ }
+]

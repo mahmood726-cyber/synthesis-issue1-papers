@@ -1,0 +1,37 @@
+{
+ "sampling": {
+  "rows": 58,
+  "median_share": 0.06678690799010056,
+  "min_share": 0.0035935391840044703,
+  "max_share": 0.3042430556101851,
+  "rows_over_half": 0
+ },
+ "rows_under_20_trials": 28,
+ "range_widened": {
+  "factor": 2,
+  "rows_before": 58,
+  "rows_after": 58,
+  "rows_in_both": 58,
+  "p10": {
+   "median_abs_change_percent": 0.0,
+   "max_abs_change_percent": 65.21983931540515,
+   "rows_over_5_percent": 7
+  },
+  "p50": {
+   "median_abs_change_percent": 0.0,
+   "max_abs_change_percent": 6.280831432308609,
+   "rows_over_5_percent": 1
+  },
+  "p90": {
+   "median_abs_change_percent": 0.0,
+   "max_abs_change_percent": 28.155939048096656,
+   "rows_over_5_percent": 1
+  }
+ },
+ "release_pass_probability": {
+  "0.9": 0.05757688648703388,
+  "0.92": 0.17987644190772656,
+  "0.95": 0.6159991279561402,
+  "0.97": 0.9191628710986264
+ }
+}

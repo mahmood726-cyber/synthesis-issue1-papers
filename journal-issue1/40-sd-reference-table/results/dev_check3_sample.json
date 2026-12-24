@@ -1,0 +1,2015 @@
+[
+ {
+  "nct": "NCT00976495",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SE of mean",
+  "setting": "ambulatory",
+  "follow_up": "up to 12 weeks",
+  "sd": 8.298507621305747,
+  "unit": "mmHg",
+  "n": 72,
+  "arms": 3,
+  "measure": "outcome 1",
+  "title": "Adjusted Mean Change From Baseline in 24-Hour Ambulatory Systolic Blood Pressure (ASBP) at Week 12 (Last Observation Carried Forward [LOCF])",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "From Baseline to Week 12"
+ },
+ {
+  "nct": "NCT02248961",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "DBP",
+  "vtype": "baseline",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "not applicable",
+  "sd": 7.520581928439639,
+  "unit": "mmHg",
+  "n": 179,
+  "arms": 2,
+  "measure": "outcome 1",
+  "title": "Change in Diastolic Blood Pressure (DBP) After 4 Weeks of Treatment",
+  "row": "DBP at Baseline",
+  "registry_unit": "mm Hg",
+  "time_frame": "Baseline and week 4 of treatment"
+ },
+ {
+  "nct": "NCT00838903",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "over 52 weeks",
+  "sd": 1.113136254818906,
+  "unit": "%-points",
+  "n": 986,
+  "arms": 4,
+  "measure": "outcome 0",
+  "title": "Change From Baseline (BL) in Glycosylated Hemoglobin (HbA1c) at Week 104",
+  "row": "",
+  "registry_unit": "Percentage of HbA1c in the blood",
+  "time_frame": "Baseline and Week 104"
+ },
+ {
+  "nct": "NCT02902172",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "up to 12 weeks",
+  "sd": 10.237747339538874,
+  "unit": "mmHg",
+  "n": 36,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change in the Mean Systolic Blood Pressure From Postpartum Day 1 Versus Postpartum Day 2.",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "2 days"
+ },
+ {
+  "nct": "NCT00635232",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "up to 12 weeks",
+  "sd": 14.168284247417716,
+  "unit": "mmHg",
+  "n": 261,
+  "arms": 5,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in Mean Seated Systolic Blood Pressure (SBP) Following 12 Weeks of Treatment With PS433540 200 mg, 400 mg, 800 mg and Placebo.",
+  "row": "",
+  "registry_unit": "mm Hg",
+  "time_frame": "12 weeks"
+ },
+ {
+  "nct": "NCT02501161",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "13 to 26 weeks",
+  "sd": 13.565074932639273,
+  "unit": "mmHg",
+  "n": 948,
+  "arms": 2,
+  "measure": "outcome 17",
+  "title": "Change in Blood Pressure (Systolic and Diastolic)",
+  "row": "Week 26: Systolic blood pressure",
+  "registry_unit": "Millimeters of mercury (mmHg)",
+  "time_frame": "Week 0, week 26, week 104"
+ },
+ {
+  "nct": "NCT01763905",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 36.19029189883348,
+  "unit": "mg/dL",
+  "n": 307,
+  "arms": 4,
+  "measure": "outcome 1",
+  "title": "Change From Baseline in LDL-C at the Mean of Weeks 10 and 12",
+  "row": "",
+  "registry_unit": "mg/dL",
+  "time_frame": "Baseline and Weeks 10 and 12"
+ },
+ {
+  "nct": "NCT00591773",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "ambulatory",
+  "follow_up": "up to 12 weeks",
+  "sd": 11.795754345516665,
+  "unit": "mmHg",
+  "n": 448,
+  "arms": 3,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in the 24-hour Mean Systolic Blood Pressure Measured by Ambulatory Blood Pressure Monitoring.",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline and Week 6."
+ },
+ {
+  "nct": "NCT02839902",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 13.658099445053853,
+  "unit": "percent",
+  "n": 53,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Percent Changes From Baseline in Concentration of Major 4 Lipid Constituents in Small Dense Low Density Lipoprotein (sdLDL) Fraction",
+  "row": "Phospholipid at Week 8",
+  "registry_unit": "Percent of Change",
+  "time_frame": "Baseline, Week 4 and Week 8"
+ },
+ {
+  "nct": "NCT01617434",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 1.0523029606202923,
+  "unit": "%-points",
+  "n": 432,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change in Glycosylated Haemoglobin (HbA1c) From Baseline to Week 26",
+  "row": "",
+  "registry_unit": "percentage of glycosylated haemoglobin",
+  "time_frame": "Week 0 to Week 26"
+ },
+ {
+  "nct": "NCT01435382",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 24.358150539911687,
+  "unit": "mg/dL",
+  "n": 44,
+  "arms": 4,
+  "measure": "outcome 10",
+  "title": "Absolute Value of Fasting Low-density Lipoprotein Cholesterol (LDL-C)",
+  "row": "Day 85",
+  "registry_unit": "milligram per deciliter (mg/dL)",
+  "time_frame": "Day 2, 3, 4, 5, 6, 8, 15, 22, 29, 36, 43, 50, 57, 64, 71, 85"
+ },
+ {
+  "nct": "NCT03503773",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "ambulatory",
+  "follow_up": "13 to 26 weeks",
+  "sd": 7.767635022717909,
+  "unit": "mmHg",
+  "n": 93,
+  "arms": 2,
+  "measure": "outcome 5",
+  "title": "Change in Mean 24-Hour Ambulatory Diastolic Blood Pressure at 6 Months",
+  "row": "Change from baseline in Mean 24-hour ambulatory diastolic blood pressure",
+  "registry_unit": "mmHg",
+  "time_frame": "6 months"
+ },
+ {
+  "nct": "NCT00849017",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "over 52 weeks",
+  "sd": 0.8444545627400111,
+  "unit": "%-points",
+  "n": 296,
+  "arms": 3,
+  "measure": "outcome 1",
+  "title": "Change From Baseline in HbA1c at Weeks 104 and 156",
+  "row": "Week 156, n=14, 30, 32",
+  "registry_unit": "Percentage of HbA1c in the blood",
+  "time_frame": "Baseline and Weeks 104 and 156"
+ },
+ {
+  "nct": "NCT02076256",
+  "populations": [
+   "Chronic kidney disease"
+  ],
+  "outcome": "SBP",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "27 to 52 weeks",
+  "sd": 14.125255749897061,
+  "unit": "mmHg",
+  "n": 98,
+  "arms": 2,
+  "measure": "outcome 8",
+  "title": "Systolic BP",
+  "row": "12 months",
+  "registry_unit": "mmHg",
+  "time_frame": "A repeated measure every 3 months over a 12-month period."
+ },
+ {
+  "nct": "NCT03175120",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "13 to 26 weeks",
+  "sd": 7.8986610927943675,
+  "unit": "mmHg",
+  "n": 427,
+  "arms": 2,
+  "measure": "outcome 36",
+  "title": "Change in Blood Pressure (Systolic and Diastolic Blood Pressure)",
+  "row": "Diastolic blood pressure",
+  "registry_unit": "Millimeters of mercury (mmHg)",
+  "time_frame": "Week 0, week 26"
+ },
+ {
+  "nct": "NCT01183013",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of mean",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 0.9034300631274874,
+  "unit": "%-points",
+  "n": 701,
+  "arms": 7,
+  "measure": "outcome 4",
+  "title": "HbA1c Change From Baseline by Visit Over Time",
+  "row": "Change to week 24 (N=91,108,110,95,92,96,109)",
+  "registry_unit": "percent",
+  "time_frame": "Baseline, week 6, week 12, week 18, week 24, week 30"
+ },
+ {
+  "nct": "NCT00731094",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "LDL",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 31.444217274405162,
+  "unit": "mg/dL",
+  "n": 152,
+  "arms": 2,
+  "measure": "outcome 16",
+  "title": "LDL Cholesterol",
+  "row": "",
+  "registry_unit": "mg/dL",
+  "time_frame": "Month 6"
+ },
+ {
+  "nct": "NCT02392559",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "up to 12 weeks",
+  "sd": 9.840390760664977,
+  "unit": "mmHg",
+  "n": 157,
+  "arms": 2,
+  "measure": "outcome 9",
+  "title": "Change From Baseline Over Time in Systolic Blood Pressure",
+  "row": "Change at Week 12",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline, Week 4, Week 12, Week 20, Week 22, Week 24"
+ },
+ {
+  "nct": "NCT04964557",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "SBP",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "up to 12 weeks",
+  "sd": 12.161341557398316,
+  "unit": "mmHg",
+  "n": 393,
+  "arms": 2,
+  "measure": "outcome 8",
+  "title": "Vital Sign - Systolic Blood Pressure",
+  "row": "Day 85",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline, Days 15, 29, 57, 85, 113, 141, 169, 197, 225, and 281."
+ },
+ {
+  "nct": "NCT01808261",
+  "populations": [
+   "Coronary or cerebrovascular disease"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "13 to 26 weeks",
+  "sd": 15.313400251829353,
+  "unit": "mmHg",
+  "n": 46,
+  "arms": 2,
+  "measure": "outcome 8",
+  "title": "Change From BL in Vital Signs- Systolic Blood Pressure (SBP) and Diastolic Blood Pressure (DBP)",
+  "row": "DBP, EW visit",
+  "registry_unit": "Millimeters of mercury",
+  "time_frame": "BL (Day 1) , Day 6, Day 180 and early withdrawal (EW) visit"
+ },
+ {
+  "nct": "NCT02438540",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "LDL",
+  "vtype": "baseline",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "not applicable",
+  "sd": 19.335,
+  "unit": "mg/dL",
+  "n": 39,
+  "arms": 2,
+  "measure": "outcome 8",
+  "title": "Low Density Lipoprotein Cholesterol (LDLc)",
+  "row": "LDLc blood level at the 1th sample, baseline",
+  "registry_unit": "mmol/L",
+  "time_frame": "baseline, week 2, week 3"
+ },
+ {
+  "nct": "NCT03371082",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 1.1317552585063584,
+  "unit": "%-points",
+  "n": 576,
+  "arms": 2,
+  "measure": "outcome 1",
+  "title": "Glycosylated Hemoglobin HbA1c",
+  "row": "",
+  "registry_unit": "Percent of total hemoglobin",
+  "time_frame": "Assessed up to Week 26"
+ },
+ {
+  "nct": "NCT01435382",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 15.89239808446164,
+  "unit": "percent",
+  "n": 44,
+  "arms": 4,
+  "measure": "outcome 11",
+  "title": "Percent Change From Baseline in Fasting Low-density Lipoprotein Cholesterol (LDL-C) at Day 2, 3, 4, 5, 6, 8, 15, 22, 29, 36, 43, 50, 57, 64, 71 and 85",
+  "row": "Day 85",
+  "registry_unit": "percent change",
+  "time_frame": "Baseline, Day 2, 3, 4, 5, 6, 8, 15, 22, 29, 36, 43, 50, 57, 64, 71, 85"
+ },
+ {
+  "nct": "NCT04734015",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "27 to 52 weeks",
+  "sd": 1.8460769214742923,
+  "unit": "%-points",
+  "n": 47,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change in Adult Participant Fasting HbA1c",
+  "row": "Month 12",
+  "registry_unit": "Percentage Glycated Hemoglobin",
+  "time_frame": "Day 0, Month 3, Month 6, Month 12, Month 18, and Month 24"
+ },
+ {
+  "nct": "NCT00926289",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "other or unstated",
+  "follow_up": "up to 12 weeks",
+  "sd": 8.865093150024059,
+  "unit": "mmHg",
+  "n": 804,
+  "arms": 2,
+  "measure": "outcome 3",
+  "title": "Change From Baseline in Mean Seated Trough Cuff Diastolic Blood Pressure (DBP) to Week 7",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline and Week 7"
+ },
+ {
+  "nct": "NCT03021187",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "13 to 26 weeks",
+  "sd": 8.76159391608117,
+  "unit": "mmHg",
+  "n": 648,
+  "arms": 4,
+  "measure": "outcome 29",
+  "title": "Change in SBP and DBP",
+  "row": "DBP: Week 26",
+  "registry_unit": "mmHg",
+  "time_frame": "Week 0, week 26, week 52"
+ },
+ {
+  "nct": "NCT05275400",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 0.7688691613812306,
+  "unit": "%-points",
+  "n": 977,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in Hemoglobin A1c (HbA1c) [Noninferiority]",
+  "row": "",
+  "registry_unit": "Percentage of HbA1c",
+  "time_frame": "Baseline, Week 26"
+ },
+ {
+  "nct": "NCT01103960",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "other or unstated",
+  "follow_up": "up to 12 weeks",
+  "sd": 11.776591949656655,
+  "unit": "mmHg",
+  "n": 314,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in DBP After 8 Weeks of Treatment",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline and 8 weeks"
+ },
+ {
+  "nct": "NCT04516291",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 25.11093557048017,
+  "unit": "percent",
+  "n": 266,
+  "arms": 8,
+  "measure": "outcome 1",
+  "title": "Percent Change From Baseline in Triglyceride (TG), Apolipoprotein B (ApoB), Low-Density Lipoprotein-Cholesterol (LDL-C), and Non-HDL-C at Week 16",
+  "row": "LDL-C",
+  "registry_unit": "Percent change",
+  "time_frame": "Baseline, Week 16"
+ },
+ {
+  "nct": "NCT02397447",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 1.2041594578792296,
+  "unit": "%-points",
+  "n": 20,
+  "arms": 2,
+  "measure": "outcome 3",
+  "title": "A1C After 90 Days",
+  "row": "",
+  "registry_unit": "percentage",
+  "time_frame": "90 days"
+ },
+ {
+  "nct": "NCT01507831",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 27.5667717807595,
+  "unit": "percent",
+  "n": 2310,
+  "arms": 2,
+  "measure": "outcome 1",
+  "title": "Percent Change From Baseline in Calculated LDL-C at Week 24 - Intent-to-Treat (ITT) Analysis",
+  "row": "",
+  "registry_unit": "percent change",
+  "time_frame": "From Baseline to Week 52"
+ },
+ {
+  "nct": "NCT00923260",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "SBP",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "13 to 26 weeks",
+  "sd": 10.259873293564596,
+  "unit": "mmHg",
+  "n": 22,
+  "arms": 2,
+  "measure": "outcome 9",
+  "title": "Components of Metabolic Syndrome (Systolic Blood Pressure)",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "6 months"
+ },
+ {
+  "nct": "NCT04102189",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "over 52 weeks",
+  "sd": 8.693139860158253,
+  "unit": "mmHg",
+  "n": 193,
+  "arms": 2,
+  "measure": "outcome 14",
+  "title": "Change in Diastolic Blood Pressure",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline (week 0), week 68"
+ },
+ {
+  "nct": "NCT05104450",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "27 to 52 weeks",
+  "sd": 15.396350272461614,
+  "unit": "mmHg",
+  "n": 586,
+  "arms": 2,
+  "measure": "outcome 5",
+  "title": "Systolic Blood Pressure From VA Medical Record",
+  "row": "",
+  "registry_unit": "millimeters of mercury (mm Hg)",
+  "time_frame": "baseline to 12 months post randomization"
+ },
+ {
+  "nct": "NCT02683746",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 0.8920496053250938,
+  "unit": "%-points",
+  "n": 307,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in Glycated Hemoglobin (HbA1c) at Week 26",
+  "row": "",
+  "registry_unit": "Percentage of total hemoglobin",
+  "time_frame": "Baseline and Week 26"
+ },
+ {
+  "nct": "NCT01596504",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 0.40406952427908716,
+  "unit": "%-points",
+  "n": 136,
+  "arms": 3,
+  "measure": "outcome 8",
+  "title": "Change From Baseline to Day 56 in HbA1c",
+  "row": "",
+  "registry_unit": "percentage of HbA1c",
+  "time_frame": "Pre-dose (Hour 0) on Day 1 (Baseline) and Day 56"
+ },
+ {
+  "nct": "NCT02603809",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "DBP",
+  "vtype": "baseline",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "not applicable",
+  "sd": 4.995779856756222,
+  "unit": "mmHg",
+  "n": 409,
+  "arms": 6,
+  "measure": "outcome 0",
+  "title": "Change From Baseline to End of Double-blind Treatment in Sitting Diastolic Blood Pressure at Trough",
+  "row": "Baseline",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline (Day 1) and end of double-blind treatment (Day 56)"
+ },
+ {
+  "nct": "NCT00699192",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "up to 12 weeks",
+  "sd": 13.31116658416029,
+  "unit": "mmHg",
+  "n": 809,
+  "arms": 3,
+  "measure": "outcome 0",
+  "title": "Change in Mean Sitting Systolic Blood Pressure (msSBP) From Baseline to End of Study (Week 8)",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline to end of study (Week 8)"
+ },
+ {
+  "nct": "NCT01730040",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 31.196693232441373,
+  "unit": "percent",
+  "n": 345,
+  "arms": 7,
+  "measure": "outcome 0",
+  "title": "Percent Change From Baseline in Calculated LDL-C at Week 24 - Intent-to-treat (ITT) Analysis",
+  "row": "",
+  "registry_unit": "percent change",
+  "time_frame": "From Baseline to Week 24"
+ },
+ {
+  "nct": "NCT05610059",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "SBP",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "13 to 26 weeks",
+  "sd": 19.843635668961976,
+  "unit": "mmHg",
+  "n": 66,
+  "arms": 2,
+  "measure": "outcome 1",
+  "title": "Systolic Blood Pressure (SBP)",
+  "row": "6 months",
+  "registry_unit": "mm Hg",
+  "time_frame": "Baseline, 3-months, 6-months"
+ },
+ {
+  "nct": "NCT06005597",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 35.31563961972089,
+  "unit": "percent",
+  "n": 202,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Effect of Fixed-Dose Combination (FDC) Compared to Placebo on LDL-C",
+  "row": "",
+  "registry_unit": "percent change from baseline",
+  "time_frame": "84 Days"
+ },
+ {
+  "nct": "NCT02049814",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 0.9405970444350757,
+  "unit": "%-points",
+  "n": 312,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in Glycosylated Hemoglobin (HbA1c) at Week 12",
+  "row": "",
+  "registry_unit": "percentage of glycated hemoglobin",
+  "time_frame": "Baseline, Week 12"
+ },
+ {
+  "nct": "NCT00379769",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SE of mean",
+  "setting": "other or unstated",
+  "follow_up": "over 52 weeks",
+  "sd": 17.357958659240758,
+  "unit": "mmHg",
+  "n": 4328,
+  "arms": 4,
+  "measure": "outcome 20",
+  "title": "Model Adjusted Change From Baseline in Systolic Blood Pressure (SBP) and Diastolic Blood Pressure (DBP) at Month 60",
+  "row": "SBP",
+  "registry_unit": "mmHg (millimeters of mercury)",
+  "time_frame": "Baseline to Month 60 of the randomised dual therapy treatment phase"
+ },
+ {
+  "nct": "NCT04977583",
+  "populations": [
+   "Hypertension",
+   "Diabetes",
+   "Dyslipidaemia"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "27 to 52 weeks",
+  "sd": 12.05550047931328,
+  "unit": "mmHg",
+  "n": 479,
+  "arms": 3,
+  "measure": "outcome 6",
+  "title": "Systolic Blood Pressure (BP)",
+  "row": "",
+  "registry_unit": "Mean change in mmHg",
+  "time_frame": "12 months compared to baseline"
+ },
+ {
+  "nct": "NCT01817959",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "27 to 52 weeks",
+  "sd": 1.1888904344456133,
+  "unit": "%-points",
+  "n": 45,
+  "arms": 2,
+  "measure": "outcome 9",
+  "title": "Absolute Change in HbA1c % From Pre-transplant Levels in Efficacy Population 1",
+  "row": "Last Transplant",
+  "registry_unit": "percent of HbA1c",
+  "time_frame": "Day 75\u00b15 after the 1st and 2nd islet infusion and day 365\u00b114 after last islet infusion"
+ },
+ {
+  "nct": "NCT00558571",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "baseline",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "not applicable",
+  "sd": 0.8339023628009046,
+  "unit": "%-points",
+  "n": 77,
+  "arms": 4,
+  "measure": "outcome 18",
+  "title": "HbA1c",
+  "row": "baseline (day -1)",
+  "registry_unit": "percentage of hemoglobin",
+  "time_frame": "in the morning of days -1 and 28"
+ },
+ {
+  "nct": "NCT05451914",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "27 to 52 weeks",
+  "sd": 10.34616657466415,
+  "unit": "mmHg",
+  "n": 217,
+  "arms": 2,
+  "measure": "outcome 11",
+  "title": "Change in Diastolic Blood Pressure",
+  "row": "Baseline (T0) to 12-months (T3)",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline (T0), Three-month Follow-up (T1), Six-month Follow-Up (T2), Twelve-month Follow-up (T3)"
+ },
+ {
+  "nct": "NCT05649137",
+  "populations": [
+   "Diabetes",
+   "Obesity"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "over 52 weeks",
+  "sd": 9.20869154657707,
+  "unit": "mmHg",
+  "n": 483,
+  "arms": 3,
+  "measure": "outcome 10",
+  "title": "Change in Diastolic Blood Pressure",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline (week 0), End of treatment (week 72)"
+ },
+ {
+  "nct": "NCT02784275",
+  "populations": [
+   "Diabetes",
+   "Obesity"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 1.0580460008903205,
+  "unit": "%-points",
+  "n": 54,
+  "arms": 4,
+  "measure": "outcome 0",
+  "title": "Change of HbA1c Level From Baseline",
+  "row": "",
+  "registry_unit": "(%)",
+  "time_frame": "12 weeks"
+ },
+ {
+  "nct": "NCT01926782",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 17.178502957342403,
+  "unit": "percent",
+  "n": 252,
+  "arms": 3,
+  "measure": "outcome 4",
+  "title": "Percent Change From Baseline in Calculated LDL-C at Week 12 in Participants Not Receiving Concomitant Statin Therapy - ITT Analysis",
+  "row": "",
+  "registry_unit": "percent change",
+  "time_frame": "From Baseline to Week 12"
+ },
+ {
+  "nct": "NCT05479435",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "LDL",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 31.214158171739477,
+  "unit": "mg/dL",
+  "n": 57,
+  "arms": 3,
+  "measure": "outcome 6",
+  "title": "Low Density Lipoprotein",
+  "row": "at the end of the 12 weeks",
+  "registry_unit": "mg/dL",
+  "time_frame": "In the beginning of the intervention and at the end of the exercise program (12 weeks)."
+ },
+ {
+  "nct": "NCT00392925",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "13 to 26 weeks",
+  "sd": 9.65051271199596,
+  "unit": "mmHg",
+  "n": 94,
+  "arms": 3,
+  "measure": "outcome 20",
+  "title": "Mean Absolute Change From Enrollment to Week -2, Week 16 and Week 20 in Systolic and Diastolic Blood Pressure - Enrolled Population",
+  "row": "Systolic BP Change to Week 20(n=19,37,38)",
+  "registry_unit": "mm Hg",
+  "time_frame": "Enrollment up to Week 20(Randomized Group) or Enrollment up to, not including Day 1(Non-Randomized Group)"
+ },
+ {
+  "nct": "NCT05451914",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "LDL",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 33.1,
+  "unit": "mg/dL",
+  "n": 13,
+  "arms": 1,
+  "measure": "outcome 2",
+  "title": "Change in Low Density Lipoprotein (LDL)",
+  "row": "Baseline (T0) to 3-months (T1)",
+  "registry_unit": "mg/dL",
+  "time_frame": "Baseline (T0), Three-month Follow-up (T1), Six-month Follow-Up (T2), Twelve-month Follow-up (T3)"
+ },
+ {
+  "nct": "NCT00762164",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 20.832346643301292,
+  "unit": "percent",
+  "n": 29,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "LDL Cholesterol",
+  "row": "",
+  "registry_unit": "% change in LDL cholesterol",
+  "time_frame": "6 weeks"
+ },
+ {
+  "nct": "NCT00614055",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 1.177449058649369,
+  "unit": "%-points",
+  "n": 178,
+  "arms": 3,
+  "measure": "outcome 0",
+  "title": "Change in Glycosylated Haemoglobin (HbA1c)",
+  "row": "",
+  "registry_unit": "percentage of glycosylated haemoglobin",
+  "time_frame": "Week 0, Week 16"
+ },
+ {
+  "nct": "NCT00588692",
+  "populations": [
+   "Heart failure"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "central",
+  "follow_up": "13 to 26 weeks",
+  "sd": 18.465057089901816,
+  "unit": "mmHg",
+  "n": 50,
+  "arms": 2,
+  "measure": "outcome 12",
+  "title": "Change in Central Systolic BP",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "baseline, 6 months"
+ },
+ {
+  "nct": "NCT00573430",
+  "populations": [
+   "Hypertension",
+   "Diabetes",
+   "Chronic kidney disease"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "27 to 52 weeks",
+  "sd": 13.73745195467109,
+  "unit": "mmHg",
+  "n": 119,
+  "arms": 3,
+  "measure": "outcome 1",
+  "title": "Change of Systolic and Diastolic Blood Pressure From Baseline",
+  "row": "Diastolic",
+  "registry_unit": "mmHg",
+  "time_frame": "baseline to 28 weeks"
+ },
+ {
+  "nct": "NCT02500706",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 0.6433473311071581,
+  "unit": "%-points",
+  "n": 1024,
+  "arms": 3,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in HbA1c 26 Weeks After Randomisation",
+  "row": "",
+  "registry_unit": "percentage of HbA1c",
+  "time_frame": "Week 0, week 26"
+ },
+ {
+  "nct": "NCT01106690",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 0.7369968380432269,
+  "unit": "%-points",
+  "n": 339,
+  "arms": 3,
+  "measure": "outcome 0",
+  "title": "Change in HbA1c From Baseline to Week 26",
+  "row": "",
+  "registry_unit": "Percent",
+  "time_frame": "Day 1 (Baseline) and Week 26"
+ },
+ {
+  "nct": "NCT01059825",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "DBP",
+  "vtype": "baseline",
+  "source": "SE of mean",
+  "setting": "other or unstated",
+  "follow_up": "not applicable",
+  "sd": 9.052070797021294,
+  "unit": "mmHg",
+  "n": 328,
+  "arms": 6,
+  "measure": "outcome 15",
+  "title": "Baseline Diastolic Blood Pressure",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline"
+ },
+ {
+  "nct": "NCT04743856",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "value",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "27 to 52 weeks",
+  "sd": 0.5086496283734457,
+  "unit": "%-points",
+  "n": 47,
+  "arms": 2,
+  "measure": "outcome 11",
+  "title": "HbA1c Over All Timepoints for 12 Months",
+  "row": "12-months",
+  "registry_unit": "percentage",
+  "time_frame": "measured at baseline, 6 and 12 months"
+ },
+ {
+  "nct": "NCT01983462",
+  "populations": [
+   "Hypertension",
+   "Obesity"
+  ],
+  "outcome": "SBP",
+  "vtype": "value",
+  "source": "SE of mean",
+  "setting": "ambulatory",
+  "follow_up": "up to 12 weeks",
+  "sd": 8.111071056538126,
+  "unit": "mmHg",
+  "n": 21,
+  "arms": 2,
+  "measure": "outcome 1",
+  "title": "24 Hour Average Systolic Blood Pressure",
+  "row": "4 weeks",
+  "registry_unit": "mmHg",
+  "time_frame": "4 weeks"
+ },
+ {
+  "nct": "NCT04450394",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 0.8557963886483333,
+  "unit": "%-points",
+  "n": 257,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in Hemoglobin A1c (HbA1c)",
+  "row": "",
+  "registry_unit": "Percentage of HbA1c",
+  "time_frame": "Baseline, Week 26"
+ },
+ {
+  "nct": "NCT02453685",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "27 to 52 weeks",
+  "sd": 0.940850678907126,
+  "unit": "%-points",
+  "n": 328,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change in HbA1c (Glycosylated Haemoglobin)",
+  "row": "",
+  "registry_unit": "Percentage of HbA1c",
+  "time_frame": "Week 0, week 32"
+ },
+ {
+  "nct": "NCT06041217",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "27 to 52 weeks",
+  "sd": 8.685032368048063,
+  "unit": "mmHg",
+  "n": 237,
+  "arms": 2,
+  "measure": "outcome 8",
+  "title": "Change in Diastolic Blood Pressure",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline (week 0), end of treatment (week 44)"
+ },
+ {
+  "nct": "NCT01797302",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "SBP",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "central",
+  "follow_up": "13 to 26 weeks",
+  "sd": 7.712042035745857,
+  "unit": "mmHg",
+  "n": 147,
+  "arms": 3,
+  "measure": "outcome 3",
+  "title": "Central Systolic Blood Pressure",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "6 months"
+ },
+ {
+  "nct": "NCT04916314",
+  "populations": [
+   "Diabetes",
+   "Obesity"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 0.7520121443521672,
+  "unit": "%-points",
+  "n": 115,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in Participants' HbA1c",
+  "row": "",
+  "registry_unit": "mmol/mol",
+  "time_frame": "Baseline to 3 months"
+ },
+ {
+  "nct": "NCT01104870",
+  "populations": [
+   "Pulmonary hypertension"
+  ],
+  "outcome": "WALK",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 71.00143861721597,
+  "unit": "m",
+  "n": 45,
+  "arms": 3,
+  "measure": "outcome 3",
+  "title": "Change in 6-minute Walk Distance (6MWD) From Baseline to Week 12",
+  "row": "Change from Baseline",
+  "registry_unit": "meters",
+  "time_frame": "Baseline and Week 12"
+ },
+ {
+  "nct": "NCT01615198",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "other or unstated",
+  "follow_up": "up to 12 weeks",
+  "sd": 15.66170669201953,
+  "unit": "mmHg",
+  "n": 586,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in Mean Sitting Systolic Blood Pressure (msSBP)",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline, 10 weeks"
+ },
+ {
+  "nct": "NCT00818883",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "other or unstated",
+  "follow_up": "up to 12 weeks",
+  "sd": 15.590180242704058,
+  "unit": "mmHg",
+  "n": 587,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in Trough, Sitting, Clinic Systolic Blood Pressure",
+  "row": "Week 10 (n=295; n=292)",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline, Week 6 and Week 10."
+ },
+ {
+  "nct": "NCT04596631",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "27 to 52 weeks",
+  "sd": 1.4,
+  "unit": "%-points",
+  "n": 126,
+  "arms": 2,
+  "measure": "outcome 4",
+  "title": "Change From Baseline in HbA1c at Week 52 (Percentage Point)",
+  "row": "",
+  "registry_unit": "Percentage point",
+  "time_frame": "Baseline (Week 0), Week 52"
+ },
+ {
+  "nct": "NCT02607865",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "13 to 26 weeks",
+  "sd": 9.0,
+  "unit": "mmHg",
+  "n": 1682,
+  "arms": 4,
+  "measure": "outcome 28",
+  "title": "Change in SBP and DBP",
+  "row": "DBP: Week 26",
+  "registry_unit": "mmHg",
+  "time_frame": "Week 0, week 26, week 52, week 78"
+ },
+ {
+  "nct": "NCT03531905",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 16.60029676335875,
+  "unit": "percent",
+  "n": 116,
+  "arms": 2,
+  "measure": "outcome 1",
+  "title": "Percent Change From Baseline to Week 12/EOS in LDL-C (Comparing Ezetimibe With Placebo)",
+  "row": "",
+  "registry_unit": "Percent change",
+  "time_frame": "Baseline; Week 12"
+ },
+ {
+  "nct": "NCT01142908",
+  "populations": [
+   "Hypertension",
+   "Diabetes",
+   "Dyslipidaemia"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 1.8000000000000003,
+  "unit": "%-points",
+  "n": 148,
+  "arms": 2,
+  "measure": "outcome 19",
+  "title": "HBA1C in Diabetic Patients",
+  "row": "",
+  "registry_unit": "percentage of glycosylated hemoglobin",
+  "time_frame": "6 months"
+ },
+ {
+  "nct": "NCT03819764",
+  "populations": [
+   "Coronary or cerebrovascular disease"
+  ],
+  "outcome": "WALK",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 156.2649032892543,
+  "unit": "m",
+  "n": 60,
+  "arms": 2,
+  "measure": "outcome 25",
+  "title": "Six-Minute Walk Test (6MWT)",
+  "row": "",
+  "registry_unit": "Meters",
+  "time_frame": "end of treatment (8 weeks)"
+ },
+ {
+  "nct": "NCT04519658",
+  "populations": [
+   "Hypertension"
+  ],
+  "outcome": "SBP",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "up to 12 weeks",
+  "sd": 15.833276366433696,
+  "unit": "mmHg",
+  "n": 246,
+  "arms": 4,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in Mean Seated Systolic BP (SBP)",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "12 weeks"
+ },
+ {
+  "nct": "NCT04753606",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 22.03923955130939,
+  "unit": "percent",
+  "n": 120,
+  "arms": 3,
+  "measure": "outcome 2",
+  "title": "LS Mean Percent Change Iin Low-Density Lipoprotein Cholesterol (LDL-C) [Friedewald]",
+  "row": "",
+  "registry_unit": "percent change from baseline",
+  "time_frame": "8-Weeks"
+ },
+ {
+  "nct": "NCT02670915",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "baseline",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "not applicable",
+  "sd": 0.8234703931363246,
+  "unit": "%-points",
+  "n": 777,
+  "arms": 3,
+  "measure": "outcome 0",
+  "title": "Change in the Percentage of HbA1c",
+  "row": "Baseline",
+  "registry_unit": "Percentage of HbA1c",
+  "time_frame": "Week 0, Week 26"
+ },
+ {
+  "nct": "NCT01152385",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 1.1269631189882094,
+  "unit": "%-points",
+  "n": 222,
+  "arms": 4,
+  "measure": "outcome 0",
+  "title": "Change in Haemoglobin A1c (HbA1c)",
+  "row": "",
+  "registry_unit": "Percentage",
+  "time_frame": "from baseline to 4 months"
+ },
+ {
+  "nct": "NCT05135000",
+  "populations": [
+   "Pulmonary hypertension"
+  ],
+  "outcome": "WALK",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 41.67930451675028,
+  "unit": "m",
+  "n": 38,
+  "arms": 2,
+  "measure": "outcome 1",
+  "title": "Change From Baseline in Six Minute Walk Distance (6MWD)",
+  "row": "Week 25 n=28,10",
+  "registry_unit": "meters",
+  "time_frame": "Baseline, Weeks 13 and 25"
+ },
+ {
+  "nct": "NCT00422058",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "baseline",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "not applicable",
+  "sd": 0.362335861854322,
+  "unit": "%-points",
+  "n": 454,
+  "arms": 6,
+  "measure": "outcome 6",
+  "title": "Change From Baseline in HbA1c (Glycosylated Haemoglobin A1c) at Week 20",
+  "row": "Baseline",
+  "registry_unit": "percentage (%) of total haemoglobin",
+  "time_frame": "Week 0, week 20"
+ },
+ {
+  "nct": "NCT00413972",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SE of mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 20.340537134232488,
+  "unit": "percent",
+  "n": 389,
+  "arms": 4,
+  "measure": "outcome 0",
+  "title": "Percent Change in Low-density Lipoprotein Cholesterol (LDL-C) From Baseline to Endpoint After 8 Weeks of Treatment",
+  "row": "",
+  "registry_unit": "percent change of LDL-C",
+  "time_frame": "Baseline, 8 weeks"
+ },
+ {
+  "nct": "NCT03405246",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "SBP",
+  "vtype": "baseline",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "not applicable",
+  "sd": 6.801654626660881,
+  "unit": "mmHg",
+  "n": 55,
+  "arms": 2,
+  "measure": "outcome 3",
+  "title": "Child Average Systolic Blood Pressure",
+  "row": "Baseline Child Systolic Blood Pressure",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline and 12-months"
+ },
+ {
+  "nct": "NCT02061319",
+  "populations": [
+   "Heart failure"
+  ],
+  "outcome": "WALK",
+  "vtype": "baseline",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "not applicable",
+  "sd": 17.100292395160967,
+  "unit": "m",
+  "n": 52,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Changes in Exercise Capacity Measured by 6 Minute Walk Test",
+  "row": "Baseline",
+  "registry_unit": "meters walked",
+  "time_frame": "Baseline and 12 weeks."
+ },
+ {
+  "nct": "NCT02991118",
+  "populations": [
+   "Dyslipidaemia",
+   "Coronary or cerebrovascular disease"
+  ],
+  "outcome": "LDL",
+  "vtype": "change",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 36.3591367613066,
+  "unit": "mg/dL",
+  "n": 732,
+  "arms": 2,
+  "measure": "outcome 7",
+  "title": "Change From Baseline to Week 24 in LDL-C",
+  "row": "",
+  "registry_unit": "mg/dL",
+  "time_frame": "Baseline; Week 24"
+ },
+ {
+  "nct": "NCT01167881",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of mean",
+  "setting": "",
+  "follow_up": "27 to 52 weeks",
+  "sd": 0.8338558741918015,
+  "unit": "%-points",
+  "n": 1545,
+  "arms": 2,
+  "measure": "outcome 5",
+  "title": "The Change From Baseline in HbA1c After 52 Weeks of Treatment.",
+  "row": "",
+  "registry_unit": "percentage of HbA1c",
+  "time_frame": "baseline and 52 weeks"
+ },
+ {
+  "nct": "NCT02326220",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "percent change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 28.680655501574577,
+  "unit": "percent",
+  "n": 62,
+  "arms": 2,
+  "measure": "outcome 9",
+  "title": "Percent Change From Baseline in Calculated LDL-C (Pre-Apheresis) to Week 18",
+  "row": "",
+  "registry_unit": "Percent change",
+  "time_frame": "From Baseline to Week 18"
+ },
+ {
+  "nct": "NCT01617681",
+  "populations": [
+   "Hypertension",
+   "Chronic kidney disease"
+  ],
+  "outcome": "DBP",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "other or unstated",
+  "follow_up": "up to 12 weeks",
+  "sd": 8.687579036083454,
+  "unit": "mmHg",
+  "n": 126,
+  "arms": 4,
+  "measure": "outcome 1",
+  "title": "Change From Baseline in Mean Diastolic Blood Pressure (MDBP) at Week 6",
+  "row": "",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline, Week 6"
+ },
+ {
+  "nct": "NCT04970810",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 0.7531842970786458,
+  "unit": "%-points",
+  "n": 330,
+  "arms": 2,
+  "measure": "outcome 2",
+  "title": "Personalized A1C Goals",
+  "row": "Modified Goal",
+  "registry_unit": "% (percentage A1c)",
+  "time_frame": "Baseline to Month 1 Call"
+ },
+ {
+  "nct": "NCT02589639",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of mean",
+  "setting": "",
+  "follow_up": "13 to 26 weeks",
+  "sd": 0.6592915889343226,
+  "unit": "%-points",
+  "n": 266,
+  "arms": 3,
+  "measure": "outcome 0",
+  "title": "Change From Baseline in Glycosylated Haemoglobin A1c (HbA1c) After 16 Weeks of Treatment.",
+  "row": "",
+  "registry_unit": "percentage of HbA1c",
+  "time_frame": "Baseline and 16 weeks"
+ },
+ {
+  "nct": "NCT01819272",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 0.7334407521007442,
+  "unit": "%-points",
+  "n": 196,
+  "arms": 6,
+  "measure": "outcome 2",
+  "title": "Change in HbA1c (%) at 12 Weeks",
+  "row": "",
+  "registry_unit": "HbA1c (%)",
+  "time_frame": "Baseline and 12 weeks after the first dose of study medication"
+ },
+ {
+  "nct": "NCT02371759",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "DBP",
+  "vtype": "value",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "unclear",
+  "sd": 11.2940019879285,
+  "unit": "mmHg",
+  "n": 220,
+  "arms": 8,
+  "measure": "outcome 8",
+  "title": "Diastolic Blood Pressure at 10 Minutes",
+  "row": "",
+  "registry_unit": "milimeters of Hg",
+  "time_frame": "10th minute"
+ },
+ {
+  "nct": "NCT02911818",
+  "populations": [
+   "Obesity"
+  ],
+  "outcome": "LDL",
+  "vtype": "change",
+  "source": "SE of mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 13.284997658663611,
+  "unit": "mg/dL",
+  "n": 45,
+  "arms": 2,
+  "measure": "outcome 23",
+  "title": "Extension Study Secondary Outcome: Change in LDL Cholesterol",
+  "row": "",
+  "registry_unit": "mg/dL",
+  "time_frame": "Re-randomization and 12 weeks"
+ },
+ {
+  "nct": "NCT02036515",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "SBP",
+  "vtype": "baseline",
+  "source": "SE of least squares mean",
+  "setting": "other or unstated",
+  "follow_up": "not applicable",
+  "sd": 7.6943241962242075,
+  "unit": "mmHg",
+  "n": 462,
+  "arms": 3,
+  "measure": "outcome 6",
+  "title": "Change From Baseline in Sitting Systolic Blood Pressure at Week 26",
+  "row": "Baseline",
+  "registry_unit": "mmHg",
+  "time_frame": "Baseline and Week 26"
+ },
+ {
+  "nct": "NCT02460783",
+  "populations": [
+   "Diabetes",
+   "Obesity"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 0.31622776601683794,
+  "unit": "%-points",
+  "n": 40,
+  "arms": 2,
+  "measure": "outcome 8",
+  "title": "Mean Change in Glycosylated Hemoglobin (HbA1c)",
+  "row": "",
+  "registry_unit": "percentage",
+  "time_frame": "Week 0, Week 8"
+ },
+ {
+  "nct": "NCT03517111",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "DBP",
+  "vtype": "baseline",
+  "source": "SD",
+  "setting": "other or unstated",
+  "follow_up": "not applicable",
+  "sd": 7.084721726557341,
+  "unit": "mmHg",
+  "n": 142,
+  "arms": 4,
+  "measure": "outcome 24",
+  "title": "Diastolic Blood Pressure",
+  "row": "Baseline (T1) average diastolic blood pressure - Youth",
+  "registry_unit": "mm Hg",
+  "time_frame": "Week 0 (T1), Week 10-12 (T2), Week 24-26 (T3)"
+ },
+ {
+  "nct": "NCT01215097",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 0.5223747465555031,
+  "unit": "%-points",
+  "n": 300,
+  "arms": 2,
+  "measure": "outcome 1",
+  "title": "HbA1c Change From Baseline at Week 6",
+  "row": "",
+  "registry_unit": "Percent",
+  "time_frame": "Baseline and at week 6"
+ },
+ {
+  "nct": "NCT02058160",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "27 to 52 weeks",
+  "sd": 1.0685822382952095,
+  "unit": "%-points",
+  "n": 728,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "Change in Glycated Hemoglobin (HbA1c) From Baseline to Week 30",
+  "row": "",
+  "registry_unit": "percentage of HbA1c",
+  "time_frame": "Baseline, Week 30"
+ },
+ {
+  "nct": "NCT01753362",
+  "populations": [
+   "Diabetes"
+  ],
+  "outcome": "HBA1C",
+  "vtype": "baseline",
+  "source": "SD",
+  "setting": "",
+  "follow_up": "not applicable",
+  "sd": 0.9700193297043106,
+  "unit": "%-points",
+  "n": 66,
+  "arms": 2,
+  "measure": "outcome 0",
+  "title": "HbA1c",
+  "row": "baseline",
+  "registry_unit": "percent",
+  "time_frame": "26 weeks"
+ },
+ {
+  "nct": "NCT03193047",
+  "populations": [
+   "Dyslipidaemia"
+  ],
+  "outcome": "LDL",
+  "vtype": "change",
+  "source": "SE of least squares mean",
+  "setting": "",
+  "follow_up": "up to 12 weeks",
+  "sd": 20.49505590404193,
+  "unit": "mg/dL",
+  "n": 53,
+  "arms": 2,
+  "measure": "outcome 2",
+  "title": "Absolute Change From Baseline in LDL-C at Month 1 and Month 2",
+  "row": "Month 2",
+  "registry_unit": "milligrams per deciliter (mg/dL)",
+  "time_frame": "Baseline; Month 1 and Month 2"
+ }
+]

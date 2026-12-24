@@ -1,0 +1,53 @@
+{
+ "accessed": {
+  "2026-12-17": 578
+ },
+ "comparable": {
+  "completion_year_min": 2008,
+  "completion_year_median": 2019.0,
+  "completion_year_max": 2025,
+  "status": {
+   "COMPLETED": 264,
+   "TERMINATED": 36
+  },
+  "groups_median": 2.5,
+  "groups_max": 34,
+  "single_group": 43,
+  "participants_median": 217.5,
+  "participants_total": 205625
+ },
+ "difference": {
+  "absolute": [
+   1,
+   1,
+   2,
+   2,
+   48
+  ],
+  "absolute_median": 2,
+  "share_of_larger_min": 0.006024096385542169,
+  "share_of_larger_median": 0.08,
+  "share_of_larger_max": 0.2742857142857143,
+  "eu_larger": 3,
+  "ct_larger": 2
+ },
+ "structure_among_final_date_matched": {
+  "k": 19,
+  "n": 319,
+  "p": 0.05956112852664577,
+  "lo": 0.03845863912408411,
+  "hi": 0.0911450957045732
+ },
+ "post_hoc_bound_all_structure_exclusions_differ": {
+  "k": 24,
+  "n": 319,
+  "p": 0.07523510971786834,
+  "lo": 0.05107618282925923,
+  "hi": 0.10950250805531776
+ },
+ "title_rule": {
+  "comparable_trials": 5,
+  "comparable_sides": 10
+ },
+ "max_differing_for_rare": 7
+}

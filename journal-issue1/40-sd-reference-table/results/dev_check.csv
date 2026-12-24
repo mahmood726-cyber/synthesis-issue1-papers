@@ -1,0 +1,101 @@
+row,nct,outcome,value_type,source,setting,follow_up,sd,unit,n,correct,fault,note
+1,NCT00736879,DBP,change,SE of mean,other or unstated,13 to 26 weeks,8.146,mmHg,260,1,,
+2,NCT03478969,HBA1C,value,SD,,13 to 26 weeks,0.836,%-points,173,1,,
+3,NCT01286558,DBP,change,SE of least squares mean,ambulatory,up to 12 weeks,5.045,mmHg,212,1,,
+4,NCT00807092,HBA1C,change,SE of least squares mean,,up to 12 weeks,0.704,%-points,139,1,,
+5,NCT01517373,HBA1C,change,SD,,up to 12 weeks,0.767,%-points,291,0,n,n is 291 (whole-study denominators); the row title gives 270
+6,NCT02058147,HBA1C,change,SE of least squares mean,,27 to 52 weeks,0.823,%-points,1164,1,,
+7,NCT02964247,SBP,change,SD,other or unstated,13 to 26 weeks,13.081,mmHg,303,1,,
+8,NCT00626743,SBP,change,SD,other or unstated,unclear,5.486,mmHg,24,0,outcome,"maximal change within 8 hours, not a change at a time point"
+9,NCT05073835,DBP,change,SE of mean,other or unstated,over 52 weeks,10.119,mmHg,10,1,,
+10,NCT03078907,WALK,change,SD,,13 to 26 weeks,57.802,m,104,1,,
+11,NCT03693430,SBP,change,SD,other or unstated,over 52 weeks,13.972,mmHg,267,1,,
+12,NCT01155050,DBP,change,SE of mean,other or unstated,unclear,10.826,mmHg,126,1,,follow-up classed unclear (month written as a word)
+13,NCT00955747,HBA1C,change,SE of least squares mean,,27 to 52 weeks,0.934,%-points,356,1,,registry unit text is odd; values are percentage points
+14,NCT05197829,HBA1C,change,SD,,13 to 26 weeks,3.35,%-points,20,1,,
+15,NCT00477269,WALK,change,SD,,13 to 26 weeks,58.148,m,59,0,n;SD,n is 59; the row gives 33; arms weighted with the wrong n
+16,NCT04518306,DBP,change,SE of least squares mean,other or unstated,up to 12 weeks,8.263,mmHg,295,1,,
+17,NCT01131052,HBA1C,value,SD,,unclear,0.752,%-points,150,0,value type,time frame is baseline; classed as value at follow-up
+18,NCT05062161,SBP,value,SD,other or unstated,up to 12 weeks,12.956,mmHg,65,1,,sleep ambulatory reading; setting classed as other (title does not say)
+19,NCT00289887,SBP,change,SE of least squares mean,other or unstated,up to 12 weeks,13.036,mmHg,236,1,,
+20,NCT01001572,SBP,change,SE of least squares mean,other or unstated,up to 12 weeks,11.006,mmHg,651,1,,
+21,NCT01485614,HBA1C,change,SD,,over 52 weeks,1.392,%-points,89,1,,
+22,NCT01375764,LDL,change,SE of least squares mean,,up to 12 weeks,50.567,mg/dL,127,1,,
+23,NCT03496207,DBP,change,SD,other or unstated,13 to 26 weeks,8.484,mmHg,97,1,,
+24,NCT02439749,DBP,change,SD,ambulatory,over 52 weeks,9.254,mmHg,166,1,,
+25,NCT00467649,HBA1C,change,SE of mean,,27 to 52 weeks,0.587,%-points,97,1,,
+26,NCT00125853,SBP,value,SD,ambulatory,up to 12 weeks,8.714,mmHg,88,1,,
+27,NCT00812955,LDL,percent change,SE of mean,,up to 12 weeks,16.992,percent,227,1,,
+28,NCT01263470,HBA1C,change,SD,,up to 12 weeks,0.587,%-points,479,1,,
+29,NCT00993473,HBA1C,change,SE of least squares mean,,13 to 26 weeks,0.871,%-points,125,1,,
+30,NCT01894230,LDL,value,SD,,13 to 26 weeks,42.476,mg/dL,148,1,,3 months classed as 13 to 26 weeks
+31,NCT04084574,SBP,change,SD,other or unstated,up to 12 weeks,21.853,mmHg,28,1,,high blood pressure not counted as hypertension
+32,NCT00998881,HBA1C,change,SE of least squares mean,,up to 12 weeks,0.504,%-points,203,1,,
+33,NCT02030600,HBA1C,change,SD,,over 52 weeks,0.791,%-points,720,0,n,n is 720; the row gives 596
+34,NCT03423238,DBP,value,SD,other or unstated,unclear,13.645,mmHg,38,0,value type,time frame is baseline; classed as value at follow-up
+35,NCT03098979,WALK,change,SD,,13 to 26 weeks,63.777,m,243,1,,
+36,NCT01669928,DBP,value,SD,other or unstated,13 to 26 weeks,7.771,mmHg,192,1,,
+37,NCT00456521,SBP,change,SE of least squares mean,other or unstated,over 52 weeks,10.191,mmHg,675,1,,
+38,NCT00639223,LDL,percent change,SD,,up to 12 weeks,13.238,percent,43,1,,
+39,NCT00639457,DBP,baseline,SE of mean,other or unstated,not applicable,13.059,mmHg,21,1,,
+40,NCT00588692,DBP,change,SD,other or unstated,13 to 26 weeks,11.64,mmHg,50,1,,
+41,NCT04531462,HBA1C,change,SE of least squares mean,,27 to 52 weeks,0.595,%-points,126,1,,
+42,NCT04707469,DBP,change,SD,other or unstated,27 to 52 weeks,8.0,mmHg,1316,1,,
+43,NCT00422461,SBP,baseline,SD,ambulatory,not applicable,12.458,mmHg,132,0,outcome,minimum 24-hour systolic pressure taken as systolic pressure
+44,NCT00739674,DBP,change,SD,other or unstated,up to 12 weeks,9.543,mmHg,814,1,,
+45,NCT04657003,SBP,change,SE of least squares mean,other or unstated,over 52 weeks,12.968,mmHg,929,1,,
+46,NCT04596631,DBP,change,SD,other or unstated,27 to 52 weeks,8.979,mmHg,129,1,,
+47,NCT02157506,DBP,change,SD,other or unstated,unclear,8.406,mmHg,24,1,,
+48,NCT00392925,DBP,change,SD,other or unstated,13 to 26 weeks,7.922,mmHg,139,0,n,n is 139; the row gives 94
+49,NCT01087541,DBP,value,SD,other or unstated,13 to 26 weeks,11.743,mmHg,6830,1,,
+50,NCT03811574,DBP,change,SD,other or unstated,over 52 weeks,9.755,mmHg,391,1,,
+51,NCT00289887,SBP,change,SE of least squares mean,other or unstated,13 to 26 weeks,13.384,mmHg,212,1,,
+52,NCT01194245,HBA1C,change,SD,,13 to 26 weeks,0.428,%-points,221,1,,
+53,NCT02662569,LDL,percent change,SE of least squares mean,,up to 12 weeks,51.295,percent,981,1,,
+54,NCT01167881,DBP,change,SE of mean,other or unstated,over 52 weeks,8.339,mmHg,1545,1,,
+55,NCT04249778,HBA1C,baseline,SD,,not applicable,2.153,%-points,38,1,,
+56,NCT01166347,WALK,change,SD,,over 52 weeks,178.616,m,249,1,,
+57,NCT00116831,HBA1C,change,SE of mean,,over 52 weeks,0.924,%-points,632,1,,"model-adjusted estimate labelled SE of mean, as the record labels it"
+58,NCT00780559,WALK,change,SE of least squares mean,,27 to 52 weeks,65.546,m,72,1,,
+59,NCT01517412,HBA1C,change,SE of least squares mean,,13 to 26 weeks,1.098,%-points,440,1,,
+60,NCT03577990,SBP,change,SE of least squares mean,other or unstated,27 to 52 weeks,11.138,mmHg,77,0,value type,values at month 9 classed as change (measure title says change)
+61,NCT00923091,SBP,change,SE of least squares mean,other or unstated,13 to 26 weeks,11.532,mmHg,681,1,,
+62,NCT00700817,DBP,change,SE of least squares mean,other or unstated,27 to 52 weeks,8.325,mmHg,640,1,,
+63,NCT00530946,SBP,change,SD,other or unstated,up to 12 weeks,11.094,mmHg,165,1,,
+64,NCT03548987,DBP,change,SD,other or unstated,over 52 weeks,9.0,mmHg,766,1,,
+65,NCT02204657,HBA1C,value,SD,,27 to 52 weeks,0.496,%-points,50,1,,follow-up taken from gestational week
+66,NCT01615198,DBP,change,SE of least squares mean,other or unstated,up to 12 weeks,8.13,mmHg,586,1,,
+67,NCT01885208,HBA1C,change,SE of least squares mean,,over 52 weeks,1.207,%-points,809,1,,
+68,NCT01288469,LDL,change,SE of least squares mean,,up to 12 weeks,23.041,mg/dL,88,1,,
+69,NCT00759967,SBP,value,SD,other or unstated,13 to 26 weeks,15.572,mmHg,38,1,,
+70,NCT01087502,HBA1C,change,SD,,up to 12 weeks,0.7,%-points,233,1,,
+71,NCT02918279,HBA1C,change,SD,,27 to 52 weeks,0.3,%-points,231,1,,
+72,NCT01195090,HBA1C,change,SE of least squares mean,,13 to 26 weeks,0.926,%-points,119,1,,
+73,NCT05800145,SBP,value,SD,other or unstated,13 to 26 weeks,17.1,mmHg,12,1,,
+74,NCT01564485,SBP,value,SD,other or unstated,unclear,5.533,mmHg,147,1,,follow-up classed unclear (year written as a word)
+75,NCT04707313,HBA1C,change,SE of least squares mean,,13 to 26 weeks,0.391,%-points,497,1,,
+76,NCT00243919,WALK,change,SD,,27 to 52 weeks,72.518,m,408,1,,
+77,NCT04992065,LDL,percent change,SD,,up to 12 weeks,29.514,percent,253,1,,
+78,NCT06833190,DBP,value,SD,other or unstated,up to 12 weeks,7.371,mmHg,21,1,,
+79,NCT04916314,LDL,change,SD,,27 to 52 weeks,17.096,mg/dL,115,1,,
+80,NCT03830281,HBA1C,change,SE of least squares mean,,13 to 26 weeks,0.43,%-points,398,1,,
+81,NCT02911948,DBP,change,SD,other or unstated,13 to 26 weeks,9.0,mmHg,210,1,,
+82,NCT05132088,SBP,change,SD,other or unstated,over 52 weeks,13.675,mmHg,191,1,,
+83,NCT01336023,HBA1C,change,SD,,13 to 26 weeks,1.076,%-points,1660,1,,
+84,NCT01787617,SBP,value,SE of mean,other or unstated,up to 12 weeks,11.212,mmHg,99,1,,
+85,NCT03415178,LDL,percent change,SD,,13 to 26 weeks,25.93,percent,64,1,,
+86,NCT03574597,DBP,change,SD,other or unstated,over 52 weeks,10.4,mmHg,14859,1,,
+87,NCT02736474,LDL,change,SD,,13 to 26 weeks,27.069,mg/dL,21,1,,
+88,NCT01370005,DBP,change,SD,ambulatory,up to 12 weeks,4.993,mmHg,823,1,,
+89,NCT02409329,HBA1C,change,SD,,over 52 weeks,1.881,%-points,506,0,value type,HbA1c values at 15 months classed as change
+90,NCT02906917,HBA1C,change,SD,,27 to 52 weeks,0.9,%-points,489,1,,
+91,NCT03845075,SBP,value,SD,other or unstated,13 to 26 weeks,16.0,mmHg,12,1,,
+92,NCT03376789,HBA1C,change,SE of least squares mean,,13 to 26 weeks,0.565,%-points,219,1,,
+93,NCT01475461,HBA1C,change,SD,,up to 12 weeks,0.892,%-points,314,0,n,n is 314; the row gives 298
+94,NCT04191824,SBP,change,SD,other or unstated,13 to 26 weeks,18.081,mmHg,874,1,,
+95,NCT00701935,DBP,change,SD,other or unstated,13 to 26 weeks,8.023,mmHg,57,1,,
+96,NCT00842361,DBP,value,SD,other or unstated,up to 12 weeks,10.205,mmHg,65,1,,
+97,NCT01395329,SBP,value,SE of mean,other or unstated,up to 12 weeks,27.368,mmHg,84,0,n;value type,before and after groups pooled as separate arms; n counted twice
+98,NCT01204398,DBP,change,SD,ambulatory,up to 12 weeks,7.42,mmHg,25,1,,
+99,NCT04968184,DBP,change,SD,other or unstated,27 to 52 weeks,11.559,mmHg,283,1,,
+100,NCT01882907,HBA1C,change,SD,,13 to 26 weeks,0.964,%-points,223,1,,

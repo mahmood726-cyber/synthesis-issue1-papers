@@ -1,0 +1,22 @@
+{
+ "c6_at_least_twice": 2151,
+ "c6_flags": 4273,
+ "c6_more_groups_than_flow": 1763,
+ "c6_more_than_one_period": 2226,
+ "eligible_R3": 5418,
+ "eligible_R5": 3212,
+ "eligible_R6": 424,
+ "flags_R3": 24,
+ "flags_R5": 35,
+ "flags_R6": 3,
+ "new_trials_R3": 10,
+ "new_trials_R5": 6,
+ "new_trials_R6": 2,
+ "substring_not_word_excluded": 12,
+ "substring_not_word_unknown": 18,
+ "tierA_denominator_firing_rules_only": 48766,
+ "tierA_trials": 61,
+ "wider_analyses": 5418,
+ "wider_tierA_trials": 71,
+ "wider_trials_R3_total": 34
+}

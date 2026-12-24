@@ -1,0 +1,225 @@
+{
+ "automated_by_year": {
+  "2013": {
+   "k": 0,
+   "lower": 0.0,
+   "n": 1,
+   "p": 0.0,
+   "upper": 0.7934506856227626
+  },
+  "2019": {
+   "k": 0,
+   "lower": 0.0,
+   "n": 13,
+   "p": 0.0,
+   "upper": 0.22809537235419838
+  },
+  "2020": {
+   "k": 11,
+   "lower": 0.03833479110784351,
+   "n": 162,
+   "p": 0.06790123456790123,
+   "upper": 0.11748546641071589
+  },
+  "2021": {
+   "k": 24,
+   "lower": 0.04597908153798158,
+   "n": 354,
+   "p": 0.06779661016949153,
+   "upper": 0.09889361988555764
+  },
+  "2022": {
+   "k": 38,
+   "lower": 0.04664377840100097,
+   "n": 598,
+   "p": 0.06354515050167224,
+   "upper": 0.08601816711724752
+  },
+  "2023": {
+   "k": 22,
+   "lower": 0.02608469283188553,
+   "n": 560,
+   "p": 0.039285714285714285,
+   "upper": 0.05876443997356161
+  },
+  "2024": {
+   "k": 9,
+   "lower": 0.0371361580439053,
+   "n": 129,
+   "p": 0.06976744186046512,
+   "upper": 0.12728132889573412
+  },
+  "2025": {
+   "k": 1,
+   "lower": 0.002155992081812344,
+   "n": 82,
+   "p": 0.012195121951219513,
+   "upper": 0.0658933968841392
+  },
+  "2026": {
+   "k": 1,
+   "lower": 0.0044268315026814095,
+   "n": 40,
+   "p": 0.025,
+   "upper": 0.1288136896347409
+  }
+ },
+ "by_method_description": {
+  "Automated": {
+   "child": 645,
+   "female": 897,
+   "journals": 651,
+   "lacking": 106,
+   "lacking_with_no_age_or_sex_tag": 72,
+   "male": 238,
+   "older": 190,
+   "posted_baseline": 433,
+   "published_2019_2022": 1127,
+   "reports": 1939,
+   "single_linked_paper": 1312,
+   "year_first": "2013",
+   "year_last": "2026"
+  },
+  "Curated": {
+   "child": 1070,
+   "female": 1487,
+   "journals": 846,
+   "lacking": 49,
+   "lacking_with_no_age_or_sex_tag": 27,
+   "male": 463,
+   "older": 354,
+   "posted_baseline": 680,
+   "published_2019_2022": 520,
+   "reports": 3326,
+   "single_linked_paper": 2297,
+   "year_first": "2012",
+   "year_last": "2026"
+  },
+  "Manual": {
+   "child": 1905,
+   "female": 2493,
+   "journals": 882,
+   "lacking": 73,
+   "lacking_with_no_age_or_sex_tag": 23,
+   "male": 987,
+   "older": 395,
+   "posted_baseline": 1566,
+   "published_2019_2022": 1426,
+   "reports": 5683,
+   "single_linked_paper": 3548,
+   "year_first": "2005",
+   "year_last": "2026"
+  }
+ },
+ "crude_2019_2022": {
+  "Automated": {
+   "k": 73,
+   "lower": 0.05183106065792821,
+   "n": 1127,
+   "p": 0.064773735581189,
+   "upper": 0.08067333034393455
+  },
+  "Curated": {
+   "k": 27,
+   "lower": 0.03592704937037569,
+   "n": 520,
+   "p": 0.051923076923076926,
+   "upper": 0.07449082200412485
+  },
+  "Manual": {
+   "k": 16,
+   "lower": 0.006918144306873315,
+   "n": 1426,
+   "p": 0.011220196353436185,
+   "upper": 0.01814859200825317
+  }
+ },
+ "lacking_detail": {
+  "Automated|child": {
+   "has_an_adult_tag": 5,
+   "lacking": 28,
+   "no_Humans": 0,
+   "no_age_or_sex_tag": 15
+  },
+  "Automated|female": {
+   "lacking": 30,
+   "no_Humans": 0,
+   "no_age_or_sex_tag": 25,
+   "opposite_sex_tag_only": 0
+  },
+  "Automated|male": {
+   "lacking": 32,
+   "no_Humans": 0,
+   "no_age_or_sex_tag": 23,
+   "opposite_sex_tag_only": 3
+  },
+  "Automated|older": {
+   "has_Middle_Aged_or_Adult": 4,
+   "lacking": 17,
+   "no_Humans": 0,
+   "no_age_or_sex_tag": 10
+  },
+  "Curated|child": {
+   "has_an_adult_tag": 2,
+   "lacking": 13,
+   "no_Humans": 0,
+   "no_age_or_sex_tag": 6
+  },
+  "Curated|female": {
+   "lacking": 13,
+   "no_Humans": 0,
+   "no_age_or_sex_tag": 9,
+   "opposite_sex_tag_only": 1
+  },
+  "Curated|male": {
+   "lacking": 13,
+   "no_Humans": 0,
+   "no_age_or_sex_tag": 7,
+   "opposite_sex_tag_only": 1
+  },
+  "Curated|older": {
+   "has_Middle_Aged_or_Adult": 2,
+   "lacking": 10,
+   "no_Humans": 0,
+   "no_age_or_sex_tag": 5
+  },
+  "Manual|child": {
+   "has_an_adult_tag": 9,
+   "lacking": 21,
+   "no_Humans": 0,
+   "no_age_or_sex_tag": 5
+  },
+  "Manual|female": {
+   "lacking": 23,
+   "no_Humans": 0,
+   "no_age_or_sex_tag": 5,
+   "opposite_sex_tag_only": 2
+  },
+  "Manual|male": {
+   "lacking": 24,
+   "no_Humans": 2,
+   "no_age_or_sex_tag": 10,
+   "opposite_sex_tag_only": 3
+  },
+  "Manual|older": {
+   "has_Middle_Aged_or_Adult": 1,
+   "lacking": 5,
+   "no_Humans": 0,
+   "no_age_or_sex_tag": 3
+  }
+ },
+ "primary_journal_bootstrap": {
+  "journals": 651,
+  "lower": 0.0439621591541458,
+  "replicates": 4000,
+  "upper": 0.06602768903088392
+ },
+ "records_of_trials_without_report": {
+  "before_completion": 780,
+  "no_date": 615,
+  "not_medline": 1816,
+  "other_or_no_trial_number": 2239,
+  "publication_type": 1627,
+  "title_rule": 555
+ }
+}

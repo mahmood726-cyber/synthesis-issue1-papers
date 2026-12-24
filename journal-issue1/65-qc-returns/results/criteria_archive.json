@@ -1,0 +1,43 @@
+{
+ "url": "prsinfo.clinicaltrials.gov/ResultsDetailedReviewItems.pdf",
+ "captures_total": 120,
+ "captures_same_digest": 119,
+ "first": "20190509174801",
+ "last": "20240308031550",
+ "other_digests": [
+  [
+   "20220427131317",
+   "200",
+   "RRK2ASV7ODOC6IEKWTAKI77LYLJVHUU2"
+  ]
+ ],
+ "checked": {
+  "20190509174801": {
+   "sha256": "2935265899c1bfcf05581b1f68e8df61207a414e2e040250daa7d64288d1ad3d",
+   "printed_date": "27 June 2018"
+  },
+  "20201017003713": {
+   "sha256": "2935265899c1bfcf05581b1f68e8df61207a414e2e040250daa7d64288d1ad3d",
+   "printed_date": "27 June 2018"
+  },
+  "20210131132906": {
+   "sha256": "2935265899c1bfcf05581b1f68e8df61207a414e2e040250daa7d64288d1ad3d",
+   "printed_date": "27 June 2018"
+  },
+  "20220318184547": {
+   "sha256": "2935265899c1bfcf05581b1f68e8df61207a414e2e040250daa7d64288d1ad3d",
+   "printed_date": "27 June 2018"
+  },
+  "20230313032145": {
+   "sha256": "2935265899c1bfcf05581b1f68e8df61207a414e2e040250daa7d64288d1ad3d",
+   "printed_date": "27 June 2018"
+  }
+ },
+ "other_digest_check": {
+  "20220427131317": {
+   "bytes": 530365,
+   "full_bytes": 660017,
+   "is_truncated_copy": true
+  }
+ }
+}

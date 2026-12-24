@@ -1,0 +1,122 @@
+{
+ "as_of": "20261216",
+ "n_groups_total": 3064,
+ "a_groups": 236,
+ "a_lacks": 15,
+ "repackager": {
+  "labels": 3306,
+  "lacking_openfda": 135,
+  "extra_groups": 25
+ },
+ "discontinued_brand": {
+  "groups": 602,
+  "single generic label": 92,
+  "none carries a box section": 304,
+  "labels disagree": 36,
+  "all carry a box section": 170
+ },
+ "lacking_label_age_days": {
+  "n": 36,
+  "median": 749.5,
+  "min": 7,
+  "max": 4426,
+  "over_730": 20,
+  "over_365": 29
+ },
+ "lacking_per_group": [
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   1,
+   16
+  ],
+  [
+   1,
+   18
+  ],
+  [
+   1,
+   23
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   2,
+   22
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   14
+  ],
+  [
+   16,
+   23
+  ]
+ ],
+ "groups_with_all_generics_lacking": 2,
+ "adjudication": {
+  "A_reasons": {
+   "A0": 1,
+   "A1": 10,
+   "A2": 3,
+   "A3": 1
+  },
+  "B_reasons": {
+   "B0": 8,
+   "B1": 5,
+   "B2": 3
+  },
+  "lacking_labels_by_reason": {
+   "A1": 31,
+   "A2": 3,
+   "A3": 1,
+   "A0": 1
+  },
+  "n_adjusted": 235,
+  "k_adjusted": 14,
+  "k_strict_no_A2": 11,
+  "wilson_adjusted": [
+   0.03581541011450673,
+   0.09750088672070278
+  ],
+  "verdict_adjusted": "intermediate",
+  "wilson_strict": [
+   0.026335229786064604,
+   0.08185980029074517
+  ],
+  "verdict_strict": "intermediate"
+ },
+ "distinct_ingredient_sets_discordant": 14
+}

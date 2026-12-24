@@ -1,0 +1,1 @@
+Extraction re-run from data/raw on 17 December 2026 (Amendment 2 rules): results/table.csv and data/rows.json identical (SHA-256).

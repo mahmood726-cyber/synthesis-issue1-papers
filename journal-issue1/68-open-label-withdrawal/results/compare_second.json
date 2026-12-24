@@ -1,0 +1,16 @@
+{
+ "agree_counts": 2207,
+ "agree_counts_pct": 98.83564711150918,
+ "both": 2233,
+ "differ_complete": 0,
+ "differ_ctl_n": 0,
+ "differ_ctl_unreasoned": 0,
+ "differ_ctl_w": 19,
+ "differ_exp_n": 0,
+ "differ_exp_unreasoned": 0,
+ "differ_exp_w": 22,
+ "first_only": 182,
+ "first_parsed": 2415,
+ "second_only": 14,
+ "second_parsed": 2247
+}
