@@ -1,0 +1,12 @@
+# What a person must do (study 48)
+
+1. Fill every `[OWNER TO CONFIRM]` in manuscript.md: authors, affiliations, ORCID, funding, ethics statement or exemption, competing interests (the owner is the journal's editor: independent handling editor required, no role in decisions), author contributions, public repository address. Then rebuild: `python code/build_manuscript.py`, `python code/make_docx.py`.
+2. Human validation (the main gap). Give `human_check/rater_sheet_PRIVATE.csv` (446 records: 296 flagged, 150 unflagged; private, not to be shared or committed) and `human_check/reading_instructions.md` to two raters who have not seen the flag status, plus an adjudicator. Return the sheets; join them to `human_check/human_key_PRIVATE.json`; report agreement (kappa), the share of flagged judged Yes with Wilson 95% interval, and the share of unflagged judged Yes. Add the result as a labelled amendment; do not rewrite the plan files. Decision rule from the plan: below about 0.8 the flag stays "not shown to identify true inconsistencies".
+3. Read the registry's current data-element definitions of Time Frame, Study Start Date and Primary Completion Date (the page could not be retrieved on 24 December) and state whether the assumption "time frame runs from each participant's start" matches. Add the definition (with access date) to Methods.
+4. Forward-citation and Embase searches for earlier work (Jones 2017 and the registry-publication discrepancy papers); update S2.
+5. An independent person re-implements the parser from the plan text and compares flags on the full set (Draft 1 step 6, not done).
+6. Independent reviewer and non-owner handling editor; confirm the STROBE and RECORD item numbers in S5 against the published checklists.
+7. Decide whether a downstream link beyond registry hygiene exists (Draft 1 section 14 item 1). Without one the paper is a data-quality note.
+8. Decide on a public deposit of the plan, hashes and aggregate results before submission. Note that the plan cannot be shown to precede the results by any public timestamp.
+9. Public statements elsewhere (repository text, INDEX or workbook entries) that describe this study as "kill test passed" or give 6.57% should be reconciled with the 5.89% corrected figure and the provisional-agreement finding; they were not edited.
+10. For JATS and the journal's checks (gate items 10), build from manuscript.md once owner facts are filled; not done here.

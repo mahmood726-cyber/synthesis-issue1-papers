@@ -50,3 +50,6 @@ Other points:
 7. **The 82% reading.** The pre-set wording is kept. The paper adds that the 2015 figure and ours measure different things, so neither closeness nor distance between them can be read as similarity or difference in the registry.
 8. **Added after the run, post hoc:** `code/posthoc_checks.py` counts (a) the strata that would change if "ratio" were matched only as a whole word, since the frozen rule also matches it inside words such as "concentration", and (b) the reporting status of first primary outcomes. The frozen rule is unchanged.
 9. `build_jats.py` was added, and `build_manuscript.py` and `verify_numbers.py` were extended for the text that follows the human check, before any verdict.
+
+## F. Layout and bookkeeping only (25 December 2026, layout)
+After the third fresh review: the Limitations section was split into headed paragraphs with no change of content, and `verify_numbers.py` now prints its abstract word-counting rule. No rule, threshold, sample, sheet or frozen file was changed. No verdict has been seen.

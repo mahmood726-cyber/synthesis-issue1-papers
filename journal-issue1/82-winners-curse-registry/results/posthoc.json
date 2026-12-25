@@ -1,0 +1,163 @@
+{
+ "S7a_cold": {
+  "n": 5219,
+  "estimates": {
+   "median_power": 0.17007504575308752,
+   "share_power_lt_80": 0.9336314677571322,
+   "share_power_lt_50": 0.8060451005467221,
+   "share_significant": 0.2822227690584771,
+   "typeS_given_sig": 0.016917108536264484,
+   "exaggeration_just_sig": 1.406084856127003
+  },
+  "ci95_cold": {
+   "median_power": [
+    0.17007504575308752,
+    0.18272714524068567
+   ],
+   "exaggeration_just_sig": [
+    1.3842638893746122,
+    1.424783653546962
+   ],
+   "typeS_given_sig": [
+    0.015457525293191065,
+    0.01791491578939738
+   ],
+   "share_power_lt_80": [
+    0.9150673674330193,
+    0.941149651192458
+   ]
+  }
+ },
+ "S7b_cold": {
+  "n": 5219,
+  "estimates": {
+   "median_power": 0.17007504575308752,
+   "share_power_lt_80": 0.9403565480826565,
+   "share_power_lt_50": 0.812069992871656,
+   "share_significant": 0.2769518377205413,
+   "typeS_given_sig": 0.01737177721629052,
+   "exaggeration_just_sig": 1.4072105767665513
+  },
+  "ci95_cold": {
+   "median_power": [
+    0.17007504575308752,
+    0.17007504575308752
+   ],
+   "exaggeration_just_sig": [
+    1.4072033777138455,
+    1.4077023545852818
+   ],
+   "typeS_given_sig": [
+    0.017371403372294213,
+    0.017393981057739132
+   ],
+   "share_power_lt_80": [
+    0.9403530930878703,
+    0.9404409515967722
+   ]
+  }
+ },
+ "share_exact_p_among_P": 0.6536005009392611,
+ "obs_share_sig_exact_p": 0.33473845564284344,
+ "obs_share_sig_not_exact_p": 0.6453362255965293,
+ "analyses_per_trial": {
+  "median": 1.0,
+  "mean": 2.254376058723885,
+  "max": 376,
+  "share_trials_with_1": 0.6151891586674195,
+  "share_analyses_from_trials_with_4plus": 0.44658735128365684
+ },
+ "by_analyses_per_trial_n1": {
+  "n_analyses": 2179,
+  "n_trials": 2179,
+  "obs_share_sig": 0.4694814134924277,
+  "estimates": {
+   "median_power": 0.3411402673765531,
+   "share_power_lt_80": 0.7306441971459461,
+   "share_power_lt_50": 0.5889150555668901,
+   "share_significant": 0.44893281876901314,
+   "typeS_given_sig": 0.01049026336740185,
+   "exaggeration_just_sig": 1.2188965384500516
+  },
+  "ci95_cold": {
+   "median_power": [
+    0.30536320422982716,
+    0.3784472920430324
+   ],
+   "exaggeration_just_sig": [
+    1.1894506779179534,
+    1.2531234410983871
+   ],
+   "typeS_given_sig": [
+    0.007876012314463712,
+    0.012765678068424713
+   ],
+   "share_power_lt_80": [
+    0.7112619131548862,
+    0.7516264942747297
+   ]
+  }
+ },
+ "by_analyses_per_trial_n2_3": {
+  "n_analyses": 2240,
+  "n_trials": 993,
+  "obs_share_sig": 0.4825892857142857,
+  "estimates": {
+   "median_power": 0.3784472920430324,
+   "share_power_lt_80": 0.7177031015112574,
+   "share_power_lt_50": 0.5763832081974425,
+   "share_significant": 0.468341002490077,
+   "typeS_given_sig": 0.007185414872345268,
+   "exaggeration_just_sig": 1.2079408019371347
+  },
+  "ci95_cold": {
+   "median_power": [
+    0.32304115977680503,
+    0.4169515356782877
+   ],
+   "exaggeration_just_sig": [
+    1.173520323190921,
+    1.2529732739674118
+   ],
+   "typeS_given_sig": [
+    0.0060794228830372155,
+    0.01017473462626427
+   ],
+   "share_power_lt_80": [
+    0.6932565633565182,
+    0.7394231911036928
+   ]
+  }
+ },
+ "by_analyses_per_trial_n4plus": {
+  "n_analyses": 3566,
+  "n_trials": 370,
+  "obs_share_sig": 0.40044868199663486,
+  "estimates": {
+   "median_power": 0.20991598853037377,
+   "share_power_lt_80": 0.774251222312782,
+   "share_power_lt_50": 0.6582877461715763,
+   "share_significant": 0.3881836404645027,
+   "typeS_given_sig": 0.017048034880736855,
+   "exaggeration_just_sig": 1.3574280714093554
+  },
+  "ci95_cold": {
+   "median_power": [
+    0.14669893785543722,
+    0.30536320422983715
+   ],
+   "exaggeration_just_sig": [
+    1.2657709656554568,
+    1.4679638225049139
+   ],
+   "typeS_given_sig": [
+    0.011459904812683741,
+    0.02303752273709384
+   ],
+   "share_power_lt_80": [
+    0.722683175094122,
+    0.8192503088062678
+   ]
+  }
+ }
+}

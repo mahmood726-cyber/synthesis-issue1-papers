@@ -1,0 +1,8 @@
+# frozen 2026-12-24T23:58:03Z before code/analyse.py was run on the real data
+d0884c3542b6d5b56b89e053dcf6eb93421f7de03b176847356bcf39bb24b866 *PROTOCOL.md
+271de67651a5f41e1f2e23dea39233e004b186cad6aeb1dd35e5615e3d042732 *PROTOCOL_POSTHOC.md
+c5d8b0380a0ce319cd5f7b1399ef225a59ae4c8c6f0491bd9b0aec63a08dfad5 *KILL_TEST_24dec.md
+3b628dc0569885f511abe82be1841d0331124149d83b150b0b2e5c7510e88b3a *code/common.py
+ed8a47274f0a32fb8ee27f9e9b1f4ab7e4ca242600b34fd21b6c7de5d6c730d4 *code/analyse.py
+d93d7967f04af37858cc4d369d2096694974f4254b9c2e59f65be9c921daabea *code/extract.py
+adaa9f5a5174804b7960b2703950322b2114b5acdf67a9feb9171e4a2c21ed39 *tests/test_all.py

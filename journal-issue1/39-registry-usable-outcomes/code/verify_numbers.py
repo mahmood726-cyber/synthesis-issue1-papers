@@ -340,7 +340,7 @@ for h, rel in frozen:
 expect(hashlib.sha256((ROOT / "PROTOCOL.md").read_bytes()).hexdigest()
        == (ROOT / "PROTOCOL.sha256").read_text().split()[0], "protocol hash")
 
-print(f"checks {checked}, abstract words {words}, mismatches {len(problems)}")
+print(f"checks {checked}, abstract words {words} (counted as whitespace-separated tokens of the Abstract block, ** markers removed, section labels included), mismatches {len(problems)}")
 for x in problems:
     print(" -", x)
 sys.exit(1 if problems else 0)

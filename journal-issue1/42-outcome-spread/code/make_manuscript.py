@@ -15,6 +15,7 @@ H = json.loads((ROOT / "results/posthoc.json").read_text(encoding="utf-8"))
 HP, HR = H["planned"], H["revised"]
 RB = json.loads((ROOT / "results/robustness.json").read_text(encoding="utf-8"))
 AU = RB["audit"]
+EX = json.loads((ROOT / "results/extra_sensitivity.json").read_text(encoding="utf-8"))
 CVA = "change CV ratio on absolute means"
 CV = "CV ratio, final values"
 VR = "variability ratio, change from baseline"
@@ -89,13 +90,13 @@ assert s5["label_swap_null"]["ratio_97.5"] < HP[big]["ratio"] and s5["equal_true
 assert MP["primary: CV ratio, final values"]["verdict_0.95_1.05"] == "no material change"
 assert MP["primary: variability ratio, change from baseline"]["verdict_0.95_1.05"] == "inconclusive"
 
-abstract = f"""**Background.** If a treatment helps some patients much more than others, outcomes may spread out more in the treated group than in the placebo group. In this meta-epidemiological study we compared spread across placebo-controlled trials with results posted on ClinicalTrials.gov.
+abstract = f"""**Background.** If a treatment helps some patients much more than others, outcomes may spread out more in the treated group than in the placebo group. We compared spread across placebo-controlled trials with results posted on ClinicalTrials.gov.
 
-**Methods.** Randomised parallel-group trials; one primary continuous outcome per trial, extracted by automated rules. The protocol and code were deposited publicly on the day of analysis, before the planned comparison. We pooled the ratio of coefficients of variation (final values) and of standard deviations (changes from baseline) in multilevel models with cluster-robust errors. No material change meant a 95% interval within 0.90 to 1.10 (0.95 to 1.05 added after review).
+**Methods.** Randomised parallel-group trials; one primary continuous outcome per trial, automatically extracted. The protocol and code were deposited publicly on the day of analysis, before the planned comparison. We pooled the ratio of coefficients of variation (final values) and of standard deviations (changes from baseline) in multilevel models. No material change meant a 95% interval within 0.90 to 1.10 (0.95 to 1.05 added after review).
 
-**Results.** The extraction failed its audit. An AI check of 80 rows judged {AU['wrong']} wrong in kind ({pc(rw['rate'])}; exact 95% CI {pc(rw['ci_low'])} to {pc(rw['ci_high'])}; planned limit 4 of 80), and no person has checked any row, so all results are provisional. Of {n(F['trials downloaded'])} trials, {n(C['eligible trials'])} were eligible. Provisionally, the coefficient-of-variation ratio for final values was {est(a)} ({n(a['trials'])} trials) and the standard deviation ratio for changes {est(b)} ({n(b['trials'])}): no material change at 0.90 to 1.10; at 0.95 to 1.05 the second was inconclusive. Removing the flagged trials (revised extraction) moved neither ratio by more than 0.001. Post hoc, the change ratio scaled by the absolute mean change was {est(cva)}, but in {pc(NZ['share_of_same_direction_not_above_half_sd'])} of the {n(NZ['same_direction'])} trials used a mean change lay within half a standard deviation of zero, where that ratio is unstable. The log standard deviation ratio rose with the log mean ratio (slope {rf['estimate']:.2f} for final values), so the coefficient-of-variation ratio over-corrects. Where groups differed by more than 0.5 standard deviations the change ratio was {est(HP[big])}, above arm-label swapping or equal-spread nulls (97.5th percentiles {s5['label_swap_null']['ratio_97.5']:.2f}, {s5['equal_true_sd_null']['ratio_97.5']:.2f}) and below the {s5['predicted_from_mean_sd_link']['ratio']:.2f} predicted by the mean-spread link.
+**Results.** The extraction failed its audit. An AI check of 80 rows judged {AU['wrong']} wrong in kind ({pc(rw['rate'])}; exact 95% CI {pc(rw['ci_low'])} to {pc(rw['ci_high'])}; planned limit 4 of 80), no person has checked any row, so all results are provisional. Of {n(F['trials downloaded'])} trials, {n(C['eligible trials'])} were eligible. The coefficient-of-variation ratio for final values was {est(a)} ({n(a['trials'])} trials) and the standard deviation ratio for changes {est(b)} ({n(b['trials'])}): no material change at 0.90 to 1.10; at 0.95 to 1.05 the second was inconclusive. Removing the flagged trials in the 80 sampled rows moved neither ratio by more than 0.001; unsampled errors are unbounded. Post hoc, the change ratio scaled by the absolute mean change was {est(cva)}, but in {pc(NZ['share_of_same_direction_not_above_half_sd'])} of the {n(NZ['same_direction'])} trials used a mean change lay within half a standard deviation of zero, where that ratio is unstable. The log standard deviation ratio rose with the log mean ratio (slope {rf['estimate']:.2f} for final values), so the coefficient-of-variation ratio over-corrects. Where groups differed by more than 0.5 standard deviations the change ratio was {est(HP[big])}, above arm-label swapping or equal-spread nulls (97.5th percentiles {s5['label_swap_null']['ratio_97.5']:.2f}, {s5['equal_true_sd_null']['ratio_97.5']:.2f}) and below the {s5['predicted_from_mean_sd_link']['ratio']:.2f} predicted by the mean-spread link.
 
-**Conclusions.** Until a person checks the extraction these results are not findings about spread. If it holds, relative spread did not differ materially for final values, and for changes the answer depends on the scale of the ratio. Neither shows whether treatments affect patients equally.""" 
+**Conclusions.** Until a person checks the extraction these results are not findings about spread. If it holds, relative spread did not differ materially for final values, and for changes the answer depends on the scale of the ratio. Neither shows equal effects across patients.""" 
 
 THIRD = (ROOT / "third_sample.txt").read_text(encoding="utf-8").strip()
 words = len(re.sub(r"\*\*[A-Za-z]+\.\*\*", "", abstract).split())
@@ -126,6 +127,16 @@ drop = [("Trials downloaded", F["trials downloaded"]),
         ("Eligible trials", C["eligible trials"])]
 assert drop[0][1] - sum(v for _, v in drop[1:-1]) == drop[-1][1], "flow does not add up"
 t4 = "\n".join(f"| {k} | {n(v)} |" for k, v in drop)
+_ex_rows = []
+for _lab, _blk in (("Last eligible primary outcome (revised rules)", EX["last_outcome"]),
+                   ("Trimmed: 5% at each end removed, planned extraction", EX["trimmed_planned"]),
+                   ("Trimmed: 5% at each end removed, revised extraction", EX["trimmed_revised"])):
+    _cells = []
+    for _k in (CV, VR):
+        _d = _blk[_k]
+        _cells.append(f"{est(_d)}; {n(_d['trials'])}; {_d['verdict']}")
+    _ex_rows.append("| " + " | ".join([_lab] + _cells) + " |")
+t_extra = "\n".join(_ex_rows)
 
 rows5 = [CVA, "change CV ratio, both means above 0.5 SD", "change CV ratio, both means above 1.0 SD",
          "change: SD ratio at equal means", "final: SD ratio at equal means", big, bign,
@@ -204,13 +215,14 @@ t_marg = "\n".join(
     f"| {name} | {v['ratio']:.3f} ({v['low']:.3f} to {v['high']:.3f}) | {v['verdict_0.90_1.10']} | {v['verdict_0.95_1.05']} |"
     for name, v in MP.items())
 
-t_dev = """| Version | When (UTC, 17 December 2026, repository commit times) | Trigger | Change | Result of the AI check of 80 sampled rows |
+t_dev = """| Version | When (UTC; 17 December 2026 rows are repository commit times, later rows are dates) | Trigger | Change | Result of the AI check of 80 sampled rows |
 |---|---|---|---|---|
 | Frozen rules (`extract.py`) | frozen 18:51; planned results committed 19:04 | none | none | First sample: numbers matched in 80 of 80; at least 10 trials wrong in kind (limit 4) |
 | Revised rules, version 2 (`extract_v2.py`) | 19:38, before the revised analysis was run | The first check | Pre-treatment measurements excluded; more wording for change scores; post-treatment rows treated as levels; clock times ignored; Bayesian and repeated-measures model estimates excluded | Second sample: 3 clearly wrong, 3 doubtful in a first AI check; a separate AI review judged the limit exceeded |
 | Revised rules, version 3 (`extract_v3.py`) | 20:28, before it was run | The separate AI review | Rows naming a change used where present; baseline rows imply levels; shift outcomes are changes; means adjusted for baseline and before-treatment values excluded | Third sample: 9 wrong, 12 doubtful (limit 4); no further revision |
 | Post hoc analyses (`posthoc.py`) | 20:28 | An AI reviewer had computed some of them first | Mean-scaled change ratio, ratio at equal means, subsets by standardised difference | not applicable |
-| Post hoc robustness analyses (`robustness.py`) | 23 December 2026, not yet committed | Independent review | Flagged-row table, contamination bounds, null simulations, narrower margin | not applicable |"""
+| Post hoc robustness analyses (`robustness.py`) | 23 December 2026, local commit on 25 December 2026 | Independent review | Flagged-row table, contamination bounds, null simulations, narrower margin | not applicable |
+| Post hoc sensitivity analyses (`extra_sensitivity.py`, Table E) | 25 December 2026, local commit | Second independent review | Last instead of first eligible primary outcome; 5% trimming at each end | not applicable |"""
 
 manuscript = f"""# Do active treatments change the spread of outcomes? A meta-epidemiological study of placebo-controlled trials in a trial registry
 
@@ -243,7 +255,7 @@ We asked a narrower question at larger scale: in placebo-controlled trials regis
 
 **Checks.** A second implementation in R, using metafor [12], re-derived both primary ratios and agreed within the planned tolerance of 0.001. It was written by the same AI system and used the same extracted data, so it checks the model and not the extraction. The protocol set a limit of 4 wrong rows in 80 randomly drawn group rows, above which the extraction rules would be revised. A human check is planned: [HUMAN CHECK NOT YET DONE].
 
-**Deviations from the protocol (Table D).** The planned error limit was 4 wrong rows in 80, above which the rules would be revised. All three samples were checked by an AI system, not a person, against the raw registry records. In every sample the numbers matched the registry; the errors were in the kind of row (for example pre-treatment measurements taken as outcomes, change scores classed as final values, model-adjusted means posted as means). {THIRD} The planned results remain primary and the latest revision is shown beside them.
+**Deviations from the protocol (Table D).** The planned error limit was 4 wrong rows in 80, above which the rules would be revised. The rules were revised twice, after results were seen, and still failed the limit in the latest AI-checked sample (Results, Extraction audit). We did not revise them again. The planned results remain primary and the latest revision is shown beside them.
 
 **Table D. Versions of the extraction rules and analyses.**
 
@@ -253,7 +265,7 @@ We asked a narrower question at larger scale: in placebo-controlled trials regis
 
 ## Results
 
-**Extraction audit (read first).** The extraction failed its own audit, and every estimate below is provisional. In the latest sample of 80 rows, an AI check against the raw registry records found the numbers copied correctly in all 80 but judged {AU['wrong']} rows wrong in kind ({pc(rw['rate'], 1)}; exact 95% CI {pc(rw['ci_low'], 1)} to {pc(rw['ci_high'], 1)}), against a planned limit of 4 of 80 (5%); one-sided exact P = {AU['p_value_rate_above_5pct_wrong']:.3f} for a rate above 5%. Setting aside the three most arguable calls leaves {AU['wrong_excluding_arguable']} ({pc(rwa['rate'], 1)}; {pc(rwa['ci_low'], 1)} to {pc(rwa['ci_high'], 1)}; P = {AU['p_value_rate_above_5pct_wrong_excluding_arguable']:.2f}), still above 4 but not statistically distinguishable from 5%. Counting the {AU['doubtful']} doubtful rows as wrong would give {AU['wrong'] + AU['doubtful']} ({pc(rwd['rate'], 1)}; {pc(rwd['ci_low'], 1)} to {pc(rwd['ci_high'], 1)}). The check was done by an AI system, not a person, and the three samples were different random draws; Table A lists the rows judged wrong, and the doubtful rows are in the supplement.
+**Extraction audit.** The extraction failed its own audit, and every estimate below is provisional. In the latest sample of 80 rows, an AI check against the raw registry records found the numbers copied correctly in all 80 but judged {AU['wrong']} rows wrong in kind ({pc(rw['rate'], 1)}; exact 95% CI {pc(rw['ci_low'], 1)} to {pc(rw['ci_high'], 1)}), against a planned limit of 4 of 80 (5%); one-sided exact P = {AU['p_value_rate_above_5pct_wrong']:.3f} for a rate above 5%. Setting aside the three most arguable calls leaves {AU['wrong_excluding_arguable']} ({pc(rwa['rate'], 1)}; {pc(rwa['ci_low'], 1)} to {pc(rwa['ci_high'], 1)}; P = {AU['p_value_rate_above_5pct_wrong_excluding_arguable']:.2f}), still above 4 but not statistically distinguishable from 5%. Counting the {AU['doubtful']} doubtful rows as wrong would give {AU['wrong'] + AU['doubtful']} ({pc(rwd['rate'], 1)}; {pc(rwd['ci_low'], 1)} to {pc(rwd['ci_high'], 1)}). The check was done by an AI system, not a person, and the three samples were different random draws; Table A lists the rows judged wrong, and the doubtful rows are in the supplement.
 
 **Table A. Rows judged wrong in kind by the AI check of the third sample.**
 
@@ -277,7 +289,7 @@ We asked a narrower question at larger scale: in placebo-controlled trials regis
 |---|---|---|---|---|---|---|---|
 {t1}
 
-**Revised extraction (deviation).** The latest rules gave {n(C2['eligible trials'])} eligible trials. The coefficient-of-variation ratio was {est(a2)} in {n(a2['trials'])} trials and the change-from-baseline ratio {est(b2)} in {n(b2['trials'])}; without bounded scales the latter was {est(bnd2)}. All three provisional verdicts were unchanged.
+**Revised extraction (deviation).** The latest rules gave {n(C2['eligible trials'])} eligible trials. The coefficient-of-variation ratio was {est(a2)} in {n(a2['trials'])} trials and the change-from-baseline ratio {est(b2)} in {n(b2['trials'])}; without bounded scales the latter was {est(bnd2)} in {n(bnd2['trials'])} trials. All three provisional verdicts were unchanged.
 
 **Secondary results.** The unscaled standard deviation ratio for final values was {est(fv)} in {n(fv['trials'])} trials. The log standard deviation ratio rose with the log ratio of means: slope {rf['estimate']:.2f} (95% CI {rf['low']:.2f} to {rf['high']:.2f}) for final values and {rc['estimate']:.2f} ({rc['low']:.2f} to {rc['high']:.2f}) for changes. A coefficient-of-variation ratio assumes a slope of 1, so it over-corrects for the observed relation. Results by therapy area are in Table 3; by outcome type and drug in the supplement. These are many comparisons without adjustment and should be read as descriptive.
 
@@ -297,7 +309,7 @@ We asked a narrower question at larger scale: in placebo-controlled trials regis
 
 **Negative control.** Comparing two placebo groups within {pp['trials']} trials gave {est(pp)}. This interval is too wide to show whether the method is free of bias. The other planned control, duplicate same-treatment groups, had too few pairs.
 
-**Scale and size of effect (post hoc, Table 5).** The change-from-baseline result depended on the scale. Relative to the absolute mean change, treatment groups were less spread; this remained material or inconclusive when means near zero were removed by requiring both to exceed half a standard deviation. The standard deviation ratio expected at equal means was {HP['change: SD ratio at equal means']:.3f} for changes and {HP['final: SD ratio at equal means']:.3f} for final values. In trials whose groups differed more on average, the change standard deviation ratio was higher. About {pc(NZ['share_of_same_direction_not_above_half_sd'])} of the {n(NZ['same_direction'])} change-from-baseline trials whose two mean changes had the same sign had a mean change within 0.5 standard deviations of zero in at least one group ({n(NZ['same_direction_both_above_half_sd'])} had both above); counting all {n(NZ['change_trials'])} change trials, {pc(NZ['share_of_all_change_trials_not_in_that_subset'])} were outside that subset. The mean-scaled ratio is unstable for these trials, which is why the first row of Table 5 should not be read as a finding on its own. Figure 1 shows the main estimates.
+**Scale and size of effect (post hoc, Table 5).** The change-from-baseline result depended on the scale. Relative to the absolute mean change, treatment groups were less spread; this remained material or inconclusive when means near zero were removed by requiring both to exceed half a standard deviation. The standard deviation ratio expected at equal means was {HP['change: SD ratio at equal means']:.3f} for changes and {HP['final: SD ratio at equal means']:.3f} for final values. In trials whose groups differed more on average, the change standard deviation ratio was higher. In {pc(NZ['share_of_same_direction_not_above_half_sd'])} of the {n(NZ['same_direction'])} change-from-baseline trials whose two mean changes had the same sign, the mean change in at least one group was within 0.5 standard deviations of zero ({n(NZ['same_direction_both_above_half_sd'])} had both above). The mean-scaled ratio is unstable for these trials, which is why the first row of Table 5 should not be read as a finding on its own. Figure 1 shows the main estimates.
 
 **Contamination, nulls and margins (post hoc).** Removing the {AU['wrong']} trials judged wrong changed neither primary ratio by more than 0.001 in the latest revised extraction (Table B). Random removal of trials at the observed wrong rate, or at its upper exact limit, kept the final-value verdict in every draw and the change verdict in {pc(key(CTs, 'random removal of 11')['share_same_verdict'])} and {pc(key(CTs, 'random removal of 20')['share_same_verdict'])} of draws. Contamination concentrated in the most extreme effects could move the verdicts: removing the most extreme {pc(rw['rate'])} of trials at either end gave change ratios from {[v for k, v in CTs.items() if k.startswith('worst case, 11')][0]['ratio']:.3f} to {[v for k, v in CTs.items() if k.startswith('worst case, 11')][1]['ratio']:.3f}. The negative control and the subset nulls are in Table N. Swapping arm labels at random gave ratios centred on 1 with the confidence interval excluding 1 in {pc(nc['CV ratio, final values']['share_ci_excludes_1'])} and {pc(nc['SD ratio, changes']['share_ci_excludes_1'])} of replicates, so the model's intervals are close to calibrated under that null. The rise of the change standard deviation ratio with the cut-off (1.094 and 1.141, and 1.194 and 1.258 without bounded scales, which were not simulated) is not what selection on the size of the difference alone produces: neither null reached the observed ratios in the two main subsets, and the highest values reached by either null were {max(s5['label_swap_null']['ratio_97.5'], s5['equal_true_sd_null']['ratio_97.5']):.2f} and {max(s8['label_swap_null']['ratio_97.5'], s8['equal_true_sd_null']['ratio_97.5']):.2f} at the 97.5th percentile. The observed ratios were, however, below what the link between mean and spread in the same trials predicts ({s5['predicted_from_mean_sd_link']['ratio']:.2f} and {s8['predicted_from_mean_sd_link']['ratio']:.2f}), so the rise is compatible with the mean-spread relation rather than with a greater spread of true effects. The nulls assume normally distributed data and, for the equal-spread null, independence of spread from the mean; they do not model sponsor clustering.
 
@@ -312,6 +324,14 @@ We asked a narrower question at larger scale: in placebo-controlled trials regis
 | Analysis | 2.5th to 97.5th percentile of the null | Comparison |
 |---|---|---|
 {t_null}
+
+**Outcome choice and trimming (post hoc, Table E).** Taking the last instead of the first eligible primary outcome changed the outcome used in {n(EX['last_outcome']['trials_with_different_outcome'])} of {n(EX['last_outcome']['eligible_last'])} trials; both verdicts at 0.90 to 1.10 were unchanged. Removing the 5% of trials at each end of the log ratio, which also removes some real extremes and so narrows the intervals, left both verdicts unchanged in both extractions. These checks do not address extraction errors that lie within the trimmed range.
+
+**Table E. One-outcome and trimmed sensitivity analyses (estimate, 95% CI; trials; verdict at 0.90 to 1.10).**
+
+| Analysis | CV ratio, final values | Variability ratio, change from baseline |
+|---|---|---|
+{t_extra}
 
 **Table 5. Post hoc analyses, planned and latest revised extraction (estimate, 95% CI; trials).**
 
@@ -333,21 +353,21 @@ The earlier cross-medicine estimate of 0.89 is a variance ratio, about 0.94 (0.9
 
 **Bounded scales.** Many outcomes are rating scales with a floor and a ceiling, which can compress spread when a group moves towards one end. Without them, change-from-baseline outcomes showed more spread under treatment, and the estimate was above 1.10 with an interval crossing it (inconclusive at 0.90 to 1.10, material at 0.95 to 1.05).
 
-**Limitations.** Each is classed F (addressed by analysis or text in this version), H (needs a person) or X (fundamental to the design or data). F-open means fixable but not yet done.
+**Limitations.** Each is classed F (addressed by analysis or text in this version), H (needs a person) or X (fundamental to the design or data, or cannot be fixed after the fact).
 
 - **H, and X if the check still fails.** Extraction was automated, all three versions failed the planned error limit on an AI check, the revisions were made after results were seen, and no person has checked any version. If a person's check of the latest sample still finds more than 4 wrong rows, the paper cannot make a finding about outcome spread and must be recast as a report of why registry extraction fails.
 - **F.** Relative and absolute measures of spread disagree for changes from baseline, and neither is scale-free across mixed outcomes; both are reported, with the mean-spread slope.
 - **F.** Selection on observed differences can bias the subsets; null simulations were added, but they assume normal data and do not model sponsor clustering.
 - **X.** Averaging across unlike drugs and diseases, including treatments with little effect, can hide differences in particular ones.
-- **F.** Implausible values posted in the registry remain in the primary data; their influence is shown by the 3-fold exclusion and by the contamination bounds, which cannot bound errors that the AI check missed.
+- **F.** Implausible values posted in the registry remain in the primary data; their influence is shown by the 3-fold exclusion, by 5% trimming at each end (Table E) and by the contamination bounds, which cannot bound errors that the AI check missed.
 - **X.** About 8 in 10 downloaded trials contributed nothing, mostly because no primary outcome was posted as a mean with a standard deviation or error. The results do not describe all placebo-controlled trials, and unregistered trials and trials without posted results are absent.
 - **H.** The registry does not link results groups to protocol arms; {n(C['eligible trials'] - C['both groups matched by exact arm label'])} of the {n(C['eligible trials'])} eligible trials were linked by rules other than an exact label, and a person should spot-check them.
 - **H.** Change and final values were told apart from free text. Mislabelled standard errors and standard deviations, and count outcomes missed by the text rules, may remain.
-- **F-open.** One outcome per trial was used (the first primary outcome in registry order); this may favour the scale the sponsor listed first.
+- **F.** One outcome per trial was used (the first eligible primary outcome in registry order), which may favour the scale the sponsor listed first. Using the last eligible primary outcome instead changed the outcome in {n(EX['last_outcome']['trials_with_different_outcome'])} trials and did not change either verdict (Table E).
 - **F.** The planned negative control (two placebo groups) was uninformative; the arm-label swap gives a calibration of the pipeline's null but not of the extraction.
 - **H.** The second implementation was written by the same AI system on the same extracted data, so it checks the model, not the eligibility rules; an independent reimplementation of the rules is needed.
 - **F.** The margin of 0.90 to 1.10 is a judgement; verdicts at 0.95 to 1.05 are also given.
-- **F.** Pre-specification was thin: protocol freeze, three rule versions and the analyses occurred on one calendar day, and one AI system did all of it.
+- **X.** Pre-specification was thin: protocol freeze, three rule versions and the analyses occurred on one calendar day, and one AI system did all of it.
 
 ## Data and code availability
 

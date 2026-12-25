@@ -1,0 +1,64 @@
+{
+ "last_outcome": {
+  "eligible_first": 3283,
+  "eligible_last": 3283,
+  "trials_with_different_outcome": 878,
+  "CV ratio, final values": {
+   "trials": 1327,
+   "sponsors": 591,
+   "ratio": 1.0068354223010227,
+   "low": 0.980437973202525,
+   "high": 1.0339436000105633,
+   "verdict": "no material change"
+  },
+  "variability ratio, change from baseline": {
+   "trials": 1875,
+   "sponsors": 730,
+   "ratio": 1.0462589411296563,
+   "low": 1.01700471821744,
+   "high": 1.0763546641282218,
+   "verdict": "no material change"
+  }
+ },
+ "first_outcome_rebuild_matches_results_v3": true,
+ "trimmed_planned": {
+  "CV ratio, final values": {
+   "removed": 128,
+   "trials": 1163,
+   "sponsors": 531,
+   "ratio": 1.0210031046283423,
+   "low": 1.004897985705503,
+   "high": 1.037366334184508,
+   "verdict": "no material change"
+  },
+  "variability ratio, change from baseline": {
+   "removed": 188,
+   "trials": 1695,
+   "sponsors": 674,
+   "ratio": 1.0293875468664895,
+   "low": 1.0192256724751125,
+   "high": 1.0396507370841204,
+   "verdict": "no material change"
+  }
+ },
+ "trimmed_revised": {
+  "CV ratio, final values": {
+   "removed": 132,
+   "trials": 1201,
+   "sponsors": 547,
+   "ratio": 1.0252815875063572,
+   "low": 1.0091585591044179,
+   "high": 1.041662208773664,
+   "verdict": "no material change"
+  },
+  "variability ratio, change from baseline": {
+   "removed": 186,
+   "trials": 1691,
+   "sponsors": 670,
+   "ratio": 1.0341626333439917,
+   "low": 1.0240113703102194,
+   "high": 1.0444145282107384,
+   "verdict": "no material change"
+  }
+ }
+}

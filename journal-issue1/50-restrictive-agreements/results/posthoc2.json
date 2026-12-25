@@ -1,0 +1,29 @@
+{
+ "heterogeneity_industry_vs_non_industry": {
+  "diff": 0.073177,
+  "hi": 0.124505,
+  "industry_est": 0.008942,
+  "lo": 0.000924,
+  "non_industry_est": -0.064235,
+  "p_two_sided_bootstrap": 0.047,
+  "reps_ok": 2000
+ },
+ "logit_cluster_robust": {
+  "converged": true,
+  "hi": 1.040649,
+  "lo": 0.467336,
+  "or": 0.697375,
+  "sponsors": 340,
+  "studies": 20626
+ },
+ "normalised_names": {
+  "est": -0.018811,
+  "hi": 0.013091,
+  "lo": -0.051922,
+  "mixed_sponsors": 721,
+  "records_in_mixed": 25160,
+  "reps_ok": 2000,
+  "sponsors_exact": 4564,
+  "sponsors_normalised": 4549
+ }
+}

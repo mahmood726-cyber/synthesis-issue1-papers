@@ -68,3 +68,16 @@ def test_manuscript_numbers_match_results():
 def test_references_all_resolved():
     d = json.loads((ROOT / "results" / "reference_check.json").read_text(encoding="utf-8"))
     assert d["references"] == 13 and d["resolved_and_agree"] == 13
+
+
+def test_extra_sensitivity_consistent_with_saved_results():
+    """extra_sensitivity.json (25 Dec 2026): rebuilt first-outcome analysis matches results_v3.json; trimming removes about 5% per end."""
+    ex = json.loads((ROOT / "results" / "extra_sensitivity.json").read_text(encoding="utf-8"))
+    assert ex["first_outcome_rebuild_matches_results_v3"] is True
+    assert ex["last_outcome"]["eligible_first"] == ex["last_outcome"]["eligible_last"] > 0
+    r3 = json.loads((ROOT / "results" / "results_v3.json").read_text(encoding="utf-8"))["primary"]
+    for name, d in ex["trimmed_revised"].items():
+        full = r3[name]["trials"]
+        assert d["trials"] + d["removed"] == full
+        assert 0.08 < d["removed"] / full < 0.12
+        assert d["low"] <= d["ratio"] <= d["high"]

@@ -1,0 +1,15 @@
+{
+ "denominator_v1_1": 137711,
+ "flagged_v1_1": 8117,
+ "flagged_v1_1_not_flagged_v1_2": 25,
+ "flagged_with_age_like_flagging_duration": 27,
+ "flagged_with_over_n_years_flagging_duration": 7,
+ "parser_v1_2_post_hoc": {
+  "flagged": 8092,
+  "hi": 0.06006575413569565,
+  "lo": 0.05757943304173595,
+  "n": 137595,
+  "prop": 0.05881027653621135
+ },
+ "studies_lost_from_denominator_v1_2": 116
+}

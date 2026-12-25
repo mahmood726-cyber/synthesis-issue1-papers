@@ -25,6 +25,9 @@ This project has journal paper work in [journal-issue1/](journal-issue1/README.m
 - `76-baseline-balance`: DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
 - `77-delay-approval`: DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
 - `78-baseline-continuous`: DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- `48-timeframe-mismatch`: DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- `50-restrictive-agreements`: DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- `82-winners-curse-registry`: DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
 
 Portfolio target: 40 papers at PMC flagship quality.
 <!-- journal-issue1:end -->

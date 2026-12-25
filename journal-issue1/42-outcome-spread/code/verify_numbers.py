@@ -21,7 +21,7 @@ def load(name):
     return json.loads((ROOT / "results" / name).read_text(encoding="utf-8"))
 
 
-FILES = {n: load(n) for n in ("results.json", "results_v3.json", "posthoc.json", "robustness.json", "counts.json", "counts_v3.json")}
+FILES = {n: load(n) for n in ("results.json", "results_v3.json", "posthoc.json", "robustness.json", "counts.json", "counts_v3.json", "extra_sensitivity.json")}
 MAN = json.loads((ROOT / "data" / "manifest.json").read_text(encoding="utf-8"))
 TEXT = {n: (ROOT / n).read_text(encoding="utf-8") for n in ("manuscript.md", "supplement.md")}
 ALL = "\n".join(TEXT.values())

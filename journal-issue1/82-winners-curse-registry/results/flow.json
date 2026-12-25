@@ -1,0 +1,58 @@
+{
+ "rows_outcome_analyses": 332185,
+ "rows_outcomes": 679979,
+ "rows_studies": 616515,
+ "analyses_joined": 332185,
+ "analyses_without_outcome_match": 0,
+ "outcome_types": {
+  "SECONDARY": 234896,
+  "PRIMARY": 87140,
+  "OTHER_PRE_SPECIFIED": 8873,
+  "POST_HOC": 1276
+ },
+ "with_est_ci95_in_scope_scale": 153652,
+ "by_scale_and_outcome_type": [
+  [
+   "diff",
+   "SECONDARY",
+   94329
+  ],
+  [
+   "diff",
+   "PRIMARY",
+   21599
+  ],
+  [
+   "diff",
+   "OTHER_PRE_SPECIFIED",
+   2936
+  ],
+  [
+   "diff",
+   "POST_HOC",
+   266
+  ],
+  [
+   "ratio",
+   "SECONDARY",
+   25267
+  ],
+  [
+   "ratio",
+   "PRIMARY",
+   8322
+  ],
+  [
+   "ratio",
+   "OTHER_PRE_SPECIFIED",
+   785
+  ],
+  [
+   "ratio",
+   "POST_HOC",
+   148
+  ]
+ ],
+ "primary_total": 87140,
+ "primary_with_est_ci95_any_param": 39838
+}

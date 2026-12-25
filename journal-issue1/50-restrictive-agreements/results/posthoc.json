@@ -1,0 +1,124 @@
+{
+ "nc_background_by_sponsor_era": {
+  "clusters": 4564,
+  "est": -0.080959,
+  "hi": 0.012186,
+  "lo": -0.218726,
+  "reps_ok": 2000,
+  "strata_mixed": 826,
+  "studies": 36943,
+  "studies_in_mixed_strata": 19509
+ },
+ "s12_sponsor_indicator_logit": {
+  "converged": true,
+  "hi": 0.806769,
+  "lo": 0.602815,
+  "or": 0.697375,
+  "sponsors": 340,
+  "studies": 20626
+ },
+ "s1_primary_by_sponsor_era_industry_split": {
+  "industry": {
+   "clusters": 2151,
+   "est": 0.005929,
+   "hi": 0.026904,
+   "lo": -0.015064,
+   "reps_ok": 2000,
+   "strata_mixed": 507,
+   "studies": 23749,
+   "studies_in_mixed_strata": 12607
+  },
+  "non_industry": {
+   "clusters": 2413,
+   "est": -0.082236,
+   "hi": -0.011352,
+   "lo": -0.130566,
+   "reps_ok": 2000,
+   "strata_mixed": 319,
+   "studies": 13194,
+   "studies_in_mixed_strata": 6902
+  }
+ },
+ "standardised_prevalence": {
+  "by_year": {
+   "2008": {
+    "industry_share": 0.685714,
+    "standardised_to_2009_mix": 0.791273
+   },
+   "2009": {
+    "industry_share": 0.924974,
+    "standardised_to_2009_mix": 0.899281
+   },
+   "2010": {
+    "industry_share": 0.876672,
+    "standardised_to_2009_mix": 0.888965
+   },
+   "2011": {
+    "industry_share": 0.827446,
+    "standardised_to_2009_mix": 0.869238
+   },
+   "2012": {
+    "industry_share": 0.734505,
+    "standardised_to_2009_mix": 0.835738
+   },
+   "2013": {
+    "industry_share": 0.657258,
+    "standardised_to_2009_mix": 0.829708
+   },
+   "2014": {
+    "industry_share": 0.649924,
+    "standardised_to_2009_mix": 0.820139
+   },
+   "2015": {
+    "industry_share": 0.613611,
+    "standardised_to_2009_mix": 0.816405
+   },
+   "2016": {
+    "industry_share": 0.609521,
+    "standardised_to_2009_mix": 0.804202
+   },
+   "2017": {
+    "industry_share": 0.510659,
+    "standardised_to_2009_mix": 0.806822
+   },
+   "2018": {
+    "industry_share": 0.62023,
+    "standardised_to_2009_mix": 0.801795
+   },
+   "2019": {
+    "industry_share": 0.609745,
+    "standardised_to_2009_mix": 0.774148
+   },
+   "2020": {
+    "industry_share": 0.612296,
+    "standardised_to_2009_mix": 0.733236
+   },
+   "2021": {
+    "industry_share": 0.617233,
+    "standardised_to_2009_mix": 0.717153
+   },
+   "2022": {
+    "industry_share": 0.601938,
+    "standardised_to_2009_mix": 0.743293
+   },
+   "2023": {
+    "industry_share": 0.589037,
+    "standardised_to_2009_mix": 0.733061
+   },
+   "2024": {
+    "industry_share": 0.577481,
+    "standardised_to_2009_mix": 0.723113
+   },
+   "2025": {
+    "industry_share": 0.531651,
+    "standardised_to_2009_mix": 0.7272
+   },
+   "2026": {
+    "industry_share": 0.517857,
+    "standardised_to_2009_mix": 0.716393
+   }
+  },
+  "industry_share_2009": 0.924974
+ },
+ "timing_year_gap_restricted_minus_not": -0.454872
+}

@@ -1,0 +1,27 @@
+{
+ "cohort_rows_actual_start_any_pcd_type": 272168,
+ "cohort_unparseable_dates": 0,
+ "design_outcomes_primary_rows": 1215660,
+ "design_outcomes_rows": 3874985,
+ "interventional": 470517,
+ "interventional_start_actual": 275854,
+ "interventional_start_actual_pcd_actual": 186443,
+ "interventional_start_actual_pcd_actual_not_withdrawn": 183884,
+ "interventional_withdrawn": 14100,
+ "outcome_type_values": {
+  "other": 218311,
+  "primary": 1215660,
+  "secondary": 2441014
+ },
+ "primary_outcome_rows_with_time_frame_in_cohort": 631133,
+ "results_primary_outcome_rows_with_time_frame_in_cohort": 113625,
+ "snapshot_zip_name": null,
+ "studies_distinct_nct": 616515,
+ "studies_rows": 616515,
+ "study_type": {
+  "(null)": 997,
+  "EXPANDED_ACCESS": 1083,
+  "INTERVENTIONAL": 470517,
+  "OBSERVATIONAL": 143918
+ }
+}

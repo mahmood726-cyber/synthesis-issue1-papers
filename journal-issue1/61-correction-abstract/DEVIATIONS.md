@@ -22,3 +22,6 @@ An added scoring of the human check, declared before any row was answered: see `
 
 ## 24 December 2026: wording only
 One Results sentence was reworded for clarity (review F8). No number, rule, threshold or frozen file changed.
+
+## 25 December 2026: wording only
+One Methods sentence in the abstract was shortened to meet the 350-word limit under a strict whitespace count (review F1). No number, rule, threshold or frozen file changed.

@@ -38,3 +38,18 @@ planned extraction, to match Table 5.
 `NOVELTY_SEARCH_23dec.md`.
 **Timing record.** Protocol freeze, three rule versions and the analyses all fell on 17 December 2026 (commits 18:51 to 20:39 UTC).
 The repository creation time (18:58 UTC) is the owner's record, not an external timestamp.
+
+## 4. Post hoc sensitivity analyses after the second independent review (25 December 2026)
+**Trigger.** `REVIEW_fresh_23dec_second.md` (F items 3 to 8).
+**Changes.** New code `code/extra_sensitivity.py` (writes `results/extra_sensitivity.json`): (a) the last instead of the first eligible
+primary outcome per trial under the latest revised rules, built by editing the source text of `extract.trial` at run time so no frozen
+file is touched, with a check that the first-outcome rebuild equals `results_v3.json`; (b) pooling after removing the 5% of trials at each
+end of the log ratio, on the planned and latest revised extraction. Both are post hoc and labelled so (Table E). Manuscript wording: abstract
+sentence on contamination now says "in the 80 sampled rows"; "both means above 0.5 SD" paragraph restated on one denominator; revised
+bounded-scale count added; "(read first)" removed from a heading. Abstract kept at 349 words by shortening other phrases
+("with cluster-robust errors" and "Provisionally," dropped, two phrases reworded).
+**Not changed.** No extraction rule, analysis code, frozen file or earlier result file was edited.
+
+## 5. Text-only changes after the third independent review (25 December 2026)
+**Trigger.** `REVIEW_fresh_24dec_third.md` (F items 1 to 4). Abstract shortened to 348 words (whitespace count including labels); Table D header and rows corrected, with a row added for the 25 December post hoc analyses; one limitation relabelled X; Methods deviations paragraph shortened. The earlier statement of 349 words above counted without the bold labels.
+**Not changed.** No extraction rule, analysis code, frozen file or result file was edited.

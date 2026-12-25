@@ -55,3 +55,9 @@ Python 3.13.13. API 2.0.5, data time stamp 2026-12-15T10:00:05, unchanged during
 
 ## 8. Edits after the second fresh review of 23 December 2026 (24 December 2026; no verdict returned, no rule, threshold or sample changed)
 - Abstract wording only: tier labels and the word 'analyses' added in templates/manuscript.md. CHECKS item 13 aligned with the manuscript. PROTOCOL.md and AMENDMENT_3.md unchanged.
+
+## 9. Edits after the third fresh review of 24 December 2026 (25 December 2026; no verdict returned, no rule, threshold or sample changed)
+- Wording only: "run once" changed to "first run" in the Protocol paragraph and Table 1; the Limitations closing paragraph recast as plain prose. PROTOCOL.md and AMENDMENT_3.md unchanged.
+
+## 10. Edits after the fourth fresh review of 25 December 2026 (25 December 2026; no verdict returned, no rule, threshold or sample changed)
+- Wording only, in templates/manuscript.md: Limitations merged into one paragraph; "owner" changed to "authors" there. PROTOCOL.md and AMENDMENT_3.md unchanged.

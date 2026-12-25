@@ -1,0 +1,43 @@
+{
+ "ai_reading": {
+  "drawn_flagged_under_frozen_run": 60,
+  "flagged_N": 0,
+  "flagged_U": 15,
+  "flagged_U_with_open_marker": 15,
+  "flagged_Y": 44,
+  "flagged_Y_with_open_marker": 6,
+  "flagged_Y_without_open_marker": 38,
+  "flagged_now": 59,
+  "flagged_without_marker": 38,
+  "items": 90,
+  "ppv": 0.7457627118644068,
+  "ppv_hi": 0.839440224267631,
+  "ppv_lo": 0.6220385597107273,
+  "ppv_upper_if_unclear_yes": 1.0,
+  "unflagged": 31,
+  "unflagged_N": 31,
+  "unflagged_U": 0,
+  "unflagged_Y": 0,
+  "unflagged_yes_upper95": 0.11025539546043596
+ },
+ "frozen_vs_corrected": {
+  "corrected_flagged": 8117,
+  "corrected_prop": 0.058942277668450595,
+  "frozen_flagged": 8125,
+  "frozen_flagged_with_upper_bound_over_100_years": 7,
+  "frozen_prop": 0.05900037034078614,
+  "only_in_corrected": 0,
+  "only_in_frozen": 8
+ },
+ "open_phrasing": {
+  "denominator": 137711,
+  "denominator_open": 31027,
+  "flagged": 8117,
+  "flagged_fixed": 5157,
+  "flagged_open": 2960,
+  "hi_over_all": 0.03846370461877563,
+  "lo_over_all": 0.03645807831705937,
+  "prop_fixed_only_over_all": 0.03744798890429958,
+  "prop_fixed_only_within_fixed": 0.048339019909264744
+ }
+}

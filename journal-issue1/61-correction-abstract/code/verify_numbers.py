@@ -147,7 +147,7 @@ for c in sorted(claims + fixed, key=len, reverse=True):
     left = left.replace(c, " ")
 left = re.sub(r"\[\d+(?:,\d+)*\]", " ", left)
 stray = re.findall(r"(?<![A-Za-z])\d+(?:[.,]\d+)*", left)
-words = len(re.sub(r"\*\*[A-Z]\w+\.\*\*", "", md[md.index("## Abstract"):md.index("**Keywords")]).split()) - 2
+words = len(md[md.index("## Abstract"):md.index("**Keywords")].split()) - 2  # whitespace count, bold labels included, "##" and "Abstract" heading tokens excluded
 for m in re.finditer(r"(?<![A-Za-z])\d+(?:[.,]\d+)*", left):
     if "-v" in sys.argv: print(repr(left[max(0, m.start() - 60):m.end() + 30]))
 report = {"claims_checked": len(claims), "missing": missing, "unexplained_numbers": stray, "abstract_words": words,
