@@ -31,3 +31,8 @@ two unknown outcomes and 7,708 records with a known outcome. The article uses th
 - code/posthoc3.py -> results/posthoc3.json (post hoc): 95% sponsor-bootstrap intervals for each year's proportion within industry and other lead sponsors, for Table 2. Frozen functions used unchanged; point estimates equal those already in results/results.json.
 - Manuscript text only: pilot record count reconciled (7710 records, 7708 known); abstract lists 2023 and 2024 and separates post hoc estimates; "(12.4%)" added in the Discussion; conclusion labels 5.4 post hoc; web sources moved to numbered references 9 to 13.
 - verify_numbers.py extended (Table 2 intervals, 12.4%, pilot counts, 2023 and 2024 in the abstract). No frozen file, rule or study-year number changed; protocol hashes match.
+
+## Added 26 December 2026 (after results)
+- Frozen fetch.py and analyse.py (protocol repository, tag v1.0) rerun unchanged on the 22 December 2026 snapshot (run 26 December): results/rerun_22dec.json. Yearly numerators and denominators identical to the 17 December run; posted records 39,542 against 39,535; bootstrap limits differ slightly (sponsor keys are renumbered on each download).
+- code/posthoc_rerun_time.py -> results/posthoc_rerun_time.json (post hoc): days to a QC-met version among first submissions not meeting QC criteria.
+- Manuscript: added Dobbins et al. 2017 (reference 14, cited out of numerical order until renumbering), the rerun and the time-to-pass paragraphs. manuscript.docx and the supplement were not rebuilt.

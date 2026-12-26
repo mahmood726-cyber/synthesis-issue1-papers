@@ -20,7 +20,7 @@
 
 ClinicalTrials.gov has accepted summary results since 2008 [1], and United States regulations require them for certain trials [2]. Staff of the National Library of Medicine (NLM) review each submission for apparent errors, deficiencies and inconsistencies. A submission with major problems is returned to the sponsor or investigator, who corrects and resubmits it [1,3]. Each further cycle takes work and can delay final posting.
 
-NLM staff reported that, for results first submitted from 1 May 2017 and reviewed by 30 September 2018, 31% (862 of 2780) of industry records and 17% (582 of 3486) of other records passed the first review cycle [3]. Single institutions have described their own time to posting [4] and a gain in first-cycle success after introducing a checklist [5]. Other work on the results database has examined whether results are reported at all and on time [6]. On 17 December 2026, searching PubMed, Europe PMC, OpenAlex, Consensus and the web, we found no study giving the first-submission figure for all sponsors for 2019 to 2025. We read abstracts and search summaries rather than all full texts, so this does not establish that none exists.
+In an earlier sample of four weeks of submissions in 2015, NLM staff found major issues in 240 of 358 initial results submissions [14]. They later reported that, for results first submitted from 1 May 2017 and reviewed by 30 September 2018, 31% (862 of 2780) of industry records and 17% (582 of 3486) of other records passed the first review cycle [3]. Single institutions have described their own time to posting [4] and a gain in first-cycle success after introducing a checklist [5]. Other work on the results database has examined whether results are reported at all and on time [6]. On 17 December 2026, searching PubMed, Europe PMC, OpenAlex, Consensus and the web, we found no study giving the first-submission figure for all sponsors for 2019 to 2025. We read abstracts and search summaries rather than all full texts, so this does not establish that none exists.
 
 We asked how often the first version of a results submission did not meet NLM's QC criteria, by year from 2019 to 2025, and whether the proportion changed between the first and last of those years.
 
@@ -53,6 +53,10 @@ Secondary analyses, without a decision rule, were: each year; the proportion wit
 Before freezing, the method was applied to 7710 records first submitted from 1 May 2017 to 31 August 2018, outside the study window; 7708 had a known outcome (3519 industry and 4189 other sponsors) and 2 did not. The proportion meeting QC criteria at first submission was 27.2% (956 of 3519) for industry and 14.3% (598 of 4189) for other sponsors, 2 to 4 points below NLM's 31.0% and 16.7% [3]. NLM used its own review-cycle records with a different cut-off, and the difference in record numbers (7708 against 6266) is unexplained, and the 2 records without a known outcome are not in either figure. The pilot shows that the two measures behave similarly, not that they agree record by record.
 
 A second program was written by a separate AI instance from the protocol text, without sight of the study code, with its own download. It reproduced the flow counts, yearly results and point estimates, and matched the study file on the submission date, QC-met date and primary outcome of all 45,699 records; its bootstrap limits for the primary comparison differed by less than 0.2 points. It also read a registry field the protocol did not use, the date major QC comments were first posted: 10,572 records with posted results had one, and none of them was classed as meeting the criteria at first submission.
+
+### Rerun on a later snapshot (post hoc)
+
+On 26 December 2026 the frozen code was run again, unchanged, on the registry as of 22 December 2026. There were again 45,699 eligible records (39,542 posted), and the number not meeting QC criteria and the denominator were identical in every year. The bootstrap limits for the primary comparison were 7.9 to 12.3 points. We then added, post hoc, the number of days to a QC-met version among first submissions that did not meet the criteria, counting those with no such version as longer than any observed time (every record had at least 350 days of follow-up).
 
 ## Results
 
@@ -116,6 +120,10 @@ The proportion with no version meeting QC criteria by 180 days after first submi
 
 **Figure 2. Submissions with no version yet meeting QC criteria, by days since first submission.**
 
+### Time to a passing version (post hoc, 22 December snapshot)
+
+Among first submissions that did not meet the criteria, the median time to a QC-met version was 88 days in 2019, 55 in 2020, 77 in 2021, 174 in 2022, 181 in 2023, 129 in 2024 and 77 in 2025. The share with a QC-met version within 90 days was 50.9% in 2019, 37.2% in 2022 and 55.3% in 2025.
+
 ## Discussion
 
 In every year from 2019 to 2025 most first results submissions did not meet NLM's QC criteria as submitted, and the proportion was higher from 2022 onwards. In 2025 about one first submission in eight (12.4%) met the criteria.
@@ -161,3 +169,4 @@ Posted records keep only two dates, so the number of cycles, the reasons for ret
 11. ClinicalTrials.gov Protocol Registration and Results System, What's New. https://register.clinicaltrials.gov/prs/html/whats-new.html. Accessed 17 December 2026. Web page; no DOI or PMID.
 12. NLM Technical Bulletin, ClinicalTrials.gov quality control item. https://nlm.nih.gov/pubs/techbull/jf20/jf20_clinicaltrials_qc.html. [OWNER TO CONFIRM: exact item title and access date]. Web page; no DOI or PMID.
 13. Protocol and analysis code for this study (tag v1.0, commit e7a18af). https://github.com/mahmood726-cyber/synthesis-qc-returns-protocol. Published 17 December 2026. Not DOI-resolvable.
+14. Dobbins HD, Cox C, Tse T, Williams RJ, Zarin DA. Characterizing major issues in ClinicalTrials.gov results submissions. Conference abstract, Peer Review Congress, 2017. https://peerreviewcongress.org/abstract/characterizing-major-issues-in-clinicaltrials-gov-results-submissions/
