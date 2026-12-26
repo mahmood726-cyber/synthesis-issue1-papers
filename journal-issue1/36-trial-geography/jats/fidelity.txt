@@ -1,0 +1,2 @@
+Counts are manuscript/HTML/JATS (OWNER markers: HTML and JATS may be higher where a marker is also in a field).
+36-trial-geography: headings 22/22/22; tables 2/2/2; table cells 136/136/136; figures 0/0/0; legends 0/0/0; alt texts 0/0/0; references 5/5/5; refs cited 5/5/5; text pieces 182/182/182; OWNER markers 14/15/14  OK

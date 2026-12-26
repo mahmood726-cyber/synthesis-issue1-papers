@@ -1,0 +1,4 @@
+DTD valid
+PMC Style Checker ran: True; errors 0, warnings 0
+negative control (ISSN and article number removed): 2 errors
+numbers in the manuscript missing from the XML: {}

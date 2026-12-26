@@ -1,0 +1,6 @@
+DTD valid
+PMC Style Checker ran: True; errors 0, warnings 0
+negative control (ISSN and article number removed): 2 errors
+numbers in the manuscript missing from the XML: {}
+Built by code/build_jats.py (adapted from the builder of paper 33) with --check preview/pmc-tools.
+Journal pipeline (preview/scripts/build.mjs, run on a temporary copy as for paper 23) on the same manuscript: DTD valid; Style Checker 2 errors (empty-name author byline: the "Authors:" line is a placeholder; given-only name), journal's own check 2 must (affiliation family name not recorded; its parser reads the Table 1 caption "**Table 1. ...**" as missing a caption), 5 should (ORCID, receipt/acceptance dates, keywords, PDF/A). These come from [OWNER TO CONFIRM] author fields and the manuscript's caption markup, not from the XML here; the manuscript was not edited. fidelity.txt is from that run (counts manuscript/HTML/JATS all equal).

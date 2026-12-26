@@ -1,0 +1,3 @@
+Counts are manuscript/JATS.
+38-extractor-vs-registry: top-level sections 8 in manuscript (Abstract..Appendix); tables 9/9; table rows incl. header 85/85; references 8/8; cited reference ids 6/6; OWNER markers 9/14 (JATS higher: journal, publisher, copyright and licence placeholders)
+OK

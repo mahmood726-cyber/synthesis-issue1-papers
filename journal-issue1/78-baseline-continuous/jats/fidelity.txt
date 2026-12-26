@@ -1,0 +1,2 @@
+Counts are manuscript/HTML/JATS (OWNER markers: HTML and JATS may be higher where a marker is also in a field).
+78-baseline-continuous: headings 23/23/23; tables 5/5/5; table cells 215/215/215; figures 2/2/2; legends 2/2/2; alt texts 2/2/2; references 15/15/15; refs cited 15/15/15; text pieces 251/251/251; OWNER markers 7/10/7  OK
