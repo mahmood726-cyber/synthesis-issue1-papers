@@ -1,6 +1,6 @@
 """Post hoc (26 Dec 2026): days from first submission to QC-met among first submissions that did not meet QC.
-Records with no QC-met version count as longer than any follow-up (all have >=350 days at the snapshot)."""
-usage: python posthoc_rerun_time.py cohort.csv out.json   (cohort.csv from fetch.py)
+Records with no QC-met version count as longer than any follow-up (all have >=350 days at the snapshot).
+usage: python posthoc_rerun_time.py cohort.csv out.json   (cohort.csv from fetch.py)"""
 import csv, datetime as dt, json, math, sys, core
 D = dt.date.fromisoformat
 rows = list(csv.DictReader(open(sys.argv[1], encoding='utf-8')))
