@@ -1,0 +1,198 @@
+{
+ "all_seven|frozen_gap": {
+  "0.0": {
+   "kendall": 0.8095238095238096,
+   "rank_reg": {
+    "cmel_fe": 3,
+    "glmm_UMRS": 5,
+    "iv05_DL": 7,
+    "iv05_FE_all": 6,
+    "iv05_REMLhk": 1,
+    "mh": 4,
+    "peto": 2
+   },
+   "rank_conv": {
+    "cmel_fe": 2,
+    "glmm_UMRS": 5,
+    "iv05_DL": 7,
+    "iv05_FE_all": 6,
+    "iv05_REMLhk": 1,
+    "mh": 3,
+    "peto": 4
+   }
+  },
+  "0.5": {
+   "kendall": 0.9047619047619049,
+   "rank_reg": {
+    "cmel_fe": 7,
+    "glmm_UMRS": 4,
+    "iv05_DL": 2,
+    "iv05_FE_all": 3,
+    "iv05_REMLhk": 1,
+    "mh": 6,
+    "peto": 5
+   },
+   "rank_conv": {
+    "cmel_fe": 7,
+    "glmm_UMRS": 3,
+    "iv05_DL": 2,
+    "iv05_FE_all": 4,
+    "iv05_REMLhk": 1,
+    "mh": 6,
+    "peto": 5
+   }
+  }
+ },
+ "all_seven|failures_as_misses": {
+  "0.0": {
+   "kendall": -0.14285714285714288,
+   "rank_reg": {
+    "cmel_fe": 4,
+    "glmm_UMRS": 6,
+    "iv05_DL": 3,
+    "iv05_FE_all": 1,
+    "iv05_REMLhk": 7,
+    "mh": 5,
+    "peto": 2
+   },
+   "rank_conv": {
+    "cmel_fe": 1,
+    "glmm_UMRS": 5,
+    "iv05_DL": 7,
+    "iv05_FE_all": 6,
+    "iv05_REMLhk": 4,
+    "mh": 2,
+    "peto": 3
+   }
+  },
+  "0.5": {
+   "kendall": 0.4285714285714286,
+   "rank_reg": {
+    "cmel_fe": 6,
+    "glmm_UMRS": 7,
+    "iv05_DL": 1,
+    "iv05_FE_all": 2,
+    "iv05_REMLhk": 3,
+    "mh": 5,
+    "peto": 4
+   },
+   "rank_conv": {
+    "cmel_fe": 7,
+    "glmm_UMRS": 3,
+    "iv05_DL": 2,
+    "iv05_FE_all": 4,
+    "iv05_REMLhk": 1,
+    "mh": 6,
+    "peto": 5
+   }
+  }
+ },
+ "closed_form_six|frozen_gap": {
+  "0.0": {
+   "kendall": 0.7333333333333333,
+   "rank_reg": {
+    "cmel_fe": 3,
+    "iv05_DL": 6,
+    "iv05_FE_all": 5,
+    "iv05_REMLhk": 1,
+    "mh": 4,
+    "peto": 2
+   },
+   "rank_conv": {
+    "cmel_fe": 2,
+    "iv05_DL": 6,
+    "iv05_FE_all": 5,
+    "iv05_REMLhk": 1,
+    "mh": 3,
+    "peto": 4
+   }
+  },
+  "0.5": {
+   "kendall": 0.9999999999999999,
+   "rank_reg": {
+    "cmel_fe": 6,
+    "iv05_DL": 2,
+    "iv05_FE_all": 3,
+    "iv05_REMLhk": 1,
+    "mh": 5,
+    "peto": 4
+   },
+   "rank_conv": {
+    "cmel_fe": 6,
+    "iv05_DL": 2,
+    "iv05_FE_all": 3,
+    "iv05_REMLhk": 1,
+    "mh": 5,
+    "peto": 4
+   }
+  }
+ },
+ "closed_form_six|failures_as_misses": {
+  "0.0": {
+   "kendall": -0.2,
+   "rank_reg": {
+    "cmel_fe": 4,
+    "iv05_DL": 3,
+    "iv05_FE_all": 1,
+    "iv05_REMLhk": 6,
+    "mh": 5,
+    "peto": 2
+   },
+   "rank_conv": {
+    "cmel_fe": 1,
+    "iv05_DL": 6,
+    "iv05_FE_all": 5,
+    "iv05_REMLhk": 4,
+    "mh": 2,
+    "peto": 3
+   }
+  },
+  "0.5": {
+   "kendall": 0.7333333333333333,
+   "rank_reg": {
+    "cmel_fe": 6,
+    "iv05_DL": 1,
+    "iv05_FE_all": 2,
+    "iv05_REMLhk": 3,
+    "mh": 5,
+    "peto": 4
+   },
+   "rank_conv": {
+    "cmel_fe": 6,
+    "iv05_DL": 2,
+    "iv05_FE_all": 3,
+    "iv05_REMLhk": 1,
+    "mh": 5,
+    "peto": 4
+   }
+  }
+ },
+ "control2_classes": {
+  "pass": 16,
+  "indeterminate": 12
+ },
+ "control2_rows": 28,
+ "control2_point_value_misses": [
+  {
+   "k": 10,
+   "theta": 0.0,
+   "method": "glmm_UMRS",
+   "cover": 0.915,
+   "n_ok": 200
+  },
+  {
+   "k": 6,
+   "theta": 0.7,
+   "method": "glmm_UMRS",
+   "cover": 0.985,
+   "n_ok": 200
+  },
+  {
+   "k": 10,
+   "theta": 0.7,
+   "method": "iv05_DL",
+   "cover": 0.973,
+   "n_ok": 2000
+  }
+ ]
+}

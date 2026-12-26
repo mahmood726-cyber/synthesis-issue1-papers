@@ -1,0 +1,12 @@
+# PLAN_DRAFT, study 93 (NOT FROZEN; written 26 Dec 2026 after seeing the kill-test numbers in KILL_TEST_26dec.md)
+Title (working): How much does registry-realistic zero structure change which rare-event meta-analysis estimator is acceptable? A known-truth simulation calibrated to ClinicalTrials.gov results.
+Recon line: portfolio recon not run in this task; related prior papers in this issue: 15, 22, 31, 33, 42, 44, 80 (none study rare-event estimators). Literature neighbours in KILL_TEST_26dec.md section 1. Reused: AACT local snapshot reader pattern from paper 80. Net new: registry-calibrated generator, structural-zero model.
+
+Question. Does anchoring the simulation grid to registry arm sizes and zero structure change the ranking, or the failure and coverage levels, of rare-event pooling estimators relative to a conventional grid?
+Primary estimand. Coverage of the 95% interval for the pooled log OR, per method and scenario; failure rate reported as an outcome. Secondary: bias, RMSE, pooled risk difference (new, not yet run).
+Aim-level pre-specification (to be frozen before the confirmatory run, with a new seed): grid k 3/6/10/20, log OR 0/0.7, tau 0/0.5; calibration variants M1, M1-scout-style, M2 (serious, deaths); conventional comparison grid; at least 2000 replicates per cell for closed-form methods and a stated count for mixed models; Monte Carlo SE reported; acceptance rule uses MC error.
+Methods. Peto, MH, IV-0.5 (DL, REML-HKSJ with the df = 0 case counted as failure), GLMM; add exact conditional likelihood (needs BiasedUrn), beta-binomial, and any 2025-26 method only if a validated implementation exists. Each validated against hand formulas or a published implementation to 1e-6.
+Data. AACT snapshot of record, randomised parallel interventional two-arm trials, serious events and all-cause deaths; sensitivity to specs B/D/E; counts per spec reported. No Cochrane data. Limits stated: registry trials are not meta-analyses; structural zeros are a modelling choice; control arm not identified.
+Positive controls. Hand-formula check; common-event scenario; Peto with large effect and unbalanced arms; fixed-effect-with-0.5 shrinkage.
+Pre-specified kill/limit rules for the confirmatory run: if the ranking (Kendall tau of coverage gap) between registry and conventional grids is >= 0.9 in both tau settings and failure rates differ by under 2 points, report as "anchoring does not change conclusions" (a valid null).
+Deviations log and code deposited before the confirmatory run. Data-seen statement required (see KILL_TEST disclosure).

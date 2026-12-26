@@ -1,0 +1,30 @@
+{
+ "n_ctis": 13112,
+ "n_ctg_interventional": 470517,
+ "n_ctg_all": 616515,
+ "limit": null,
+ "pairs": {
+  "A": 5035,
+  "B": 4991,
+  "C": 1980,
+  "union": 8404
+ },
+ "trials": {
+  "A": 5011,
+  "B": 4991,
+  "C": 1964,
+  "union": 8345
+ },
+ "A_cited_not_in_ctis_list": 573,
+ "A_cited_not_in_ctis_list_distinct_numbers": 567,
+ "typo_candidates_same_tail_other_year": 1,
+ "pairs_outside_interventional_pool": {
+  "A": 20,
+  "B": 75,
+  "C": 25
+ },
+ "ctis_trials_with_more_than_one_ctg_record": 49,
+ "ctis_declared_nct_any": 5066,
+ "union_pairs_inside_top50": 8356,
+ "union_trials_with_gold_inside_top50": 8304
+}

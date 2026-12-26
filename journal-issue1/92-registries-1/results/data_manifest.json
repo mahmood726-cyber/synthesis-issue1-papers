@@ -1,0 +1,54 @@
+{
+ "data\\candidates.parquet": {
+  "sha256": "d0dff13cf77e15288fda6bd8bc481159f1083fc6899ea5c430e81fc1503a66be",
+  "bytes": 24112256
+ },
+ "data\\ctg.parquet": {
+  "sha256": "3639fa947d8ec43233a68491d40b58b7deaf8db03f4e895fb3c6dfc274a6b713",
+  "bytes": 73391397
+ },
+ "data\\ctis.parquet": {
+  "sha256": "cc4de96882245340fa8b05906f0882efb4726317042a84162a48e754b9c37a16",
+  "bytes": 3481233
+ },
+ "data\\ctis_list.json": {
+  "sha256": "29bb7959f347a02223bbc6cbfd8e754f17b7d6b933648a1751e59e2ad62f6a66",
+  "bytes": 27197537
+ },
+ "data\\ctis_ret.jsonl": {
+  "sha256": "113d7ac65aec91cbe6bc9a72cded31d07dd2f5fb116e4c8b1195afebbe2a5721",
+  "bytes": 6023753
+ },
+ "data\\ctis_ret_b.jsonl": {
+  "sha256": "13724914db95d63e331ca8e21aaa94b6d3567a14254a45d40e2c2c41ad16e874",
+  "bytes": 2642167
+ },
+ "data\\ctis_ret_c.jsonl": {
+  "sha256": "97e1e9329012b5057e88d136d9458363a9f3eeae5adb6f37b7b840d4ed36b16a",
+  "bytes": 3885826
+ },
+ "data\\ctis_ret_d.jsonl": {
+  "sha256": "bd1afb98bf1cfacf978fd1db7b3f8e2a68cb8564339fc12667d802b2cff4f9b0",
+  "bytes": 32436
+ },
+ "data\\gold.json": {
+  "sha256": "231ed580825a372cd0dcd7409763bd1bd465733e9a8046940f4520d36a46a66d",
+  "bytes": 456743
+ },
+ "data\\unlinked_best.parquet": {
+  "sha256": "ea53a2c29038d11e0a2b23135b2e8d656c90529725a7b41aa005cd6c62f97989",
+  "bytes": 155241
+ },
+ "studies.txt": {
+  "sha256": "49aeed72d887373b7806719358f9a6ae921d506b5060333d1bdb84636ae98e5a",
+  "bytes": 420346667
+ },
+ "sponsors.txt": {
+  "sha256": "db00de466c5bf5ea431b2a0e3ab013bfa82e356d9b4c9009418305d7c00e3352",
+  "bytes": 66078717
+ },
+ "id_information.txt": {
+  "sha256": "a21dce80ccf58ae0b1d6b192e8cbcae9eff8031fd61183a1f90daae7f73d8ba3",
+  "bytes": 45508787
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "peto": 0,
+  "mh": 0,
+  "dl": 3.330669073875e-16,
+  "hksj_unfloored_diff_table1": 1.110223024625e-16,
+  "hksj_unfloored_diff_table2": 1.387778780781e-17,
+  "hksj_floored_diff_table2": 0.1917182512476,
+  "hksj_table1": 0.4428460157451,
+  "hksj_table2": 0.1388395025574,
+  "cmel_fe_est": 1.486354728186e-08,
+  "cmel_fe_se_vs_metafor": 0.000193915839258,
+  "cmel_fe_se_vs_findiff": 4.434905853667e-08,
+  "hksj_df0_is_NA": true,
+  "gen_rows": 5,
+  "tolerance": 1e-06,
+  "max_hand_vs_package_diff": 4.434905853667e-08,
+  "all_within_tol": true,
+  "floor_matches": "unfloored",
+  "metafor_version": "5.2.1",
+  "biasedurn_version": "2.0.12"
+}

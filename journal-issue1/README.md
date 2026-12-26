@@ -139,6 +139,16 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 - **Done:** See manuscript.md, CHECKS.md, DEVIATIONS.md and the REVIEW_fresh files for what was checked.
 - **Open:** Human checks; owner facts; independent handling editor; external protocol timestamp.
 
+## 92-registries-1
+- **Status:** DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- **Done:** See manuscript.md, CHECKS.md, DEVIATIONS.md and the REVIEW_fresh files for what was checked.
+- **Open:** Human checks; owner facts; independent handling editor; external protocol timestamp.
+
+## 93-sim-rare-event-registry
+- **Status:** DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- **Done:** See manuscript.md, CHECKS.md, DEVIATIONS.md and the REVIEW_fresh files for what was checked.
+- **Open:** Human checks; owner facts; independent handling editor; external protocol timestamp.
+
 ## All Issue 1 papers, in their project repos
 
 State as of 22-23 December 2026 (each status gives its own date). "AI review" means AI agents, not peer review. Target: 40 papers at PMC flagship quality (a target, not yet reached); do not start a study listed here again.
@@ -172,4 +182,6 @@ State as of 22-23 December 2026 (each status gives its own date). "AI review" me
 | 82-winners-curse-registry | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 89-retraction-batches | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 90-crossref-trial-numbers | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
+| 92-registries-1 | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
+| 93-sim-rare-event-registry | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 

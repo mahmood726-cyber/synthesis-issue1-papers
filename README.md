@@ -33,6 +33,8 @@ This project has journal paper work in [journal-issue1/](journal-issue1/README.m
 - `71-pmc-retraction-signal`: DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
 - `89-retraction-batches`: DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
 - `90-crossref-trial-numbers`: DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- `92-registries-1`: DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- `93-sim-rare-event-registry`: DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
 
 Portfolio target: 40 papers at PMC flagship quality.
 <!-- journal-issue1:end -->
