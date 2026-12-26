@@ -1,0 +1,56 @@
+{
+ "A": {
+  "listed": 19170,
+  "analysed": 19146,
+  "status": {
+   "ok": 19146,
+   "not_in_cloud": 21,
+   "not_open_access": 3
+  },
+  "no_signal": 35,
+  "p": 0.0018280580800167138,
+  "verdict": "largely safe",
+  "p_if_unretrieved_unmarked": 0.0030777256129368804,
+  "present": {
+   "link": 18919,
+   "article_type": 15,
+   "title": 2192,
+   "subject": 123,
+   "front_notice": 158,
+   "body_notice": 41,
+   "pi_or_meta": 8
+  },
+  "no_text_pipeline_signal": 16938,
+  "link_is_only_signal": 16885,
+  "json_not_retracted": 235,
+  "txt_without_marker": 155,
+  "second_disagrees": 3
+ },
+ "B": {
+  "listed": 474,
+  "analysed": 339,
+  "status": {
+   "not_in_cloud": 108,
+   "ok": 339,
+   "not_open_access": 27
+  },
+  "no_signal": 218,
+  "p": 0.6430678466076696,
+  "verdict": "not applied",
+  "p_if_unretrieved_unmarked": 0.6430678466076696,
+  "present": {
+   "link": 89,
+   "article_type": 11,
+   "title": 38,
+   "subject": 14,
+   "front_notice": 7,
+   "body_notice": 6,
+   "pi_or_meta": 0
+  },
+  "no_text_pipeline_signal": 298,
+  "link_is_only_signal": 77,
+  "json_not_retracted": 262,
+  "txt_without_marker": 246,
+  "second_disagrees": 0
+ }
+}

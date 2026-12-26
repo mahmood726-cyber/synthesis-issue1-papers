@@ -1,0 +1,384 @@
+{
+ "queries": [
+  {
+   "source": "EuropePMC-abs",
+   "query": "(\"clinical-trial-number\" OR \"clinical trial number\") AND Crossref AND (deposit OR deposited OR metadata)",
+   "count": 6,
+   "items": [
+    "41917999 2026 Post-publication corrections of rheumatology articles: a comprehensive analysis.",
+    "37264014 2023 SciSciNet: A large-scale open data lake for the science of science research.",
+    "34922458 2021 The automation of relevant trial registration screening for systematic review updates: an evaluation study on ",
+    "25248292 2014 Linked publications from a single trial: a thread of evidence.",
+    "PMC11086047 2024 E-Posters",
+    "39361093 2024 ESICM LIVES 2024. Barcelona, Spain. 5\u20139 October 2024."
+   ]
+  },
+  {
+   "source": "EuropePMC-abs",
+   "query": "\"trial registration number\" AND Crossref AND (metadata OR deposited) AND publishers",
+   "count": 3,
+   "items": [
+    "42171516 2026 Highlighting Rigor, Reproducibility, and Transparency of Research in an Academic CV.",
+    "35362331 2022 Results publications are inadequately linked to trial registrations: An automated pipeline and evaluation of G",
+    "38845177 2024 EACR 2024: Innovative Cancer Science, 10-13 June 2024, Rotterdam, Netherlands."
+   ]
+  },
+  {
+   "source": "EuropePMC-abs",
+   "query": "Crossref AND \"clinical trial\" AND (registry OR registration) AND (metadata completeness OR coverage)",
+   "count": 69,
+   "items": [
+    "42763033 2026 Automated literature surveillance in anesthesiology: an open, customizable dashboard.",
+    "41628180 2026 Assessing research productivity in addiction datasets using OpenAlex.",
+    "PMC13672691 None Individualized and Platform-Designated Gene-Editing Studies in the Registered Clinical Record: A Case-by-Case ",
+    "42991315 2026 Evidence gaps and route-dependent development requirements for CAR cellular therapy in urothelial carcinoma: a",
+    "42415189 2026 Retraction and correction of scientific articles due to conflicts of interest: a cross\u2011sectional analysis of t",
+    "43163828 2026 Global Trends and Emerging Hotspots in Macrophage-Related Aortic Dissection Research: A Bibliometric Analysis,",
+    "42171516 2026 Highlighting Rigor, Reproducibility, and Transparency of Research in an Academic CV.",
+    "43156511 2026 AI-generated false information in biomedical research: pathways to patient harm and safeguards for the integri",
+    "42488408 2026 Artificial intelligence to enhance research integrity in evidence-based medicine: toward scalable trustworthin",
+    "42103382 2026 An Open Pharma Vision for company-sponsored biomedical research publications.",
+    "42745251 2026 FAIR by design (TRACE): A Trusted Research Access &amp; Collaboration Environment.",
+    "42819057 2026 From antidote to multimodal adjunct: a systematic review of N-acetylcysteine in dogs and cats.",
+    "43219904 2026 Advances in Tumor RNA Vaccines: mRNA, Self-Amplifying RNA, Circular RNA, and Emerging Delivery Systems.",
+    "PMC13873549 2026 Global research trends in nitrous oxide use in dentistry: a bibliometric and thematic analysis",
+    "40541434 2025 What is the added value of handsearching Hungarian medical journals and grey literature for identifying contro",
+    "43003903 2026 An ulcerative colitis taxonomy defined by individual patient-reported response trajectories.",
+    "40495239 2025 Predicting retracted research: a dataset and machine learning approaches.",
+    "43092117 2026 Research Progress on Exercise Combined with Micronutrients Regulating Oxidative Stress in Depression.",
+    "42939015 2026 Pulsed Electromagnetic Fields and Bioimpedance Monitoring of Peripheral Circulation: A Scoping Review and Prop",
+    "42794986 2026 Combination Immunotherapy in Pancreatic Cancer: Current Clinical Evidence and Mechanistic Rationale for Overco",
+    "42354470 2026 From Integrated Care to Learning Systems.",
+    "39429630 2024 A protocol for a living mapping review of global research funding for infectious diseases with a pandemic pote",
+    "42733895 2026 Systematic assessment of text summarization methods for biomedical literature from frequency methods to langua",
+    "42633279 2026 Artificial Intelligence-Enabled Electrocardiography for Potassium Abnormality Detection and Estimation: A Syst",
+    "40527887 2025 PubMed knowledge graph 2.0: Connecting papers, patents, and clinical trials in biomedical science."
+   ]
+  },
+  {
+   "source": "EuropePMC-abs",
+   "query": "\"DataBank\" AND ClinicalTrials.gov AND PubMed AND (linkage OR link) AND publishers",
+   "count": 21,
+   "items": [
+    "35362331 2022 Results publications are inadequately linked to trial registrations: An automated pipeline and evaluation of G",
+    "34587884 2021 The Janus-like Association between Proton Pump Inhibitors and Dementia.",
+    "26730820 2016 Resource Disambiguator for the Web: Extracting Biomedical Resources and Their Citations from the Scientific Li",
+    "PMC13817277 2026 Letter of Thanks for UEG Week 2026 Reviewers",
+    "PMC13439031 None Special Collection: Abstracts from IUNS-ICN Paris 2025",
+    "PMC12755232 2025 Full GSA 2025 Abstract Book PDF",
+    "40542608 2025 Special Issue: Abstracts of the 11&lt;sup&gt;th&lt;/sup&gt; Congress of the European Academy of Neurology, Hel",
+    "41188417 2025 Abstracts from the 58&lt;sup&gt;th&lt;/sup&gt; European Society of Human Genetics (ESHG) Conference: Hybrid Po",
+    "PMC11471002 2024 UEG Week 2024 Moderated Posters",
+    "34926835 2021 Program Abstracts from The GSA 2021 Annual Scientific Meeting, \"Disruption to Transformation: Aging in the \"Ne",
+    "PMC11094350 2024 ESPGHAN 56th Annual Meeting Abstracts",
+    "PMC9734609 2022 15th Conference Clinical Trials Alzheimer\u2019s Disease, November 29\u2013December 2, 2022, San Francisco, CA, USA: Pos",
+    "PMC12163242 2025 Publication Only",
+    "31566831 2019 Award Winners and Abstracts of the 33rd Annual Symposium of The Protein Society; Seattle, Washington, June 30-",
+    "PMC6795001 2019 14th Meeting of the European Association of Neuro-Oncology September 19\u201322, 2019 Lyon, France",
+    "27238363 2016 European Obesity Summit (EOS) - Joint Congress of EASOand IFSO-EC, Gothenburg, Sweden, June 1 - 4, 2016: Abstr",
+    "PMC5350643 2010 ACRT\u2010SCTS Scholar Abstracts",
+    "25323433 2014 46(th) Congress of The International Society of Paediatric Oncology (SIOP) 2014 Toronto, Canada, 22(nd) -25(th",
+    "PMC6032109 2018 Abstract",
+    "24085684 2013 Abstracts of the 2013 Annual Meeting of the American College of Rheumatology. October 25-30, 2013. San Diego, ",
+    "PMC7162215 2008 Posters"
+   ]
+  },
+  {
+   "source": "EuropePMC-abs",
+   "query": "\"secondary source\" AND ClinicalTrials.gov AND PubMed AND (publisher OR journals) AND (missing OR incomplete)",
+   "count": 23,
+   "items": [
+    "43162682 2026 Phenotype-blind by design: definition drift and power erosion in sepsis trials.",
+    "41440531 2025 Misreporting of Patient-Relevant and Study Design Elements in Anesthesiology Randomized Controlled Trials: An ",
+    "41296008 2025 \u200bConsideration of sex/gender aspects in cardiovascular clinical trials.",
+    "42798332 2026 Effectiveness and safety of Breviscapine in the treatment of coronary heart disease: a meta-analysis of random",
+    "PMC13846661 None Hypoxia and microcirculation in acute pancreatitis: from clinical signals to multiorgan failure",
+    "41475378 2026 The NIAID Discovery Portal: a unified search engine for infectious and immune-mediated disease datasets.",
+    "39308913 2024 Evaluating the discoverability of supporting research materials in ClinicalTrials.gov for US federally funded ",
+    "38249601 2023 Egg consumption and growth in children: a meta-analysis of interventional trials.",
+    "38668616 2024 Botulinum Toxin Injections for Psychiatric Disorders: A Systematic Review of the Clinical Trial Landscape.",
+    "PMC13653147 2026 Nanoparticles in the Diagnosis and Management of Stroke: A Review",
+    "29875212 2018 Clinical trial design and dissemination: comprehensive analysis of clinicaltrials.gov and PubMed data since 20",
+    "28121511 2017 Update on Trial Registration 11 Years after the ICMJE Policy Was Established.",
+    "28105310 2016 The TrialsTracker: Automated ongoing monitoring of failure to share clinical trial results by all major compan",
+    "24534330 2014 Availability of results from clinical research: failing policy efforts.",
+    "36441718 2022 Cardiovascular risk in subjects over 55 years of age and cognitive performance after five years. NEDICES2-RISK",
+    "32887661 2020 Simulation-based education for teaching aggression management skills to health care providers in the acute hea",
+    "25031558 2014 Searching ClinicalTrials.gov and the International Clinical Trials Registry Platform to inform systematic revi",
+    "25348770 2014 Deferasirox for managing iron overload in people with myelodysplastic syndrome.",
+    "24893174 2014 Deferasirox for managing transfusional iron overload in people with sickle cell disease.",
+    "24146345 2013 Pelargonium sidoides extract for treating acute respiratory tract infections.",
+    "PMC10000335 2023 Abstracts from the World Congress of Cardiology/Brazilian Congress of Cardiology 2022",
+    "PMC4591846 2015 AES 2014 Annual Meeting - Online Abstract Supplement",
+    "23949610 2013 Abstracts of the 49th EASD (European Association for the Study of Diabetes) Annual Meeting. September 23-27, 2"
+   ]
+  },
+  {
+   "source": "EuropePMC-abs",
+   "query": "(\"NCT number\" OR \"registry number\") AND (structured OR machine-readable) AND (metadata OR Crossref OR DataCite)",
+   "count": 137,
+   "items": [
+    "43224016 2026 A database of second-order rate constants for reactions of eight environmentally relevant oxidants with pollut",
+    "41862506 2026 Dataset of solubility values for organic compounds in binary mixtures of solvents at various temperatures.",
+    "42225646 2026 A multiplatform chromatography-mass spectrometry dataset for targeted and suspect screening of pollutants.",
+    "43203394 2026 DICOM File Integrity Checker: the metadata quality tool for AI-driven medical imaging research and experimenta",
+    "41691383 2026 Material Preparation Information File (MPIF): A Community-Driven Standard for Reporting MOF Syntheses.",
+    "PMC13672691 None Individualized and Platform-Designated Gene-Editing Studies in the Registered Clinical Record: A Case-by-Case ",
+    "42556124 2026 Computational metabolomics at scale: from open data to insight.",
+    "39891272 2025 Distribution of trial registry numbers within full-text of PubMed Central articles: implications for linking t",
+    "42774013 2026 Iterative Development of an AI-Assisted Data Extraction Tool for Literature Synthesis in Oncology.",
+    "40214195 2025 Global cross-database search system for X-ray absorption spectra.",
+    "42845574 2026 Results Reporting and Registry-Linked Publications Among Extracorporeal Membrane Oxygenation Studies Registere",
+    "40883867 2025 Preregistration: A Key to Credible Real-World Evidence Generation.",
+    "43026732 2026 Study Protocol for the Phase II Randomized Controlled Trial of PreCharge: A Personalized Digital Psychosocial ",
+    "42212723 2026 Democratizing Artificial Intelligence in Toxicology: Real-World Applications and Automated Computational Workf",
+    "42964402 2026 Assessing selective outcome reporting in sleep disorder trials: A registry-publication comparison study.",
+    "42536277 2026 Bridging the AI chasm in oncology: a standardized platform to enable the in silico clinical validation of AI m",
+    "40392751 2025 An exploratory study combining Virtual Reality and Semantic Web for life science research using Graph2VR.",
+    "42040420 2026 IRACEMA: A Database Management System for Bioactive Compounds Obtained and Characterized by Brazilian Research",
+    "43229845 2026 Drug Discovery in the Era of Artificial Intelligence: From Target Identification to Clinical Trials.",
+    "40057525 2025 A computational framework for extracting biological insights from SRA cancer data.",
+    "42823116 2026 Diagnostic accuracy of a DenseNet-121 deep learning algorithm for chest radiograph triage in health assessment",
+    "41248397 2025 Feasibility and acceptability of 8-week oral tributyrin supplementation as add on to antidepressant medication",
+    "31984340 2019 Trial2rev: Combining machine learning and crowd-sourcing to create a shared space for updating systematic revi",
+    "36408349 2022 Data curation to support toxicity assessments using the Integrated Chemical Environment.",
+    "37749068 2024 A comparison of machine learning methods to find clinical trials for inclusion in new systematic reviews from "
+   ]
+  },
+  {
+   "source": "EuropePMC-fulltext",
+   "query": "\"clinical-trial-number\" AND Crossref",
+   "count": 12,
+   "items": [
+    "41917999 2026 Post-publication corrections of rheumatology articles: a comprehensive analysis.",
+    "42477563 2026 Appendiceal-source Klebsiella pneumoniae iliac pseudoaneurysm with rupture risk: a three-case series highlight",
+    "37264014 2023 SciSciNet: A large-scale open data lake for the science of science research.",
+    "40247215 2025 Sarcopenia in type 2 Diabetes mellitus among Asian populations: prevalence and risk factors based on AWGS- 201",
+    "38875119 2025 Bintrafusp alfa and chemotherapy as first-line treatment in biliary tract cancer: A randomized phase 2/3 trial",
+    "34922458 2021 The automation of relevant trial registration screening for systematic review updates: an evaluation study on ",
+    "25248292 2014 Linked publications from a single trial: a thread of evidence.",
+    "39385174 2024 Patients with low prognosis in ART: a Delphi consensus to identify potential clinical implications and measure",
+    "42682860 2026 Adjuvant therapies by anthocyanins potentially mitigating drug resistance and metastatic disease risks in stra",
+    "30064444 2018 A novel approach to sharing all available information from funded health research: the NIHR Journals Library.",
+    "39361093 2024 ESICM LIVES 2024. Barcelona, Spain. 5\u20139 October 2024.",
+    "PMC11086047 2024 E-Posters"
+   ]
+  },
+  {
+   "source": "EuropePMC-fulltext",
+   "query": "\"has-clinical-trial-number\"",
+   "count": 0,
+   "items": []
+  },
+  {
+   "source": "EuropePMC-fulltext",
+   "query": "(\"Crossref\" AND \"clinical trial number\" AND \"deposit\")",
+   "count": 2,
+   "items": [
+    "39361093 2024 ESICM LIVES 2024. Barcelona, Spain. 5\u20139 October 2024.",
+    "PMC11086047 2024 E-Posters"
+   ]
+  },
+  {
+   "source": "PubMed",
+   "query": "Crossref clinical trial number metadata publishers deposit",
+   "count": "0",
+   "items": []
+  },
+  {
+   "source": "PubMed",
+   "query": "clinical-trial-number Crossref field coverage",
+   "count": "0",
+   "items": []
+  },
+  {
+   "source": "PubMed",
+   "query": "trial registration number machine-readable metadata publishers",
+   "count": "0",
+   "items": []
+  },
+  {
+   "source": "PubMed",
+   "query": "registry identifier metadata completeness journal articles clinical trials",
+   "count": "6",
+   "items": [
+    "42481384 2026 Evaluation of data from the hPSCreg\u00ae, a global registry for human pluripotent stem cell lines (hPSC-lines).",
+    "36563029 2022 Predicting Publication of Clinical Trials Using Structured and Unstructured Data: Model Development and Valida",
+    "35362331 2022 Results publications are inadequately linked to trial registrations: An automated pipeline and evaluation of G",
+    "27780796 2016 Participant Recruitment and Engagement in Automated eHealth Trial Registration: Challenges and Opportunities f",
+    "25334031 2014 ClinicalTrials.gov as a data source for semi-automated point-of-care trial eligibility screening.",
+    "25115883 2014 Tools in a clinical information system supporting clinical trials at a Swiss University Hospital."
+   ]
+  },
+  {
+   "source": "PubMed",
+   "query": "linking trial registrations to publications DOI metadata publisher",
+   "count": "1",
+   "items": [
+    "40262134 2025 Patient-Related Metadata Reported in Sequencing Studies of SARS-CoV-2: Protocol for a Scoping Review and Bibli"
+   ]
+  },
+  {
+   "source": "PubMed",
+   "query": "ClinicalTrials.gov PubMed secondary source identifier DataBank completeness",
+   "count": "0",
+   "items": []
+  },
+  {
+   "source": "SemanticScholar",
+   "query": "Crossref clinical trial number metadata publishers deposit",
+   "count": "ERROR fail",
+   "items": []
+  },
+  {
+   "source": "SemanticScholar",
+   "query": "clinical-trial-number Crossref field coverage",
+   "count": "ERROR fail",
+   "items": []
+  },
+  {
+   "source": "SemanticScholar",
+   "query": "trial registration number machine-readable metadata publishers",
+   "count": "ERROR fail",
+   "items": []
+  },
+  {
+   "source": "SemanticScholar",
+   "query": "registry identifier metadata completeness journal articles clinical trials",
+   "count": "ERROR fail",
+   "items": []
+  },
+  {
+   "source": "SemanticScholar",
+   "query": "linking trial registrations to publications DOI metadata publisher",
+   "count": "ERROR fail",
+   "items": []
+  },
+  {
+   "source": "SemanticScholar",
+   "query": "ClinicalTrials.gov PubMed secondary source identifier DataBank completeness",
+   "count": "ERROR fail",
+   "items": []
+  },
+  {
+   "source": "OSF",
+   "query": "Crossref clinical trial number metadata publishers deposit",
+   "count": "ERROR 404",
+   "items": []
+  },
+  {
+   "source": "OSF",
+   "query": "clinical-trial-number Crossref field coverage",
+   "count": "ERROR 404",
+   "items": []
+  },
+  {
+   "source": "OSF",
+   "query": "trial registration number machine-readable metadata publishers",
+   "count": "ERROR 404",
+   "items": []
+  },
+  {
+   "source": "OSF",
+   "query": "registry identifier metadata completeness journal articles clinical trials",
+   "count": "ERROR 404",
+   "items": []
+  },
+  {
+   "source": "Crossref",
+   "query": "Crossref clinical trial number metadata publishers deposit",
+   "count": 5276499,
+   "items": [
+    "10.59350/d12hy-v9c69 2019 Crossref Participation reports - assessing quality of metadata provided by Publishers",
+    "10.59350/crkkh-f7n08 2019 Crossref Participation reports - assessing quality of metadata provided by Publishers",
+    "10.59350/37tca-82h94 2019 Crossref Participation reports - assessing quality of metadata provided by Publishers",
+    "10.64000/ahjmk-mre44 2016 Linking clinical trials = enriched metadata and increased transparency",
+    "10.64000/ay1qg-0bs81 2016 Linking clinical trials = enriched metadata and increased transparency",
+    "10.13003/7nry-h9tg 2024 Crossref metadata retrieval cheat sheet",
+    "10.59350/n51d6-ks443 2019 Metadata Archeology \u2013 Finding Affiliations in Crossref Metadata",
+    "10.64000/jbkva-gzr48 2012 Crossref Metadata Search++"
+   ]
+  },
+  {
+   "source": "Crossref",
+   "query": "clinical-trial-number Crossref field coverage",
+   "count": 6495491,
+   "items": [
+    "10.5555/clinicaltrials/janl01 2020 Clinical Trial Test Using Netherland Trial Number",
+    "10.5555/clinicaltrials/cn01 None Clinical Trial Test Using Chinese Trial Number",
+    "10.5555/clinicaltrials/nl01 None Clinical Trial Test Using Netherland Trial Number",
+    "10.5555/clinicaltrials/jacn01 2019 Clinical Trial Chinese Journal Article Test",
+    "10.1037/e514342006-008 2005 Number of Clinical Trial Registrations Increases",
+    "10.64000/e5a8s-3q868 2016 Clinical trial data and articles linked for the first time",
+    "10.64000/t2fmq-vdb52 2016 Clinical trial data and articles linked for the first time",
+    "10.7717/peerj.10886/supp-1 None Supplemental Information 1: Coverage across each chloroplast assembly, number are number of reads"
+   ]
+  },
+  {
+   "source": "Crossref",
+   "query": "trial registration number machine-readable metadata publishers",
+   "count": 2066551,
+   "items": [
+    "10.3403/01234750 None Machine readable cards. Health care applications. Numbering system and registration procedure for issuer ident",
+    "10.20868/upm.thesis.81819 None FAIR metadata, models, and interfaces to support machine-readable data access and use conditions",
+    "10.3403/01234750u None Machine readable cards. Health care applications. Numbering system and registration procedure for issuer ident",
+    "10.1080/19386389.2018.1461177 2018 MAchine Readable Cataloging to MAchine Understandable Data with Distributed Big Data Management",
+    "10.1038/s41597-020-00641-9 2020 Facilitating author-driven, machine-readable descriptions with the new minISA metadata format",
+    "10.3403/30141561u None Identification cards. Machine readable travel documents",
+    "10.3403/00622493 None Identification cards. Machine readable travel documents",
+    "10.3403/00314718 None Identification cards. Machine readable travel documents"
+   ]
+  },
+  {
+   "source": "Crossref",
+   "query": "registry identifier metadata completeness journal articles clinical trials",
+   "count": 4572586,
+   "items": [
+    "10.32388/3vt3cj 2020 Clinical Trial Registry Identifier",
+    "10.59350/5a12z-dq192 2019 Metadata Evolution - Metadata Completeness, Agility, and Collection Size",
+    "10.59350/6qnct-k9047 2019 Metadata Evolution - Metadata Completeness, Agility, and Collection Size",
+    "10.59350/55etd-e8154 2025 DataCite Facets and Metadata Completeness",
+    "10.59350/p4751-ymv72 2025 DataCite Facets and Metadata Completeness",
+    "10.5594/smpte.rp2079.2018 None Digital Object Identifier (DOI) Name and Entertainment ID Registry (EIDR) Identifier Representations",
+    "10.5594/smpte.rp2079.2017 None Digital Object Identifier (DOI) Name and Entertainment ID Registry (EIDR) Identifier Representations",
+    "10.5594/smpte.rp2079.2013 None Digital Object Identifier (DOI) Name and Entertainment ID Registry (EIDR) Identifier Representations"
+   ]
+  },
+  {
+   "source": "Crossref",
+   "query": "linking trial registrations to publications DOI metadata publisher",
+   "count": 1088342,
+   "items": [
+    "10.53731/r7ae36h-97aq74v-ag5pw 2018 DOI Registrations for Software",
+    "10.53731/282v2-4pm66 2018 DOI Registrations for Software",
+    "10.53731/fezg09h-hgn1gzm 2022 DOI Registrations for all Ghost Blogs",
+    "10.53731/fwmbn-yz256 2022 DOI Registrations for all Ghost Blogs",
+    "10.1504/ijmso.2017.090778 2017 Linking science: approaches for linking scientific publications across different LOD repositories",
+    "10.1101/2021.08.23.21262478 2021 Results publications are inadequately linked to trial registrations: An automated pipeline and evaluation of G",
+    "10.53731/0gtb4-c5g96 2019 Exposing DOI metadata provenance",
+    "10.53731/r79sd61-97aq74v-ag4w1 2019 Exposing DOI metadata provenance"
+   ]
+  },
+  {
+   "source": "Crossref",
+   "query": "ClinicalTrials.gov PubMed secondary source identifier DataBank completeness",
+   "count": 956610,
+   "items": [
+    "10.1016/s0016-5085(09)62391-x 2009 T1192 A Randomized Trial of Metabolite-Adjusted Versus Weight-Based Dosing of Azathioprine (AZA) in Crohn's Di",
+    "10.32388/ap4l8f 2020 PubMed Identifier for Citation Used in Study",
+    "10.1002/uog.15169 2015 OP08.02: Self\u2010assessment of fetal ultrasound biometry images trial (<scp>SAVE US</scp>) <scp>ClinicalTrials</s",
+    "10.1179/175709310x12845438122791 2010 Result disclosure on ClinicalTrials. gov \u2014 first experiences and challenges",
+    "10.2169/naika.101.3002 2012 Azelnidipine and Amlodipine Anti-Coronary Atherosclerosis Trial in Hypertensive Patients Undergoing Coronary I",
+    "10.55776/p13198 1998 ",
+    "10.32388/dje5ew 2020 Identifier Source",
+    "10.32388/1hgj02 2020 Secondary Device Identifier"
+   ]
+  },
+  {
+   "source": "OpenAlex",
+   "query": "crossref clinical trial number deposit publishers",
+   "count": "ERROR fail ",
+   "items": []
+  }
+ ]
+}

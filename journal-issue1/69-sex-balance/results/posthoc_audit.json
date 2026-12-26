@@ -1,0 +1,89 @@
+{
+ "fetched": 40872,
+ "agreement": {
+  "frozen_rows": 20690,
+  "second_parser_rows": 20693,
+  "in_both": 20690,
+  "only_frozen": 0,
+  "only_second": 3,
+  "identical_tables": 20690,
+  "tables_equal_after_swapping_arms": 0,
+  "different_tables": 0
+ },
+ "multi_measure": {
+  "trials_with_more_than_one_table_shaped_sex_measure": 42,
+  "trials_with_more_than_one_fully_usable_sex_measure": 32,
+  "usable_measures_with_different_tables": 24,
+  "first_table_unusable_later_one_usable": 3
+ },
+ "only_frozen_causes": {},
+ "only_second_causes": {
+  "first_table_failed_later_usable": 3
+ },
+ "O_E_frozen_rows_second_implementation": {
+  "trials": 20690,
+  "observed": 191,
+  "expected": 126.69715439767874,
+  "ratio": 1.5075318850531292,
+  "lower95": 1.3013077126996047,
+  "upper95": 1.7371539159983358
+ },
+ "O_E_second_parser_rows": {
+  "trials": 20693,
+  "observed": 191,
+  "expected": 126.70444155624412,
+  "ratio": 1.5074451823002202,
+  "lower95": 1.3012328705273153,
+  "upper95": 1.7370540069826543
+ },
+ "group_order": {
+  "analysed_with_comparable_titles": 20690,
+  "baseline_order_differs_from_flow_order": 1410
+ },
+ "denominator_from_measure_in_analysed": 39,
+ "reinstated": {
+  "cluster": {
+   "trials": 309,
+   "observed": 22,
+   "expected": 2.4745455173419684,
+   "ratio": 8.890521449624126,
+   "lower95": 5.571642459436031,
+   "upper95": 13.460356317431286,
+   "primary_ratio_if_added_back": 1.648874982110409
+  },
+  "crossover_text": {
+   "trials": 144,
+   "observed": 0,
+   "expected": 0.795190743938881,
+   "ratio": 0.0,
+   "lower95": 0.0,
+   "upper95": 4.638986912550714,
+   "primary_ratio_if_added_back": 1.4980435359241884
+  },
+  "stratified_by_sex": {
+   "trials": 93,
+   "observed": 1,
+   "expected": 0.5699327808124166,
+   "ratio": 1.7545928812421345,
+   "lower95": 0.04442244565789033,
+   "upper95": 9.775965830561178,
+   "primary_ratio_if_added_back": 1.508551906069738
+  }
+ },
+ "crossover_match_location": {
+  "excluded": 312,
+  "in_title": 38,
+  "only_summary_or_description": 274,
+  "parseable_otherwise": 144,
+  "parseable_only_summary_or_description": 128,
+  "summary_or_description_only_reinstated": {
+   "trials": 128,
+   "observed": 0,
+   "expected": 0.7121513732472704,
+   "ratio": 0.0,
+   "lower95": 0.0,
+   "upper95": 5.179909205669814,
+   "primary_ratio_if_added_back": 1.4990198341411767
+  }
+ }
+}

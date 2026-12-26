@@ -1,0 +1,112 @@
+{
+ "n_trials": 100776,
+ "r1": {
+  "n_resolved": 100774,
+  "n_unresolved": 2,
+  "type_at_reach_counts": {
+   "ACTUAL": 7476,
+   "ANTICIPATED": 93298
+  },
+  "n_actual_at_reach": 7476,
+  "n_not_actual_at_reach": 93298,
+  "n_postponed_vs_previous_copy": 4655,
+  "actual_at_reach": {
+   "cif24": 0.174577352079887,
+   "ci95": [
+    0.16534937882199896,
+    0.18435766232020986
+   ],
+   "n": 7476,
+   "events_within_24": 1104
+  },
+  "not_actual_at_reach": {
+   "cif24": 0.08556979960035906,
+   "ci95": [
+    0.08351096007558831,
+    0.08754967735362983
+   ],
+   "n": 93298,
+   "events_within_24": 6277
+  },
+  "actual_postponed_share_note": "postponed = month of date in the reach copy later than in the previous copy"
+ },
+ "r3": {
+  "n_first_d2_events": 10606,
+  "n_empty_new_primary_set": 921,
+  "categories_of_empty": {
+   "DROPPED": 921
+  },
+  "n_empty_within_24": 162,
+  "censor_empty": {
+   "cif24": 0.09030055824786969,
+   "ci95": [
+    0.08822023541914774,
+    0.09237489492080797
+   ],
+   "n": 100776,
+   "events_within_24": 7220
+  }
+ },
+ "r4_other_composition": {
+  "OTHER": 74335,
+  "OTHER_GOV": 2272,
+  "INDIV": 43,
+  "NETWORK": 406,
+  "UNKNOWN": 14
+ },
+ "r2": {
+  "n_trials_with_results": 19363,
+  "crude_rr_recomputed": 0.3324755748443273,
+  "events_in_window": 131,
+  "person_months_in_window": 28493,
+  "events_other": 4617,
+  "person_months_other": 333877,
+  "n_trials_with_in_window_month": 7779,
+  "mh_all": {
+   "rr": 0.25701233772788656,
+   "ci95": [
+    0.21349492238526036,
+    0.30281577727711984
+   ],
+   "n_boot_valid": 2000
+  },
+  "mh_in_window_trials": {
+   "rr": 0.1030475351687857,
+   "ci95": [
+    0.08497337612749897,
+    0.12125583433433629
+   ],
+   "n_boot_valid": 2000
+  },
+  "in_window_trials_crude_rr": 0.15696355087471536,
+  "hazard_by_month_since_origin_per_100": [
+   0.44931054072199555,
+   0.5495655814927248,
+   0.5760614465542991,
+   0.6062902614626753,
+   0.6291737954633257,
+   0.6415715664565945,
+   0.7505773672055427,
+   0.6961241224706507,
+   0.7719213605113979,
+   0.9760919256193241,
+   1.1212466742683391,
+   1.2697166044898227,
+   1.818426724137931,
+   2.2730442058290334,
+   2.6311963948248294,
+   2.6285887432770245,
+   2.1739130434782608,
+   1.9583228722068793,
+   1.9283984780352819,
+   1.994454878812271,
+   1.8896164639850328,
+   1.8558103381267004,
+   1.9621725498128857,
+   1.878183361629881,
+   1.9874130506790328
+  ],
+  "mean_months_since_origin_in_window": 13.47857368476468,
+  "mean_months_since_origin_other": 10.11839988977977
+ }
+}

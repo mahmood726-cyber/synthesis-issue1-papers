@@ -1,0 +1,9 @@
+{
+ "n_analysed": 100776,
+ "share_any_d2_change": 0.10524331189965865,
+ "share_any_d1_change": 0.19097801063745337,
+ "n_origin_before_first_copy": 131,
+ "n_origin_before_2017": 10,
+ "min_origin": "1900-01",
+ "max_tend": 1491
+}

@@ -1,0 +1,8 @@
+{
+ "analysed_trials_with_differing_usable_measures": 22,
+ "flagged_using_first": 0,
+ "flagged_using_last": 1,
+ "trials_whose_flag_changes": 1,
+ "expected_using_first": 0.1579646619141435,
+ "expected_using_last": 0.149371291091471
+}

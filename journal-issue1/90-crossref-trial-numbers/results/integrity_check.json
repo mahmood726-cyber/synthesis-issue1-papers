@@ -1,0 +1,21 @@
+{
+ "sample_dois": 2000,
+ "same_pmids_as_pilot": true,
+ "found_in_both": 1994,
+ "not_found_in_both": 3,
+ "found_in_one_only": 3,
+ "status_same_deposited": 295,
+ "status_same_not_deposited": 1699,
+ "status_changed": 0,
+ "member_changed": 0,
+ "pilot_elsevier": {
+  "records": 3744,
+  "deposits": 74,
+  "top_journal_deposits": 40,
+  "journals_with_deposit": 7
+ },
+ "sample_elsevier": {
+  "records": 387,
+  "deposits": 1
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "PMC13488756": {
+  "chars": 44546,
+  "n_hits": 3,
+  "snippets": [
+   " errors, prevent misinterpretation, and enhance the overall reliability of scientific publications. Clinical trial number Not applicable. Keywords: Rheumatology, Erratum, Corrigendum, Publication errors, Scientific publishing, Research integrity status released",
+   "d DOI validation during typesetting or production, routine cross-checking against databases such as CrossRef, and strengthened editorial quality control at the final proofing stage [ 23 ].In contrast, other significant errors\u2014such as inaccurate ref",
+   "o the original article, displaying prominent alerts or flags in digital databases such as PubMed or CrossRef, and integrating metadata notifications to inform readers of updates. These measures would not only enhance transparency but also help read"
+  ]
+ },
+ "PMC10235093": {
+  "chars": 95783,
+  "n_hits": 28,
+  "snippets": [
+   "chniques, AMiner 57 indexes and integrates a wide range of data about academic social networks 58 . Crossref ( https://www.crossref.org/ ) 59 , as well as other initiatives in the open metadata community, have collected metadata such as Digital Obj",
+   "exes and integrates a wide range of data about academic social networks 58 . Crossref ( https://www.crossref.org/ ) 59 , as well as other initiatives in the open metadata community, have collected metadata such as Digital Object Identifier (DOI) in",
+   "ch publication record and linked them to a broad body of event data covering scholarly discussions. OpenAlex ( https://openalex.org/ ) 60 , based on Microsoft Academic Graph (MAG) 61 \u2013 63 , aims to build a large-scale open catalog for the global re",
+   "rd and linked them to a broad body of event data covering scholarly discussions. OpenAlex ( https://openalex.org/ ) 60 , based on Microsoft Academic Graph (MAG) 61 \u2013 63 , aims to build a large-scale open catalog for the global research system, inco",
+   "ta sources commonly used in the science of science literature. Data source Highlights API Data dump Crossref Data on publications with DOIs registered in Crossref. \u2713 \u2713 OpenAlex Data connecting publications, authors, institutions, and concepts. \u2713 \u2713 ",
+   "erature. Data source Highlights API Data dump Crossref Data on publications with DOIs registered in Crossref. \u2713 \u2713 OpenAlex Data connecting publications, authors, institutions, and concepts. \u2713 \u2713 Dimensions Data connecting publications, grants, datas",
+   "source Highlights API Data dump Crossref Data on publications with DOIs registered in Crossref. \u2713 \u2713 OpenAlex Data connecting publications, authors, institutions, and concepts. \u2713 \u2713 Dimensions Data connecting publications, grants, datasets, trials, a",
+   "ciSciNet_Newsfeed_Metadata 947,160 File containing metadata of scientific mentions in Newsfeed from Crossref Event API. SciSciNet_Twitter_Metadata 59,593,281 File containing metadata of scientific mentions in Twitter from Crossref Event API. The da",
+   "iSciNet_Twitter_Metadata 59,593,281 File containing metadata of scientific mentions in Twitter from Crossref Event API. The data lake, SciSciNet, is freely available at Figshare 72 . At the core of the data lake is the Microsoft Academic Graph (MAG",
+   "y of data and services. For example, there are mirror datasets 73 available online for MAG, and the OpenAlex ( https://openalex.org ) initiative builds on the MAG data, and not only makes it open to all but also provides continuous updates 60 . Whi",
+   "ces. For example, there are mirror datasets 73 available online for MAG, and the OpenAlex ( https://openalex.org ) initiative builds on the MAG data, and not only makes it open to all but also provides continuous updates 60 . While these efforts ha",
+   "etween SciSciNet papers and NSF awards. We further supplement these matchings with information from Crossref data dump, an independent dataset that links publications to over 30 K funders including NSF. We collect all paper-grant pairs where the fu"
+  ]
+ },
+ "PMC8684229": {
+  "chars": 37747,
+  "n_hits": 3,
+  "snippets": [
+   "eviews with mined links [ 17 ]. Systematic review DOIs identified on PubMed were then used to query CrossRef to identify and extract reference lists associated with the systematic review article, where they were made available through the Initiativ",
+   "o registrations on ClinicalTrials.gov [ 18 \u2013 20 ]. Fig. 1 Construction of the dataset using PubMed, CrossRef, and ClinicalTrials.gov . For the evaluation and analysis, we included only those systematic reviews that had at least five links to trial ",
+   "nverse Document Frequency IQR Interquartile Range DOI Digital Object Identifier NCT Number National Clinical Trial Number LDA Latent Dirichlet Allocation FDA Food and Drug Administration t-SNE t-distributed Stochastic Neighbor Embedding Authors\u2019 contributions D"
+  ]
+ },
+ "PMC13157756": {
+  "chars": 54289,
+  "n_hits": 4,
+  "snippets": [
+   "ays sharing the Digital Object Identifier (DOI) URL when citing the published article, in line with Crossref recommended practice. 11 The DOI can be used by open access curators (eg, www.unpaywall.org ) to centralise peer-reviewed open access artic",
+   "ier to find, authenticate and curate. The practice of citing unique study identifiers (eg, National Clinical Trial numbers) within associated research publications has demonstrated the power of PIDs to increase research transparency and cross-referencing. 25 Or",
+   "ses. [19-Dec-2024]. https://www.openaccess.nl/en/creative-commons-licenses Available. Accessed. 11. Crossref Documentation. [13-Mar-2025]. https://www.crossref.org/documentation/reference-linking/ Available. Accessed. 12. Unpaywall An open database",
+   "eative-commons-licenses Available. Accessed. 11. Crossref Documentation. [13-Mar-2025]. https://www.crossref.org/documentation/reference-linking/ Available. Accessed. 12. Unpaywall An open database of 52,824,104 free scholarly articles. [16-Apr-202"
+  ]
+ },
+ "PMC13008043": {
+  "chars": 96115,
+  "n_hits": 144,
+  "snippets": [
+   "43 41871134 10.1371/journal.pone.0345417 Manuscript submission systems and metadata completeness in Crossref: Patterns and associations de Jonge Hans Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Writing \u2013 original ",
+   "e importance of open research information, particularly publication metadata, is widely recognised. Crossref is one of the most important infrastructures for registering open metadata as part of DOI record registration. It is widely known, however,",
+   "ut failing to do so for other metadata elements. Publishers\u2019 ability to register this metadata with Crossref depends on their capacity to capture and retain this data in their production workflows. Manuscript submission systems are an important, ye",
+   "t, yet largely overlooked, factor in the extent to which publishers make metadata available through Crossref. In this paper, we present the results of an analysis investigating the relation between the level of metadata that publishers deposit with",
+   "f an analysis investigating the relation between the level of metadata that publishers deposit with Crossref and the submission systems that they deploy for their journals. We have looked at the 153 publishers with the largest amounts of publicatio",
+   "or their journals. We have looked at the 153 publishers with the largest amounts of publications in Crossref and concentrate on the four most commonly used systems: Editorial Manager, ScholarOne, Open Journal Systems (OJS) and eJournalPress. We sho",
+   "earch Assessment DORA (2013) and the Coalition for Advancing Research Assessment (CoARA) [ 2 \u2013 3 ]. Crossref is one of the main sources for open bibliographic metadata [ 4 ]. Crossref asks its members to deposit as much rich metadata as possible. W",
+   "sment (CoARA) [ 2 \u2013 3 ]. Crossref is one of the main sources for open bibliographic metadata [ 4 ]. Crossref asks its members to deposit as much rich metadata as possible. When registering a DOI for their publications, publishers can deposit a wide",
+   " ORCIDs, affiliation information and reference lists to abstracts, funding and license information. Crossref is also an important source for downstream open bibliographic data services like OpenAlex and Lens. It is well-known from earlier research ",
+   "ormation. Crossref is also an important source for downstream open bibliographic data services like OpenAlex and Lens. It is well-known from earlier research [ 5 \u2013 6 ] that there is a large variety in the extent to which publishers submit metadata ",
+   "search [ 5 \u2013 6 ] that there is a large variety in the extent to which publishers submit metadata to Crossref. Many publishers do a good job in making certain metadata elements openly available, but fail to do so for other metadata elements. The res",
+   " do so for other metadata elements. The result is a very patchy landscape with many publications in Crossref lacking crucial information on abstracts, affiliations, licenses or funding information. In recent years there have been a number of initia"
+  ]
+ },
+ "PMC4183771": {
+  "chars": 14675,
+  "n_hits": 9,
+  "snippets": [
+   "fier associated with each trial record. However, while major medical journals typically capture the clinical trial number on or before publication, many do not follow Trials\u2019 example by publishing it in the abstract, as is recommended by CONSORT for Abstracts [",
+   "ations relating to a single clinical trial centrally, regardless of journal or publisher, using the clinical trial number. This means that no matter which article in the \u2018thread\u2019 researchers start from, they will be easily able to identify and gain access to al",
+   " beyond a single journal or publisher. It was in pursuit of this ambition that, in partnership with CrossRef, BioMed Central called a cross-publisher meeting to discuss how to build on the well-established digital-object identifier (DOI) and the mo",
+   "elopment of the project. Chaired by BioMed Central, the working group includes representatives from CrossRef, BMJ , Canadian Medical Associate Journal , the Cochrane Collaboration, eLife , F1000, the Internal Standard Randomized Controlled Trial Nu",
+   "l adapt the existing CrossMark standard to capture additional metadata about an article, namely the clinical trial number, the trial registry and the relation to the primary trial report, and associate that information with the article DOI on publication. A que",
+   "y trial report, and associate that information with the article DOI on publication. A query to this CrossRef database will then return all articles related to that clinical trial number. As all the metadata will be open access (CC0 license) [ 13 ],",
+   "DOI on publication. A query to this CrossRef database will then return all articles related to that clinical trial number. As all the metadata will be open access (CC0 license) [ 13 ], with no copyright, it will be possible to access this article \u2018thread\u2019 eithe",
+   "an efficient and sustainable manner. For the initial pilot phase, only those articles for which the clinical trial number is currently required for publication by the publishers involved will be included; this includes study protocols [ 14 ] and updates [ 15 ],",
+   "18 ]. Following successful implementation on this subset, the scope will be expanded to capture the clinical trial number for additional article types related to clinical trials, such as case reports of adverse events, commentaries and editorials. Conclusion Th"
+  ]
+ }
+}

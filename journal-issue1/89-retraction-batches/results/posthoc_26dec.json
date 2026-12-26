@@ -1,0 +1,199 @@
+{
+ "N": 69481,
+ "raw_sha256": "5c84931f842b092594bd87b3125cc96f8df8bb2be53ce82d02340b53cc62bdd5",
+ "seed": 89027,
+ "B": 2000,
+ "by_year": [
+  {
+   "year": 2010,
+   "all": 5011,
+   "share_ge20": 0.810616643384554,
+   "share_ge10": 0.8708840550788266,
+   "largest_journal_day": 441,
+   "journal_days_ge10": 59,
+   "journal_days_ge20": 37
+  },
+  {
+   "year": 2011,
+   "all": 4936,
+   "share_ge20": 0.8132090761750406,
+   "share_ge10": 0.8308346839546191,
+   "largest_journal_day": 1271,
+   "journal_days_ge10": 23,
+   "journal_days_ge20": 18
+  },
+  {
+   "year": 2012,
+   "all": 1160,
+   "share_ge20": 0.13706896551724138,
+   "share_ge10": 0.15689655172413794,
+   "largest_journal_day": 86,
+   "journal_days_ge10": 6,
+   "journal_days_ge20": 4
+  },
+  {
+   "year": 2013,
+   "all": 1450,
+   "share_ge20": 0.2,
+   "share_ge10": 0.23448275862068965,
+   "largest_journal_day": 270,
+   "journal_days_ge10": 6,
+   "journal_days_ge20": 2
+  },
+  {
+   "year": 2014,
+   "all": 1115,
+   "share_ge20": 0.10582959641255606,
+   "share_ge10": 0.10582959641255606,
+   "largest_journal_day": 60,
+   "journal_days_ge10": 2,
+   "journal_days_ge20": 2
+  },
+  {
+   "year": 2015,
+   "all": 1546,
+   "share_ge20": 0.06403622250970246,
+   "share_ge10": 0.09573091849935317,
+   "largest_journal_day": 52,
+   "journal_days_ge10": 7,
+   "journal_days_ge20": 3
+  },
+  {
+   "year": 2016,
+   "all": 1684,
+   "share_ge20": 0.03800475059382423,
+   "share_ge10": 0.10154394299287411,
+   "largest_journal_day": 43,
+   "journal_days_ge10": 11,
+   "journal_days_ge20": 2
+  },
+  {
+   "year": 2017,
+   "all": 1712,
+   "share_ge20": 0.09287383177570094,
+   "share_ge10": 0.10864485981308411,
+   "largest_journal_day": 104,
+   "journal_days_ge10": 5,
+   "journal_days_ge20": 3
+  },
+  {
+   "year": 2018,
+   "all": 2534,
+   "share_ge20": 0.19534333070244672,
+   "share_ge10": 0.23835832675611682,
+   "largest_journal_day": 374,
+   "journal_days_ge10": 12,
+   "journal_days_ge20": 4
+  },
+  {
+   "year": 2019,
+   "all": 2907,
+   "share_ge20": 0.0,
+   "share_ge10": 0.0739594083247334,
+   "largest_journal_day": 19,
+   "journal_days_ge10": 16,
+   "journal_days_ge20": 0
+  },
+  {
+   "year": 2020,
+   "all": 3209,
+   "share_ge20": 0.08071050171392957,
+   "share_ge10": 0.14334683702087878,
+   "largest_journal_day": 123,
+   "journal_days_ge10": 21,
+   "journal_days_ge20": 5
+  },
+  {
+   "year": 2021,
+   "all": 3957,
+   "share_ge20": 0.1445539550164266,
+   "share_ge10": 0.272681324235532,
+   "largest_journal_day": 122,
+   "journal_days_ge10": 50,
+   "journal_days_ge20": 15
+  },
+  {
+   "year": 2022,
+   "all": 5594,
+   "share_ge20": 0.31927064712191633,
+   "share_ge10": 0.4013228459063282,
+   "largest_journal_day": 323,
+   "journal_days_ge10": 58,
+   "journal_days_ge20": 23
+  },
+  {
+   "year": 2023,
+   "all": 13377,
+   "share_ge20": 0.6479031172908724,
+   "share_ge10": 0.7253494804515213,
+   "largest_journal_day": 319,
+   "journal_days_ge10": 231,
+   "journal_days_ge20": 156
+  },
+  {
+   "year": 2024,
+   "all": 6523,
+   "share_ge20": 0.3772803924574582,
+   "share_ge10": 0.47232868312126325,
+   "largest_journal_day": 466,
+   "journal_days_ge10": 77,
+   "journal_days_ge20": 31
+  },
+  {
+   "year": 2025,
+   "all": 6046,
+   "share_ge20": 0.48726430697982137,
+   "share_ge10": 0.5420112471055243,
+   "largest_journal_day": 660,
+   "journal_days_ge10": 61,
+   "journal_days_ge20": 35
+  },
+  {
+   "year": 2026,
+   "all": 3466,
+   "share_ge20": 0.14916330063473746,
+   "share_ge10": 0.24899019042123485,
+   "largest_journal_day": 113,
+   "journal_days_ge10": 40,
+   "journal_days_ge20": 13
+  }
+ ],
+ "share_in_days_2_19": 0.2591355910248845,
+ "share_in_days_ge10_lt20": 0.06643542839049524,
+ "pre2000": {
+  "n": 508,
+  "earliest": "1756-06-24",
+  "batch_notices": 21,
+  "primary_share_excluding_pre2000": 0.3960245313383498,
+  "n_excluding": 68973,
+  "latest_before_2000": "1999-12-31"
+ },
+ "publisher_bootstrap": {
+  "pc": {
+   "n_publishers": 1688,
+   "all": [
+    0.16551188325474292,
+    0.38975181665064373,
+    0.5755538469336945
+   ],
+   "non_conference": [
+    0.10400351194031957,
+    0.2692749001063829,
+    0.4784134524719455
+   ]
+  },
+  "pn": {
+   "n_publishers": 1704,
+   "all": [
+    0.16637762221726815,
+    0.38374223041877625,
+    0.5674421044528085
+   ],
+   "non_conference": [
+    0.10427729781656339,
+    0.26665895435559317,
+    0.47766153554703566
+   ]
+  }
+ }
+}

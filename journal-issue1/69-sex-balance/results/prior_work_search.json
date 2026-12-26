@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-25",
+ "searches": [
+  {
+   "label": "baseline p-values and integrity",
+   "pubmed_query": "\"baseline\"[tiab] AND \"p-values\"[tiab] AND (randomised[tiab] OR randomized[tiab]) AND (integrity[tiab] OR fabrication[tiab] OR \"non-random\"[tiab])",
+   "europepmc_query": "TITLE_ABS:\"baseline\" AND TITLE_ABS:\"p-values\" AND (TITLE_ABS:\"randomised\" OR TITLE_ABS:\"randomized\") AND (TITLE_ABS:\"integrity\" OR TITLE_ABS:\"fabrication\" OR TITLE_ABS:\"non-random\")",
+   "pubmed_count": 25,
+   "europepmc_count": 18,
+   "europepmc_preprint_count": 1,
+   "top_titles": [
+    [
+     "2024",
+     "Data integrity of 14 randomised controlled trials.",
+     "38735122"
+    ],
+    [
+     "2024",
+     "Statistical techniques to assess publication integrity in groups of randomized trials: a narrative review.",
+     "38631528"
+    ],
+    [
+     "2025",
+     "Accuracy and distribution of baseline categorical variables and <i>p</i>-values in spine randomized controlled trials.",
+     "39829675"
+    ],
+    [
+     "2023",
+     "Characteristics of baseline frequency data in spinal RCTs do not suggest widespread non-random allocation.",
+     "37306800"
+    ],
+    [
+     "2022",
+     "Evidence and risk indicators of non-random sampling in clinical trials in implant dentistry: A systematic appraisal.",
+     "34747036"
+    ],
+    [
+     "2023",
+     "Baseline categorical variables in spine randomized controlled trials",
+     "10.21203/rs.3.rs-3622260/v1"
+    ],
+    [
+     "2023",
+     "Distributions of baseline categorical variables were different from the expected distributions in randomized trials with integrity concerns.",
+     "36584733"
+    ],
+    [
+     "2023",
+     "Retraction.",
+     "37422702"
+    ],
+    [
+     "2019",
+     "Baseline P value distributions in randomized trials were uniform for continuous but not categorical variables.",
+     "31125614"
+    ],
+    [
+     "2017",
+     "An Appraisal of the Carlisle-Stouffer-Fisher Method for Assessing Study Data Integrity and Fraud.",
+     "28786843"
+    ]
+   ],
+   "top_preprint_titles": [
+    [
+     "2023",
+     "Baseline categorical variables in spine randomized controlled trials",
+     "10.21203/rs.3.rs-3622260/v1"
+    ]
+   ]
+  },
+  {
+   "label": "registry baseline imbalance",
+   "pubmed_query": "\"ClinicalTrials.gov\"[tiab] AND baseline[tiab] AND (imbalance[tiab] OR imbalances[tiab]) AND (randomised[tiab] OR randomized[tiab])",
+   "europepmc_query": "TITLE_ABS:\"ClinicalTrials.gov\" AND TITLE_ABS:\"baseline\" AND (TITLE_ABS:\"imbalance\" OR TITLE_ABS:\"imbalances\") AND (TITLE_ABS:\"randomised\" OR TITLE_ABS:\"randomized\")",
+   "pubmed_count": 131,
+   "europepmc_count": 128,
+   "europepmc_preprint_count": 6,
+   "top_titles": [
+    [
+     "2026",
+     "Effects of dapagliflozin versus metformin on fibroscan-derived steatosis, liver stiffness, and metabolic parameters in MASLD: A single-centre open-label randomized controlled trial.",
+     "43120116"
+    ],
+    [
+     "2026",
+     "Effect of a preoperative single dose of intravenous dexamethasone on 24-hour postoperative nausea and vomiting in women undergoing laparoscopic gynecologic surgery: a randomized controlled trial.",
+     "43161826"
+    ],
+    [
+     "2026",
+     "Creatine and CoQ10 with physical activity on muscle function in children with myositis: a proof-of-concept trial.",
+     "43016341"
+    ],
+    [
+     "2026",
+     "Evaluation of an Early Structured Nurse-Led Intervention for Third-Party Applicants During a First Involuntary Psychiatric Hospitalization: The VécuTiersPsy Pilot Study.",
+     "43116515"
+    ],
+    [
+     "2026",
+     "Effects of Virtual Reality on Pain, Anxiety, and Fear During Thyroid Fine-Needle Aspiration Biopsy: Open-Label Randomized Controlled Trial.",
+     "42837655"
+    ],
+    [
+     "2026",
+     "Personalized quantitative electroencephalography guided transcranial direct current stimulation and transcranial random noise stimulation in children with autism spectrum disorder an exploratory randomized sham controlled trial",
+     "10.21203/rs.3.rs-11910638/v1"
+    ],
+    [
+     "2026",
+     "Fracture risk associated with sodium-glucose cotransporter-2 inhibitors in adults with type 2 diabetes, chronic kidney disease, or heart failure: an updated systematic review and meta-analysis of randomized controlled trials",
+     "10.21203/rs.3.rs-11190750/v1"
+    ],
+    [
+     "2026",
+     "Polyphenol-rich Salicornia extract in lacunar stroke: a pilot randomised trial of safety and exploratory clinical outcomes.",
+     "42160741"
+    ],
+    [
+     "2026",
+     "Pyrotinib plus epirubicin and cyclophosphamide followed by docetaxel and trastuzumab as neoadjuvant therapy for HER2-positive early breast cancer: A multicenter non-randomized phase II study.",
+     "43079552"
+    ],
+    [
+     "2027",
+     "Diagnostic accuracy of a systematic approach using Swedescore versus conventional colposcopy for the detection of cervical intraepithelial neoplasia grade 2 or worse: A multicenter, non-randomized clinical study.",
+     "42978127"
+    ]
+   ],
+   "top_preprint_titles": [
+    [
+     "2026",
+     "Personalized quantitative electroencephalography guided transcranial direct current stimulation and transcranial random noise stimulation in children with autism spectrum disorder an exploratory randomized sham controlled trial",
+     "10.21203/rs.3.rs-11910638/v1"
+    ],
+    [
+     "2026",
+     "Fracture risk associated with sodium-glucose cotransporter-2 inhibitors in adults with type 2 diabetes, chronic kidney disease, or heart failure: an updated systematic review and meta-analysis of randomized controlled trials",
+     "10.21203/rs.3.rs-11190750/v1"
+    ],
+    [
+     "2026",
+     "The Long-COVIDiet Study: Protocol for a Randomized Controlled Trial Evaluating the Effectiveness of Diet Quality on Fatigue, Physical Function, and Inflammation in Older Adults with Long COVID",
+     "10.12688/f1000research.173520.1"
+    ],
+    [
+     "2021",
+     "Mismatch negativity as an index of target engagement for excitation/inhibition-based treatment development: A double-blind, placebo-controlled, randomized, single-dose cross-over study of the serotonin type-3 receptor antagonist CVN058",
+     "10.21203/rs.3.rs-525748/v1"
+    ],
+    [
+     "2022",
+     "Performance of Model-Based vs. Permutation Tests in the HEALing (Helping to End Addiction Long-TermSM) Communities Study, a Covariate Constrained Cluster Randomized Trial",
+     "10.21203/rs.3.rs-1256557/v1"
+    ],
+    [
+     "2020",
+     "Vestibular prognosis in idiopathic sudden sensorineural hearing loss with vestibular dysfunction treated with oral or intratympanic glucocorticoids: a protocol for randomized controlled trial",
+     "10.21203/rs.2.20190/v1"
+    ]
+   ]
+  },
+  {
+   "label": "sex or gender balance between arms",
+   "pubmed_query": "(sex[tiab] OR gender[tiab]) AND (imbalance[tiab] OR \"balance between\"[tiab]) AND (arms[tiab] OR groups[tiab]) AND (randomised[tiab] OR randomized[tiab]) AND (baseline[tiab] AND (integrity[tiab] OR registry[tiab] OR \"ClinicalTrials.gov\"[tiab]))",
+   "europepmc_query": "TITLE_ABS:\"baseline\" AND (TITLE_ABS:\"sex\" OR TITLE_ABS:\"gender\") AND (TITLE_ABS:\"imbalance\" OR TITLE_ABS:\"balance between\") AND (TITLE_ABS:\"randomised\" OR TITLE_ABS:\"randomized\") AND (TITLE_ABS:\"integrity\" OR TITLE_ABS:\"registry\" OR TITLE_ABS:\"ClinicalTrials.gov\")",
+   "pubmed_count": 9,
+   "europepmc_count": 14,
+   "europepmc_preprint_count": 2,
+   "top_titles": [
+    [
+     "2026",
+     "Ultra-high field magnetic resonance spectroscopy study of transcranial magnetic stimulation treatment in adolescents with depression.",
+     "42001086"
+    ],
+    [
+     "2026",
+     "Effect of Inhaled Lavender Aromatherapy on Preoperative Anxiety in Patients Undergoing Tooth Extraction: A Randomized Controlled Trial",
+     "10.64898/2026.06.27.26356736"
+    ],
+    [
+     "2026",
+     "Transnasal Humidified Rapid-Insufflation Ventilatory Exchange in Preoperative Hypoxemic Patients During General Anesthesia Induction and Recovery: A Prospective Randomized Controlled Trial",
+     "10.21203/rs.3.rs-9805133/v1"
+    ],
+    [
+     "2025",
+     "Evaluating a caregiver-focused safety culture model: Effects on caregivers' safety perception, older adults' quality of life, and the incidence of adverse events in Indonesia.",
+     "41064570"
+    ],
+    [
+     "2022",
+     "Reducing relative food reinforcement of infants using a music enrichment program: a randomized, controlled trial.",
+     "36250608"
+    ],
+    [
+     "2021",
+     "Double-blind, Randomized, Placebo-controlled Trial With N-acetylcysteine for Treatment of Severe Acute Respiratory Syndrome Caused by Coronavirus Disease 2019 (COVID-19).",
+     "32964918"
+    ],
+    [
+     "2022",
+     "Molnupiravir for Oral Treatment of Covid-19 in Nonhospitalized Patients.",
+     "34914868"
+    ],
+    [
+     "2020",
+     "Internet and Telerehabilitation-Delivered Management of Rotator Cuff-Related Shoulder Pain (INTEL Trial): Randomized Controlled Pilot and Feasibility Trial.",
+     "33206059"
+    ],
+    [
+     "2016",
+     "The E-Coach technology-assisted care transition system: a pragmatic randomized trial.",
+     "27339715"
+    ],
+    [
+     "2018",
+     "Traditional Chinese medicine for post-stroke depression: A systematic review and network meta-analysis (Protocol).",
+     "30593181"
+    ]
+   ],
+   "top_preprint_titles": [
+    [
+     "2026",
+     "Effect of Inhaled Lavender Aromatherapy on Preoperative Anxiety in Patients Undergoing Tooth Extraction: A Randomized Controlled Trial",
+     "10.64898/2026.06.27.26356736"
+    ],
+    [
+     "2026",
+     "Transnasal Humidified Rapid-Insufflation Ventilatory Exchange in Preoperative Hypoxemic Patients During General Anesthesia Induction and Recovery: A Prospective Randomized Controlled Trial",
+     "10.21203/rs.3.rs-9805133/v1"
+    ]
+   ]
+  },
+  {
+   "label": "Carlisle non-random sampling",
+   "pubmed_query": "Carlisle[au] AND (baseline[tiab] OR \"non-random\"[tiab]) AND (randomised[tiab] OR randomized[tiab])",
+   "europepmc_query": "AUTH:\"Carlisle JB\" AND (TITLE_ABS:\"baseline\" OR TITLE_ABS:\"non-random\")",
+   "pubmed_count": 22,
+   "europepmc_count": 7,
+   "europepmc_preprint_count": 0,
+   "top_titles": [
+    [
+     "2021",
+     "False individual patient data and zombie randomised controlled trials submitted to Anaesthesia.",
+     "33040331"
+    ],
+    [
+     "2017",
+     "Evidence for non-random sampling in randomised, controlled trials by Yuhji Saitoh.",
+     "27988952"
+    ],
+    [
+     "2017",
+     "Data fabrication and other reasons for non-random sampling in 5087 randomised, controlled trials in anaesthetic and general medical journals.",
+     "28580651"
+    ],
+    [
+     "2019",
+     "Evidence for compromised data integrity in studies of liberal peri-operative inspired oxygen.",
+     "30772931"
+    ],
+    [
+     "2015",
+     "Calculating the probability of random sampling for continuous variables in submitted or published randomised controlled trials.",
+     "26032950"
+    ],
+    [
+     "2012",
+     "The analysis of 168 randomised controlled trials to test data integrity.",
+     "22404311"
+    ],
+    [
+     "2007",
+     "Systematic reviews: how they work and how to use them.",
+     "17567346"
+    ]
+   ],
+   "top_preprint_titles": []
+  }
+ ]
+}

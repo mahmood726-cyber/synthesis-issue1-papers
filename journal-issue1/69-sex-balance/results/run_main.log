@@ -1,0 +1,1 @@
+{"trials": 20690, "informative_trials": 18391, "observed": 191, "expected": 126.69715439767572, "ratio": 1.5075318850531652, "lower95": 1.3013077126996357, "upper95": 1.7371539159983773, "p_excess": 5.5277828385542715e-08, "verdict": "inconclusive"}

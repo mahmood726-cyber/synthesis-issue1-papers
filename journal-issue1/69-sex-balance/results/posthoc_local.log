@@ -1,0 +1,141 @@
+{
+ "trials": 20690,
+ "bands_all": [
+  {
+   "band": "below 0.000001",
+   "observed": 16,
+   "expected": 0.008721104293823844,
+   "ratio": 1834.630049239402,
+   "lower95": 1048.6495913273452,
+   "upper95": 2979.32426011253,
+   "z": 171.2370010218327
+  },
+  {
+   "band": "0.000001 to below 0.001",
+   "observed": 50,
+   "expected": 11.1632878939866,
+   "ratio": 4.478967171216091,
+   "lower95": 3.3243757654456503,
+   "upper95": 5.904959837132364,
+   "z": 11.62807680127135
+  },
+  {
+   "band": "0.001 to below 0.01",
+   "observed": 125,
+   "expected": 115.52514539939733,
+   "ratio": 1.0820155176420327,
+   "lower95": 0.9006601871201196,
+   "upper95": 1.2891726423025953,
+   "z": 0.8846544668253531
+  },
+  {
+   "band": "0.01 to below 0.05",
+   "observed": 479,
+   "expected": 571.2851465375174,
+   "ratio": 0.8384604481722563,
+   "lower95": 0.7650451983351324,
+   "upper95": 0.9170198593707155,
+   "z": -3.9266557720200588
+  },
+  {
+   "band": "0.05 to below 0.2",
+   "observed": 2097,
+   "expected": 2364.5136034079183,
+   "ratio": 0.8868631573857908,
+   "lower95": 0.8493071120545738,
+   "upper95": 0.9256522848726395,
+   "z": -5.894594325335614
+  },
+  {
+   "band": "0.2 to below 0.5",
+   "observed": 4936,
+   "expected": 5309.2605244970955,
+   "ratio": 0.9296963253592737,
+   "lower95": 0.9039392618196644,
+   "upper95": 0.9560011537736842,
+   "z": -6.045899616216128
+  },
+  {
+   "band": "0.5 and above",
+   "observed": 12987,
+   "expected": 12318.243571159792,
+   "ratio": 1.0542899176312717,
+   "lower95": 1.036234595383334,
+   "upper95": 1.0725808980378106,
+   "z": 9.64731391380259
+  }
+ ],
+ "check_total_below_0.01": {
+  "observed": 191,
+  "expected": 126.69715439767775
+ },
+ "check_total_below_0.05": {
+  "observed": 670,
+  "expected": 697.9823009351952
+ },
+ "mid_band_subgroups": {
+  "industry": {
+   "band": "0.01 to below 0.05",
+   "observed": 230,
+   "expected": 262.2640319079553,
+   "ratio": 0.876978815305948,
+   "lower95": 0.7672949215614787,
+   "upper95": 0.9979425119704779,
+   "z": -2.0272121122541167,
+   "trials": 8500
+  },
+  "not_industry": {
+   "band": "0.01 to below 0.05",
+   "observed": 249,
+   "expected": 309.0211146295622,
+   "ratio": 0.8057701827219403,
+   "lower95": 0.7087867059434255,
+   "upper95": 0.9123187747545987,
+   "z": -3.4708065092731357,
+   "trials": 12190
+  },
+  "n_under_100": {
+   "band": "0.01 to below 0.05",
+   "observed": 190,
+   "expected": 230.85180152836446,
+   "ratio": 0.8230388445838268,
+   "lower95": 0.7101656382502781,
+   "upper95": 0.9487541609512558,
+   "z": -2.7311078154739117,
+   "trials": 10433
+  },
+  "n_100_plus": {
+   "band": "0.01 to below 0.05",
+   "observed": 289,
+   "expected": 340.43334500915296,
+   "ratio": 0.8489180165128357,
+   "lower95": 0.7538557588946193,
+   "upper95": 0.952649955038348,
+   "z": -2.8372770059476795,
+   "trials": 10257
+  }
+ },
+ "duplicates": {
+  "trials_in_duplicate_sets": 3957,
+  "duplicate_sets": 1347,
+  "largest_set": 31,
+  "flagged_trials": 191,
+  "flagged_in_duplicate_sets": 0,
+  "informative_trials_in_duplicate_sets": 2630,
+  "unique_tables": 18080,
+  "observed_unique": 191,
+  "expected_unique": 118.78873687252903,
+  "ratio_unique": 1.6078965483483516,
+  "lower95_unique": 1.38794290212644,
+  "upper95_unique": 1.852805776897454,
+  "trials_in_exact_ordered_duplicate_sets": 2942,
+  "extreme_trials": 16,
+  "extreme_in_duplicate_sets": 0
+ },
+ "sponsor_ratio_of_ratios": {
+  "ratio": 1.8146939829093145,
+  "lower95": 1.3437454553219665,
+  "upper95": 2.450697964085935,
+  "z": 3.8874143076288648
+ }
+}

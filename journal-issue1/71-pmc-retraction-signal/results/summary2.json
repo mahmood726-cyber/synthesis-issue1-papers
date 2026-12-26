@@ -1,0 +1,113 @@
+{
+ "A_excluding_root_type_notices": {
+  "excluded": 15,
+  "analysed": 19131,
+  "no_signal": 35,
+  "p": 0.0018294914013904135
+ },
+ "A_root_type_notices": 15,
+ "A_no_text_pipeline_signal_and_marked": 16903,
+ "A_no_text_pipeline_signal_share": 0.8846756502663742,
+ "B_json_retracted_true": {
+  "analysed": 77,
+  "no_signal": 0,
+  "share": 0.0
+ },
+ "B_json_retracted_other": {
+  "analysed": 262,
+  "no_signal": 218,
+  "share": 0.8320610687022901
+ },
+ "B_no_signal_and_json_not_true": 218,
+ "B_no_signal_but_json_true": 0,
+ "B_signal_but_json_not_true": 44,
+ "B_any_signal_but_json_true": 77,
+ "A_json_true_no_signal": 0,
+ "A_no_signal_json_not_true": 35,
+ "A_cp_upper_if_sampled": 0.0025414780339923443,
+ "A_by_year": [
+  {
+   "bin": "0-2009",
+   "analysed": 235,
+   "no_signal": 0,
+   "link": 235,
+   "p": 0.0
+  },
+  {
+   "bin": "2010-2014",
+   "analysed": 1452,
+   "no_signal": 0,
+   "link": 1448,
+   "p": 0.0
+  },
+  {
+   "bin": "2015-2019",
+   "analysed": 3539,
+   "no_signal": 18,
+   "link": 3511,
+   "p": 0.005086182537439954
+  },
+  {
+   "bin": "2020-2025",
+   "analysed": 13755,
+   "no_signal": 15,
+   "link": 13572,
+   "p": 0.0010905125408942203
+  },
+  {
+   "bin": "2026-3000",
+   "analysed": 165,
+   "no_signal": 2,
+   "link": 153,
+   "p": 0.012121212121212121
+  }
+ ],
+ "A_year_missing": 0,
+ "A_no_signal_root_types": {
+  "research-article": 23,
+  "discussion": 1,
+  "letter": 2,
+  "other": 4,
+  "review-article": 2,
+  "expression-of-concern": 1,
+  "case-report": 2
+ },
+ "A_signal_combinations": {
+  "link": 16885,
+  "link+title": 1913,
+  "title+front_notice": 91,
+  "link+title+subject": 41,
+  "title": 39,
+  "none": 35,
+  "title+subject+front_notice": 27,
+  "link+title+subject+front_notice": 17,
+  "link+title+body_notice": 15,
+  "title+subject": 15,
+  "link+title+front_notice": 10,
+  "link+pi_or_meta": 7,
+  "link+front_notice": 6,
+  "link+body_notice": 6,
+  "article_type+title+subject": 5,
+  "title+body_notice": 5,
+  "link+subject": 4,
+  "link+article_type+title+subject": 3,
+  "link+article_type+title+subject+body_notice": 3,
+  "subject": 2,
+  "link+title+subject+body_notice": 2,
+  "link+subject+body_notice": 2,
+  "link+front_notice+body_notice": 2,
+  "front_notice": 2,
+  "body_notice": 2,
+  "link+article_type+title+front_notice": 1,
+  "article_type+title+subject+front_notice": 1,
+  "article_type+body_notice": 1,
+  "title+subject+body_notice": 1,
+  "link+title+pi_or_meta": 1,
+  "link+title+front_notice+body_notice": 1,
+  "article_type+title+body_notice": 1
+ },
+ "A_marked_by_title_only": 39,
+ "A_marked_by_title_only_and_second_disagrees": 1,
+ "A_second_parser_disagreements": 3,
+ "B_second_parser_disagreements": 0
+}

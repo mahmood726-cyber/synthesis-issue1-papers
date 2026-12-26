@@ -114,6 +114,31 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 - **Done:** See manuscript.md, CHECKS.md, DEVIATIONS.md and the REVIEW_fresh files for what was checked.
 - **Open:** Human checks; owner facts; independent handling editor; external protocol timestamp.
 
+## 46-outcome-change-timing
+- **Status:** DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- **Done:** See manuscript.md, CHECKS.md, DEVIATIONS.md and the REVIEW_fresh files for what was checked.
+- **Open:** Human checks; owner facts; independent handling editor; external protocol timestamp.
+
+## 69-sex-balance
+- **Status:** DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- **Done:** See manuscript.md, CHECKS.md, DEVIATIONS.md and the REVIEW_fresh files for what was checked.
+- **Open:** Human checks; owner facts; independent handling editor; external protocol timestamp.
+
+## 71-pmc-retraction-signal
+- **Status:** DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- **Done:** See manuscript.md, CHECKS.md, DEVIATIONS.md and the REVIEW_fresh files for what was checked.
+- **Open:** Human checks; owner facts; independent handling editor; external protocol timestamp.
+
+## 89-retraction-batches
+- **Status:** DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- **Done:** See manuscript.md, CHECKS.md, DEVIATIONS.md and the REVIEW_fresh files for what was checked.
+- **Open:** Human checks; owner facts; independent handling editor; external protocol timestamp.
+
+## 90-crossref-trial-numbers
+- **Status:** DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed
+- **Done:** See manuscript.md, CHECKS.md, DEVIATIONS.md and the REVIEW_fresh files for what was checked.
+- **Open:** Human checks; owner facts; independent handling editor; external protocol timestamp.
+
 ## All Issue 1 papers, in their project repos
 
 State as of 22-23 December 2026 (each status gives its own date). "AI review" means AI agents, not peer review. Target: 40 papers at PMC flagship quality (a target, not yet reached); do not start a study listed here again.
@@ -127,6 +152,7 @@ State as of 22-23 December 2026 (each status gives its own date). "AI review" me
 | 39-registry-usable-outcomes | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 40-sd-reference-table | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 42-outcome-spread | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
+| 46-outcome-change-timing | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 48-timeframe-mismatch | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 50-restrictive-agreements | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 61-correction-abstract | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
@@ -135,11 +161,15 @@ State as of 22-23 December 2026 (each status gives its own date). "AI review" me
 | 65-qc-returns | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 66-boxed-warnings | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 68-open-label-withdrawal | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
+| 69-sex-balance | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 70-mesh-age-sex | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
+| 71-pmc-retraction-signal | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 72-psur-repeat | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 75-retraction-visible-text | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 76-baseline-balance | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 77-delay-approval | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 78-baseline-continuous | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 | 82-winners-curse-registry | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
+| 89-retraction-batches | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
+| 90-crossref-trial-numbers | [synthesis-issue1-papers](https://github.com/mahmood726-cyber/synthesis-issue1-papers/tree/main/journal-issue1) | DRAFT; fresh independent AI review 22-23 Dec (fixes applied, not re-reviewed; AI review is not peer review); not gate-passed |
 

@@ -1,0 +1,39 @@
+{
+ "copies": 85,
+ "first_copy": "2017-01",
+ "last_copy": "2024-04",
+ "missing_copies": [
+  "2021-07",
+  "2021-08",
+  "2022-08"
+ ],
+ "copies_with_text_dates_only": [
+  "2017-01"
+ ],
+ "trials_any_copy": 489501,
+ "f_start_2017": 237835,
+ "f_interventional": 177939,
+ "f_start_2017_not_in_snapshot": 300,
+ "f_no_pc_date_first_copy": 108,
+ "f_pc_less_than_3m_after_first_copy": 35617,
+ "f_pc_after_window_end": 36657,
+ "f_date_filters_passed": 105557,
+ "f_no_primary_in_first_copy": 0,
+ "f_with_baseline": 105557,
+ "f_never_reached_completion_in_window": 4781,
+ "f_removed_before_reaching_completion": 0,
+ "f_analysed": 100776,
+ "origin_range": [
+  "1900-01",
+  "2024-04"
+ ],
+ "missing_copy_idx": [
+  24258,
+  24259,
+  24271
+ ]
+}
+
+real	39m17.249s
+user	0m0.015s
+sys	0m0.015s

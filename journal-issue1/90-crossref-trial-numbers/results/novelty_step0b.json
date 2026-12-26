@@ -1,0 +1,96 @@
+[
+ {
+  "source": "OSF-title",
+  "query": "clinical trial number",
+  "result": {
+   "total": 0,
+   "titles": []
+  }
+ },
+ {
+  "source": "OSF-description",
+  "query": "clinical trial number",
+  "result": {
+   "total": 0,
+   "titles": []
+  }
+ },
+ {
+  "source": "OSF-title",
+  "query": "trial registration number",
+  "result": "ERROR request failed after 2 tries: https://api.osf.io/v2/preprints/?page%5Bsize%5D=10&filter%5Btitle%5D%5Bicontains%5D=trial%"
+ },
+ {
+  "source": "OSF-description",
+  "query": "trial registration number",
+  "result": {
+   "total": 0,
+   "titles": []
+  }
+ },
+ {
+  "source": "OSF-title",
+  "query": "registry number",
+  "result": {
+   "total": 0,
+   "titles": []
+  }
+ },
+ {
+  "source": "OSF-description",
+  "query": "registry number",
+  "result": {
+   "total": 0,
+   "titles": []
+  }
+ },
+ {
+  "source": "OSF-title",
+  "query": "trial registry",
+  "result": {
+   "total": 0,
+   "titles": []
+  }
+ },
+ {
+  "source": "OSF-description",
+  "query": "trial registry",
+  "result": {
+   "total": 0,
+   "titles": []
+  }
+ },
+ {
+  "source": "OSF-title",
+  "query": "Crossref",
+  "result": {
+   "total": 1,
+   "titles": [
+    "Crossref metadata for preprints: Discussions and recommendations"
+   ]
+  }
+ },
+ {
+  "source": "OSF-description",
+  "query": "Crossref",
+  "result": {
+   "total": 0,
+   "titles": []
+  }
+ },
+ {
+  "source": "SemanticScholar",
+  "query": "Crossref clinical trial number deposit",
+  "result": "ERROR request failed after 2 tries: https://api.semanticscholar.org/graph/v1/paper/search?limit=10&fields=title,year,externalI"
+ },
+ {
+  "source": "SemanticScholar",
+  "query": "trial registry numbers publisher metadata Crossref PubMed",
+  "result": "ERROR request failed after 2 tries: https://api.semanticscholar.org/graph/v1/paper/search?limit=10&fields=title,year,externalI"
+ },
+ {
+  "source": "OpenAlex",
+  "query": "crossref clinical trial number deposit",
+  "result": "ERROR (daily budget exhausted for this network; no key created) request failed after 1 tries: https://api.openalex.org/works?per-page=5&select=id,title,publication_"
+ }
+]
